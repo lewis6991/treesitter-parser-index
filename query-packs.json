@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27",
+  "generatedAt": "2026-11-28",
   "kind": "prototype-query-packs",
   "count": 261,
   "items": [
@@ -12428,7 +12428,7 @@
       "id": "pack-zed-core-runtime",
       "name": "Zed Core Grammars",
       "package": "github.com/zed-industries/zed",
-      "version": "git-ed8dc1b",
+      "version": "git-0f00953",
       "languages": [
         "bash",
         "c",
@@ -12766,7 +12766,7 @@
       "id": "pack-zed-glsl-glsl",
       "name": "Zed Glsl Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-ed8dc1b",
+      "version": "git-0f00953",
       "languages": [
         "glsl"
       ],
@@ -12813,7 +12813,7 @@
       "id": "pack-zed-html-html",
       "name": "Zed Html Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-ed8dc1b",
+      "version": "git-0f00953",
       "languages": [
         "html"
       ],
@@ -12868,7 +12868,7 @@
       "id": "pack-zed-proto-proto",
       "name": "Zed Proto Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-ed8dc1b",
+      "version": "git-0f00953",
       "languages": [
         "proto"
       ],
@@ -13153,7 +13153,7 @@
       "id": "pack-parser-parser-apex",
       "name": "apex Parser Bundle",
       "package": "github.com/aheber/tree-sitter-sfapex",
-      "version": "git-1a4baf2",
+      "version": "git-06b8d2d",
       "languages": [
         "apex"
       ],
@@ -13191,7 +13191,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/aheber/tree-sitter-sfapex@git-1a4baf2"
+          "github.com/aheber/tree-sitter-sfapex@git-06b8d2d"
         ]
       },
       "summary": "highlights, tags queries ship with the parser repository."
@@ -13632,7 +13632,7 @@
       "id": "pack-parser-parser-carve",
       "name": "Carve Parser Bundle",
       "package": "github.com/markup-carve/tree-sitter-carve",
-      "version": "git-5168b89",
+      "version": "git-849acd3",
       "languages": [
         "carve"
       ],
@@ -13668,7 +13668,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/markup-carve/tree-sitter-carve@git-5168b89"
+          "github.com/markup-carve/tree-sitter-carve@git-849acd3"
         ]
       },
       "summary": "highlights, tags queries ship with the parser repository."
@@ -13761,11 +13761,11 @@
         "highlights": [
           "cfml/queries/highlights.scm"
         ],
-        "injections": [
-          "cfml/queries/injections.scm"
-        ],
         "indents": [
           "cfml/queries/indents.scm"
+        ],
+        "injections": [
+          "cfml/queries/injections.scm"
         ],
         "tags": [
           "cfml/queries/tags.scm"
@@ -15727,11 +15727,11 @@
         "highlights": [
           "fsharp/queries/highlights.scm"
         ],
-        "locals": [
-          "fsharp/queries/locals.scm"
-        ],
         "injections": [
           "fsharp/queries/injections.scm"
+        ],
+        "locals": [
+          "fsharp/queries/locals.scm"
         ],
         "tags": [
           "fsharp/queries/tags.scm"
@@ -15782,11 +15782,11 @@
         "highlights": [
           "fsharp_signature/queries/highlights.scm"
         ],
-        "locals": [
-          "fsharp_signature/queries/locals.scm"
-        ],
         "injections": [
           "fsharp_signature/queries/injections.scm"
+        ],
+        "locals": [
+          "fsharp_signature/queries/locals.scm"
         ],
         "tags": [
           "fsharp_signature/queries/tags.scm"
@@ -18163,11 +18163,11 @@
         "tags"
       ],
       "queries": {
-        "tags": [
-          "queries/tags.scm"
-        ],
         "highlights": [
           "queries/highlights.scm"
+        ],
+        "tags": [
+          "queries/tags.scm"
         ]
       },
       "parserCompatibility": {
@@ -20331,7 +20331,7 @@
       "id": "pack-parser-parser-sflog",
       "name": "sfLog Parser Bundle",
       "package": "github.com/aheber/tree-sitter-sfapex",
-      "version": "git-1a4baf2",
+      "version": "git-06b8d2d",
       "languages": [
         "sflog"
       ],
@@ -20362,7 +20362,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/aheber/tree-sitter-sfapex@git-1a4baf2"
+          "github.com/aheber/tree-sitter-sfapex@git-06b8d2d"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
@@ -20576,7 +20576,7 @@
       "id": "pack-parser-parser-soql",
       "name": "soql Parser Bundle",
       "package": "github.com/aheber/tree-sitter-sfapex",
-      "version": "git-1a4baf2",
+      "version": "git-06b8d2d",
       "languages": [
         "soql"
       ],
@@ -20608,7 +20608,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/aheber/tree-sitter-sfapex@git-1a4baf2"
+          "github.com/aheber/tree-sitter-sfapex@git-06b8d2d"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
@@ -20617,7 +20617,7 @@
       "id": "pack-parser-parser-sosl",
       "name": "sosl Parser Bundle",
       "package": "github.com/aheber/tree-sitter-sfapex",
-      "version": "git-1a4baf2",
+      "version": "git-06b8d2d",
       "languages": [
         "sosl"
       ],
@@ -20649,7 +20649,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/aheber/tree-sitter-sfapex@git-1a4baf2"
+          "github.com/aheber/tree-sitter-sfapex@git-06b8d2d"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
@@ -20978,7 +20978,7 @@
       "id": "pack-parser-parser-swift",
       "name": "Swift Parser Bundle",
       "package": "github.com/alex-pinkus/tree-sitter-swift",
-      "version": "git-9e7f67b",
+      "version": "git-a8bf5cf",
       "languages": [
         "swift"
       ],
@@ -21019,7 +21019,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/alex-pinkus/tree-sitter-swift@git-9e7f67b"
+          "github.com/alex-pinkus/tree-sitter-swift@git-a8bf5cf"
         ]
       },
       "summary": "highlights, injections, locals queries ship with the parser repository."
