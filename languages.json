@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28",
+  "generatedAt": "2026-11-29",
   "kind": "prototype-languages",
-  "count": 542,
+  "count": 541,
   "items": [
     {
       "language": "_gjs",
@@ -399,20 +399,6 @@
         "tree-sitter"
       ],
       "hasWasm": true,
-      "hasReleaseArtifacts": true
-    },
-    {
-      "language": "bash_extglob",
-      "parserCount": 1,
-      "queryPackCount": 1,
-      "editors": [],
-      "queryKinds": [
-        "highlights"
-      ],
-      "queryRoots": [
-        "bash_extglob/queries"
-      ],
-      "hasWasm": false,
       "hasReleaseArtifacts": true
     },
     {

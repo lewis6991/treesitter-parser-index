@@ -46,7 +46,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/aheber/tree-sitter-sfapex@git-1a4baf2"
+      "github.com/aheber/tree-sitter-sfapex@git-06b8d2d"
     ]
   },
   {
@@ -212,7 +212,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/sgruszka/tree-sitter-bpftrace@git-75d72c2"
+      "github.com/sgruszka/tree-sitter-bpftrace@git-fbfd261"
     ]
   },
   {
@@ -324,7 +324,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/Decurity/tree-sitter-circom@git-75f447f"
+      "github.com/Decurity/tree-sitter-circom@git-2b08e76"
     ]
   },
   {
@@ -336,7 +336,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/clj-commons/tree-sitter-clojure@git-e43eff8"
+      "github.com/clj-commons/tree-sitter-clojure@git-56a4c9d"
     ]
   },
   {
@@ -679,7 +679,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/elixir-lang/tree-sitter-elixir@git-cb32ccb"
+      "github.com/elixir-lang/tree-sitter-elixir@git-549a016"
     ]
   },
   {
@@ -769,7 +769,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/khiner/tree-sitter-faust@git-6074204"
+      "github.com/khiner/tree-sitter-faust@git-v2.0.1"
     ]
   },
   {
@@ -876,7 +876,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/ionide/tree-sitter-fsharp@git-a194128"
+      "github.com/ionide/tree-sitter-fsharp@git-2e040fe"
     ]
   },
   {
@@ -1654,7 +1654,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/kcl-lang/tree-sitter-kcl@git-6a5cc92"
+      "github.com/kcl-lang/tree-sitter-kcl@git-9d104d1"
     ]
   },
   {
@@ -2054,7 +2054,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/nix-community/tree-sitter-nix@git-0645c95"
+      "github.com/nix-community/tree-sitter-nix@git-1633dac"
     ]
   },
   {
@@ -2079,7 +2079,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/nushell/tree-sitter-nu@git-0c3f6df"
+      "github.com/nushell/tree-sitter-nu@git-5a5f9c2"
     ]
   },
   {
@@ -2164,7 +2164,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/Isopod/tree-sitter-pascal@git-042119e"
+      "github.com/Isopod/tree-sitter-pascal@git-3a274dc"
     ]
   },
   {
@@ -2749,7 +2749,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter/tree-sitter-scala@git-0d4f555"
+      "github.com/tree-sitter/tree-sitter-scala@git-5bcbc36"
     ]
   },
   {
@@ -2791,7 +2791,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights"
     ],
     "testedParserRefs": [
-      "github.com/aheber/tree-sitter-sfapex@git-1a4baf2"
+      "github.com/aheber/tree-sitter-sfapex@git-06b8d2d"
     ]
   },
   {
@@ -2899,7 +2899,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights"
     ],
     "testedParserRefs": [
-      "github.com/aheber/tree-sitter-sfapex@git-1a4baf2"
+      "github.com/aheber/tree-sitter-sfapex@git-06b8d2d"
     ]
   },
   {
@@ -2908,7 +2908,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights"
     ],
     "testedParserRefs": [
-      "github.com/aheber/tree-sitter-sfapex@git-1a4baf2"
+      "github.com/aheber/tree-sitter-sfapex@git-06b8d2d"
     ]
   },
   {
@@ -3091,7 +3091,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/alex-pinkus/tree-sitter-swift@git-fef1236"
+      "github.com/alex-pinkus/tree-sitter-swift@git-a8bf5cf"
     ]
   },
   {
@@ -3138,7 +3138,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/xasc/tree-sitter-t32@git-ee52a02"
+      "github.com/xasc/tree-sitter-t32@git-45b3830"
     ]
   },
   {

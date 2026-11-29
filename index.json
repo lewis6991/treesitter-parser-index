@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-28",
+  "generatedAt": "2026-11-29",
   "kind": "prototype-index",
   "counts": {
-    "parsers": 547,
-    "queryPacks": 261,
+    "parsers": 546,
+    "queryPacks": 260,
     "targets": 31,
-    "languages": 542,
+    "languages": 541,
     "editors": 5,
     "owners": 348,
     "queryKinds": 18
