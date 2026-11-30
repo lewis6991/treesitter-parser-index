@@ -1940,7 +1940,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/Kerl13/tree-sitter-menhir@git-be8866a"
+      "github.com/tmcgilchrist/tree-sitter-menhir@git-c627248"
     ]
   },
   {

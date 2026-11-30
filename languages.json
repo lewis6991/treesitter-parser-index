@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29",
+  "generatedAt": "2026-11-30",
   "kind": "prototype-languages",
   "count": 541,
   "items": [
@@ -4620,17 +4620,19 @@
       "language": "jinja",
       "parserLanguage": "jinja2",
       "parserCount": 2,
-      "queryPackCount": 2,
+      "queryPackCount": 3,
       "editors": [
         "helix",
         "lapce",
         "neovim"
       ],
       "queryKinds": [
+        "context",
         "highlights",
         "injections"
       ],
       "queryRoots": [
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": false,
@@ -5903,7 +5905,7 @@
     {
       "language": "menhir",
       "parserCount": 1,
-      "queryPackCount": 1,
+      "queryPackCount": 2,
       "editors": [
         "neovim"
       ],
@@ -5912,6 +5914,7 @@
         "injections"
       ],
       "queryRoots": [
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": false,
@@ -8912,13 +8915,14 @@
     {
       "language": "sql",
       "parserCount": 1,
-      "queryPackCount": 4,
+      "queryPackCount": 5,
       "editors": [
         "helix",
         "lapce",
         "neovim"
       ],
       "queryKinds": [
+        "context",
         "folds",
         "highlights",
         "indents",

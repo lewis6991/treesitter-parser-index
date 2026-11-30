@@ -326,6 +326,15 @@ export const NVIM_CONTEXT_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     ]
   },
   {
+    "language": "jinja",
+    "queryKinds": [
+      "context"
+    ],
+    "testedParserRefs": [
+      "github.com/cathaysia/tree-sitter-jinja@git-v0.13.1"
+    ]
+  },
+  {
     "language": "json",
     "queryKinds": [
       "context"
@@ -593,6 +602,15 @@ export const NVIM_CONTEXT_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     ],
     "testedParserRefs": [
       "github.com/JoranHonig/tree-sitter-solidity@git-048fe68"
+    ]
+  },
+  {
+    "language": "sql",
+    "queryKinds": [
+      "context"
+    ],
+    "testedParserRefs": [
+      "github.com/DerekStride/tree-sitter-sql@git-2d08852"
     ]
   },
   {
