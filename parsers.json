@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30",
+  "generatedAt": "2026-12-02",
   "kind": "prototype-parsers",
   "count": 546,
   "items": [
@@ -1173,39 +1173,39 @@
       "version": "git-b780e47"
     },
     {
-      "id": "parser-c3",
-      "name": "C3",
-      "language": "c3",
-      "package": "github.com/c3lang/tree-sitter-c3",
-      "version": "git-a279a2f",
-      "sourceCommit": "a279a2fe3c3ed07b40ded315cf72de8a76236dae",
-      "lastUpdated": "2026-11-30",
-      "upstreamSemver": "0.13.1",
       "abi": 15,
-      "owners": [
-        "c3lang"
+      "artifacts": [
+        {
+          "format": "tar.gz",
+          "kind": "source-archive"
+        },
+        {
+          "format": "wasm",
+          "kind": "release-asset",
+          "name": "tree-sitter-c3.wasm"
+        }
       ],
+      "bundledQueries": {},
+      "bundledQueryEditors": [],
+      "bundledQueryKinds": [],
       "capabilities": {
         "buildFromSource": true,
         "customScanner": true,
         "sourceArchive": true,
         "wasm": true
       },
-      "artifacts": [
-        {
-          "kind": "source-archive",
-          "format": "tar.gz"
-        },
-        {
-          "kind": "release-asset",
-          "format": "wasm",
-          "name": "tree-sitter-c3.wasm"
-        }
+      "id": "parser-c3",
+      "language": "c3",
+      "lastUpdated": "2026-11-30",
+      "name": "C3",
+      "owners": [
+        "c3lang"
       ],
-      "bundledQueryKinds": [],
-      "bundledQueries": {},
-      "bundledQueryEditors": [],
-      "summary": "Real parser repo snapshot. No bundled query files detected. Latest release tag 0.13.1."
+      "package": "github.com/c3lang/tree-sitter-c3",
+      "sourceCommit": "a279a2fe3c3ed07b40ded315cf72de8a76236dae",
+      "summary": "Real parser repo snapshot. No bundled query files detected. Latest release tag 0.13.1.",
+      "upstreamSemver": "0.13.1",
+      "version": "git-a279a2f"
     },
     {
       "abi": 15,
@@ -1500,9 +1500,9 @@
       "name": "Cfml",
       "language": "cfml",
       "package": "github.com/cfmleditor/tree-sitter-cfml",
-      "version": "git-0e5d3c3",
-      "sourceCommit": "0e5d3c34a9219d5a4cad466f83aa3ca3cc3f0a70",
-      "lastUpdated": "2026-11-30",
+      "version": "git-9d6502f",
+      "sourceCommit": "9d6502f83972dbc0f005c45be70c7f9d06d5b900",
+      "lastUpdated": "2026-12-01",
       "upstreamSemver": "0.26.46",
       "abi": 15,
       "owners": [
@@ -1548,9 +1548,9 @@
       "name": "Cfquery",
       "language": "cfquery",
       "package": "github.com/cfmleditor/tree-sitter-cfml",
-      "version": "git-0e5d3c3",
-      "sourceCommit": "0e5d3c34a9219d5a4cad466f83aa3ca3cc3f0a70",
-      "lastUpdated": "2026-11-30",
+      "version": "git-9d6502f",
+      "sourceCommit": "9d6502f83972dbc0f005c45be70c7f9d06d5b900",
+      "lastUpdated": "2026-12-01",
       "upstreamSemver": "0.26.46",
       "abi": 15,
       "owners": [
@@ -1588,9 +1588,9 @@
       "name": "Cfscript",
       "language": "cfscript",
       "package": "github.com/cfmleditor/tree-sitter-cfml",
-      "version": "git-0e5d3c3",
-      "sourceCommit": "0e5d3c34a9219d5a4cad466f83aa3ca3cc3f0a70",
-      "lastUpdated": "2026-11-30",
+      "version": "git-9d6502f",
+      "sourceCommit": "9d6502f83972dbc0f005c45be70c7f9d06d5b900",
+      "lastUpdated": "2026-12-01",
       "upstreamSemver": "0.26.46",
       "abi": 15,
       "owners": [
@@ -4314,34 +4314,34 @@
       "version": "git-598a393"
     },
     {
-      "id": "parser-fennel",
-      "name": "Fennel",
-      "language": "fennel",
-      "package": "github.com/alexmozaidze/tree-sitter-fennel",
-      "version": "git-7221fb4",
-      "sourceCommit": "7221fb4f80dd74669e009c2094d6e03ab8c69836",
-      "lastUpdated": "2026-11-30",
-      "upstreamSemver": "0.1.0",
       "abi": 15,
-      "owners": [
-        "alexmozaidze"
+      "artifacts": [
+        {
+          "format": "tar.gz",
+          "kind": "source-archive"
+        }
       ],
+      "bundledQueries": {},
+      "bundledQueryEditors": [],
+      "bundledQueryKinds": [],
       "capabilities": {
         "buildFromSource": true,
         "customScanner": true,
         "sourceArchive": true,
         "wasm": false
       },
-      "artifacts": [
-        {
-          "kind": "source-archive",
-          "format": "tar.gz"
-        }
+      "id": "parser-fennel",
+      "language": "fennel",
+      "lastUpdated": "2026-11-30",
+      "name": "Fennel",
+      "owners": [
+        "alexmozaidze"
       ],
-      "bundledQueryKinds": [],
-      "bundledQueries": {},
-      "bundledQueryEditors": [],
-      "summary": "Real parser repo snapshot. No bundled query files detected. Latest release tag 0.1.0."
+      "package": "github.com/alexmozaidze/tree-sitter-fennel",
+      "sourceCommit": "7221fb4f80dd74669e009c2094d6e03ab8c69836",
+      "summary": "Real parser repo snapshot. No bundled query files detected. Latest release tag 0.1.0.",
+      "upstreamSemver": "0.1.0",
+      "version": "git-7221fb4"
     },
     {
       "abi": 15,
@@ -8899,12 +8899,34 @@
       "version": "git-0a91720"
     },
     {
+      "id": "parser-lean",
+      "name": "Lean",
+      "language": "lean",
+      "package": "github.com/Julian/tree-sitter-lean",
+      "version": "git-eb87b4b",
+      "sourceCommit": "eb87b4b1387e7962652075f5d1506119a8dfdea4",
+      "lastUpdated": "2026-12-01",
+      "upstreamSemver": "0.2.0",
       "abi": 15,
+      "owners": [
+        "Julian"
+      ],
+      "capabilities": {
+        "buildFromSource": true,
+        "customScanner": true,
+        "sourceArchive": true,
+        "wasm": false
+      },
       "artifacts": [
         {
-          "format": "tar.gz",
-          "kind": "source-archive"
+          "kind": "source-archive",
+          "format": "tar.gz"
         }
+      ],
+      "bundledQueryKinds": [
+        "highlights",
+        "injections",
+        "locals"
       ],
       "bundledQueries": {
         "highlights": [
@@ -8918,29 +8940,7 @@
         ]
       },
       "bundledQueryEditors": [],
-      "bundledQueryKinds": [
-        "highlights",
-        "injections",
-        "locals"
-      ],
-      "capabilities": {
-        "buildFromSource": true,
-        "customScanner": true,
-        "sourceArchive": true,
-        "wasm": false
-      },
-      "id": "parser-lean",
-      "language": "lean",
-      "lastUpdated": "2026-11-24",
-      "name": "Lean",
-      "owners": [
-        "Julian"
-      ],
-      "package": "github.com/Julian/tree-sitter-lean",
-      "sourceCommit": "f35fa9b1ad3edd22c2b07b61f569a6d9c8e07d6e",
-      "summary": "Real parser repo snapshot. highlights, injections, locals queries. Latest release tag 0.2.0.",
-      "upstreamSemver": "0.2.0",
-      "version": "git-f35fa9b"
+      "summary": "Real parser repo snapshot. highlights, injections, locals queries. Latest release tag 0.2.0."
     },
     {
       "abi": 15,
@@ -9123,34 +9123,34 @@
       "version": "git-e45dbac"
     },
     {
-      "id": "parser-liquidsoap",
-      "name": "Liquidsoap",
-      "language": "liquidsoap",
-      "package": "github.com/savonet/tree-sitter-liquidsoap",
-      "version": "git-270e01c",
-      "sourceCommit": "270e01c2b590b79d48955df1e02b8431ae9d5356",
-      "lastUpdated": "2026-11-29",
-      "upstreamSemver": "1.1.4",
       "abi": 15,
-      "owners": [
-        "savonet"
+      "artifacts": [
+        {
+          "format": "tar.gz",
+          "kind": "source-archive"
+        }
       ],
+      "bundledQueries": {},
+      "bundledQueryEditors": [],
+      "bundledQueryKinds": [],
       "capabilities": {
         "buildFromSource": true,
         "customScanner": true,
         "sourceArchive": true,
         "wasm": false
       },
-      "artifacts": [
-        {
-          "kind": "source-archive",
-          "format": "tar.gz"
-        }
+      "id": "parser-liquidsoap",
+      "language": "liquidsoap",
+      "lastUpdated": "2026-11-29",
+      "name": "Liquidsoap",
+      "owners": [
+        "savonet"
       ],
-      "bundledQueryKinds": [],
-      "bundledQueries": {},
-      "bundledQueryEditors": [],
-      "summary": "Real parser repo snapshot. No bundled query files detected. Latest release tag 1.1.4."
+      "package": "github.com/savonet/tree-sitter-liquidsoap",
+      "sourceCommit": "270e01c2b590b79d48955df1e02b8431ae9d5356",
+      "summary": "Real parser repo snapshot. No bundled query files detected. Latest release tag 1.1.4.",
+      "upstreamSemver": "1.1.4",
+      "version": "git-270e01c"
     },
     {
       "abi": 15,
@@ -10002,33 +10002,12 @@
       "version": "git-d96ad27"
     },
     {
-      "id": "parser-menhir",
-      "name": "Menhir",
-      "language": "menhir",
-      "package": "github.com/tmcgilchrist/tree-sitter-menhir",
-      "version": "git-c627248",
-      "sourceCommit": "c627248d76a61be0bd8114f0b11e6320eb83666e",
-      "lastUpdated": "2026-11-11",
-      "upstreamSemver": null,
       "abi": 14,
-      "owners": [
-        "tmcgilchrist"
-      ],
-      "capabilities": {
-        "buildFromSource": true,
-        "customScanner": true,
-        "sourceArchive": true,
-        "wasm": false
-      },
       "artifacts": [
         {
-          "kind": "source-archive",
-          "format": "tar.gz"
+          "format": "tar.gz",
+          "kind": "source-archive"
         }
-      ],
-      "bundledQueryKinds": [
-        "highlights",
-        "injections"
       ],
       "bundledQueries": {
         "highlights": [
@@ -10039,7 +10018,28 @@
         ]
       },
       "bundledQueryEditors": [],
-      "summary": "Pinned in nvim-treesitter. highlights, injections queries."
+      "bundledQueryKinds": [
+        "highlights",
+        "injections"
+      ],
+      "capabilities": {
+        "buildFromSource": true,
+        "customScanner": true,
+        "sourceArchive": true,
+        "wasm": false
+      },
+      "id": "parser-menhir",
+      "language": "menhir",
+      "lastUpdated": "2026-11-11",
+      "name": "Menhir",
+      "owners": [
+        "tmcgilchrist"
+      ],
+      "package": "github.com/tmcgilchrist/tree-sitter-menhir",
+      "sourceCommit": "c627248d76a61be0bd8114f0b11e6320eb83666e",
+      "summary": "Pinned in nvim-treesitter. highlights, injections queries.",
+      "upstreamSemver": null,
+      "version": "git-c627248"
     },
     {
       "abi": 13,
@@ -15161,32 +15161,12 @@
       "version": "git-072c969"
     },
     {
-      "id": "parser-ssh-client-config",
-      "name": "SshClientConfig",
-      "language": "ssh-client-config",
-      "package": "github.com/metio/tree-sitter-ssh-client-config",
-      "version": "git-06677b8",
-      "sourceCommit": "06677b8faf21b1f5fde2ddfe381516836a9d414a",
-      "lastUpdated": "2026-11-30",
-      "upstreamSemver": "2026.11.26",
       "abi": 14,
-      "owners": [
-        "metio"
-      ],
-      "capabilities": {
-        "buildFromSource": true,
-        "customScanner": false,
-        "sourceArchive": true,
-        "wasm": false
-      },
       "artifacts": [
         {
-          "kind": "source-archive",
-          "format": "tar.gz"
+          "format": "tar.gz",
+          "kind": "source-archive"
         }
-      ],
-      "bundledQueryKinds": [
-        "highlights"
       ],
       "bundledQueries": {
         "highlights": [
@@ -15194,7 +15174,27 @@
         ]
       },
       "bundledQueryEditors": [],
-      "summary": "Real parser repo snapshot. highlights queries. Latest release tag 2026.11.26."
+      "bundledQueryKinds": [
+        "highlights"
+      ],
+      "capabilities": {
+        "buildFromSource": true,
+        "customScanner": false,
+        "sourceArchive": true,
+        "wasm": false
+      },
+      "id": "parser-ssh-client-config",
+      "language": "ssh-client-config",
+      "lastUpdated": "2026-11-30",
+      "name": "SshClientConfig",
+      "owners": [
+        "metio"
+      ],
+      "package": "github.com/metio/tree-sitter-ssh-client-config",
+      "sourceCommit": "06677b8faf21b1f5fde2ddfe381516836a9d414a",
+      "summary": "Real parser repo snapshot. highlights queries. Latest release tag 2026.11.26.",
+      "upstreamSemver": "2026.11.26",
+      "version": "git-06677b8"
     },
     {
       "abi": 15,

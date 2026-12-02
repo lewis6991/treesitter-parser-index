@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30",
+  "generatedAt": "2026-12-02",
   "kind": "prototype-query-packs",
   "count": 261,
   "items": [
@@ -12448,7 +12448,7 @@
       "id": "pack-zed-core-runtime",
       "name": "Zed Core Grammars",
       "package": "github.com/zed-industries/zed",
-      "version": "git-3ee90a2",
+      "version": "git-bd9596a",
       "languages": [
         "bash",
         "c",
@@ -12786,7 +12786,7 @@
       "id": "pack-zed-glsl-glsl",
       "name": "Zed Glsl Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-3ee90a2",
+      "version": "git-bd9596a",
       "languages": [
         "glsl"
       ],
@@ -12833,7 +12833,7 @@
       "id": "pack-zed-html-html",
       "name": "Zed Html Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-3ee90a2",
+      "version": "git-bd9596a",
       "languages": [
         "html"
       ],
@@ -12888,7 +12888,7 @@
       "id": "pack-zed-proto-proto",
       "name": "Zed Proto Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-3ee90a2",
+      "version": "git-bd9596a",
       "languages": [
         "proto"
       ],
@@ -13707,7 +13707,7 @@
       "id": "pack-parser-parser-cfml",
       "name": "Cfml Parser Bundle",
       "package": "github.com/cfmleditor/tree-sitter-cfml",
-      "version": "git-0e5d3c3",
+      "version": "git-9d6502f",
       "languages": [
         "cfml"
       ],
@@ -13753,7 +13753,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/cfmleditor/tree-sitter-cfml@git-0e5d3c3"
+          "github.com/cfmleditor/tree-sitter-cfml@git-9d6502f"
         ]
       },
       "summary": "highlights, indents, injections, tags queries ship with the parser repository."
@@ -13762,7 +13762,7 @@
       "id": "pack-parser-parser-cfquery",
       "name": "Cfquery Parser Bundle",
       "package": "github.com/cfmleditor/tree-sitter-cfml",
-      "version": "git-0e5d3c3",
+      "version": "git-9d6502f",
       "languages": [
         "cfquery"
       ],
@@ -13798,7 +13798,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/cfmleditor/tree-sitter-cfml@git-0e5d3c3"
+          "github.com/cfmleditor/tree-sitter-cfml@git-9d6502f"
         ]
       },
       "summary": "highlights, tags queries ship with the parser repository."
@@ -13807,7 +13807,7 @@
       "id": "pack-parser-parser-cfscript",
       "name": "Cfscript Parser Bundle",
       "package": "github.com/cfmleditor/tree-sitter-cfml",
-      "version": "git-0e5d3c3",
+      "version": "git-9d6502f",
       "languages": [
         "cfscript"
       ],
@@ -13843,7 +13843,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/cfmleditor/tree-sitter-cfml@git-0e5d3c3"
+          "github.com/cfmleditor/tree-sitter-cfml@git-9d6502f"
         ]
       },
       "summary": "highlights, tags queries ship with the parser repository."
@@ -17489,7 +17489,7 @@
       "id": "pack-parser-parser-lean",
       "name": "Lean Parser Bundle",
       "package": "github.com/Julian/tree-sitter-lean",
-      "version": "git-f35fa9b",
+      "version": "git-eb87b4b",
       "languages": [
         "lean"
       ],
@@ -17530,7 +17530,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/Julian/tree-sitter-lean@git-f35fa9b"
+          "github.com/Julian/tree-sitter-lean@git-eb87b4b"
         ]
       },
       "summary": "highlights, injections, locals queries ship with the parser repository."
