@@ -20,6 +20,12 @@ export const NVIM_AERIAL_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     ]
   },
   {
+    "language": "cmake",
+    "queryKinds": [
+      "aerial"
+    ]
+  },
+  {
     "language": "cpp",
     "queryKinds": [
       "aerial"
@@ -75,6 +81,12 @@ export const NVIM_AERIAL_LANGUAGE_DETAILS: QueryPackLanguage[] = [
   },
   {
     "language": "fish",
+    "queryKinds": [
+      "aerial"
+    ]
+  },
+  {
+    "language": "glsl",
     "queryKinds": [
       "aerial"
     ]
@@ -141,6 +153,12 @@ export const NVIM_AERIAL_LANGUAGE_DETAILS: QueryPackLanguage[] = [
   },
   {
     "language": "just",
+    "queryKinds": [
+      "aerial"
+    ]
+  },
+  {
+    "language": "kdl",
     "queryKinds": [
       "aerial"
     ]

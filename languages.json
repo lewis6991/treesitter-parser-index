@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02",
+  "generatedAt": "2026-12-03",
   "kind": "prototype-languages",
   "count": 541,
   "items": [
@@ -1104,7 +1104,7 @@
     {
       "language": "cmake",
       "parserCount": 1,
-      "queryPackCount": 5,
+      "queryPackCount": 6,
       "editors": [
         "helix",
         "lapce",
@@ -1116,6 +1116,7 @@
         "highlights",
         "indents",
         "injections",
+        "outline",
         "rainbows",
         "textobjects"
       ],
@@ -3357,7 +3358,7 @@
     {
       "language": "glsl",
       "parserCount": 1,
-      "queryPackCount": 5,
+      "queryPackCount": 6,
       "editors": [
         "helix",
         "lapce",
@@ -3372,6 +3373,7 @@
         "indents",
         "injections",
         "locals",
+        "outline",
         "rainbows",
         "tags",
         "textobjects"
@@ -5032,7 +5034,7 @@
         "queries",
         "runtime/queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -5061,7 +5063,7 @@
     {
       "language": "kdl",
       "parserCount": 1,
-      "queryPackCount": 4,
+      "queryPackCount": 5,
       "editors": [
         "helix",
         "lapce",
@@ -5074,6 +5076,7 @@
         "indents",
         "injections",
         "locals",
+        "outline",
         "rainbows",
         "tags",
         "textobjects"
