@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03",
+  "generatedAt": "2026-12-04",
   "kind": "prototype-languages",
-  "count": 541,
+  "count": 542,
   "items": [
     {
       "language": "_gjs",
@@ -5966,6 +5966,22 @@
       "hasReleaseArtifacts": true
     },
     {
+      "language": "metal",
+      "parserCount": 1,
+      "queryPackCount": 1,
+      "editors": [],
+      "queryKinds": [
+        "highlights",
+        "injections",
+        "tags"
+      ],
+      "queryRoots": [
+        "queries"
+      ],
+      "hasWasm": false,
+      "hasReleaseArtifacts": true
+    },
+    {
       "language": "metamath",
       "parserCount": 1,
       "queryPackCount": 1,
@@ -7133,7 +7149,7 @@
     },
     {
       "language": "powershell",
-      "parserCount": 2,
+      "parserCount": 3,
       "queryPackCount": 5,
       "editors": [
         "helix",

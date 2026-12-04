@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03",
+  "generatedAt": "2026-12-04",
   "kind": "prototype-query-packs",
-  "count": 261,
+  "count": 262,
   "items": [
     {
       "id": "pack-neovim-treesitter-runtime",
@@ -12469,7 +12469,7 @@
       "id": "pack-zed-core-runtime",
       "name": "Zed Core Grammars",
       "package": "github.com/zed-industries/zed",
-      "version": "git-4a587c2",
+      "version": "git-2ef6b6b",
       "languages": [
         "bash",
         "c",
@@ -12807,7 +12807,7 @@
       "id": "pack-zed-glsl-glsl",
       "name": "Zed Glsl Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-4a587c2",
+      "version": "git-2ef6b6b",
       "languages": [
         "glsl"
       ],
@@ -12854,7 +12854,7 @@
       "id": "pack-zed-html-html",
       "name": "Zed Html Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-4a587c2",
+      "version": "git-2ef6b6b",
       "languages": [
         "html"
       ],
@@ -12909,7 +12909,7 @@
       "id": "pack-zed-proto-proto",
       "name": "Zed Proto Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-4a587c2",
+      "version": "git-2ef6b6b",
       "languages": [
         "proto"
       ],
@@ -13633,7 +13633,7 @@
       "id": "pack-parser-parser-carve",
       "name": "Carve Parser Bundle",
       "package": "github.com/markup-carve/tree-sitter-carve",
-      "version": "git-21dffb2",
+      "version": "git-8cc068d",
       "languages": [
         "carve"
       ],
@@ -13669,7 +13669,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/markup-carve/tree-sitter-carve@git-21dffb2"
+          "github.com/markup-carve/tree-sitter-carve@git-8cc068d"
         ]
       },
       "summary": "highlights, tags queries ship with the parser repository."
@@ -13762,11 +13762,11 @@
         "highlights": [
           "cfml/queries/highlights.scm"
         ],
-        "injections": [
-          "cfml/queries/injections.scm"
-        ],
         "indents": [
           "cfml/queries/indents.scm"
+        ],
+        "injections": [
+          "cfml/queries/injections.scm"
         ],
         "tags": [
           "cfml/queries/tags.scm"
@@ -18054,6 +18054,56 @@
       "summary": "highlights, injections queries ship with the parser repository."
     },
     {
+      "id": "pack-parser-parser-metal",
+      "name": "Metal Parser Bundle",
+      "package": "github.com/Jack-Adam-Mwanzo/tree-sitter-metal",
+      "version": "git-53f57c1",
+      "languages": [
+        "metal"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "metal",
+          "queryKinds": [
+            "highlights",
+            "injections",
+            "tags"
+          ]
+        }
+      ],
+      "owners": [
+        "Jack-Adam-Mwanzo"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights",
+        "injections",
+        "tags"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ],
+        "injections": [
+          "queries/injections.scm"
+        ],
+        "tags": [
+          "queries/tags.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/Jack-Adam-Mwanzo/tree-sitter-metal@git-53f57c1"
+        ]
+      },
+      "summary": "highlights, injections, tags queries ship with the parser repository."
+    },
+    {
       "id": "pack-parser-parser-mlir",
       "name": "Mlir Parser Bundle",
       "package": "github.com/artagnon/tree-sitter-mlir",
@@ -18182,7 +18232,7 @@
       "id": "pack-parser-parser-nix-community-nix-nix",
       "name": "Nix Parser Bundle",
       "package": "github.com/nix-community/tree-sitter-nix",
-      "version": "git-1633dac",
+      "version": "git-c426297",
       "languages": [
         "nix"
       ],
@@ -18209,16 +18259,16 @@
         "tags"
       ],
       "queries": {
-        "highlights": [
-          "queries/highlights.scm"
-        ],
         "tags": [
           "queries/tags.scm"
+        ],
+        "highlights": [
+          "queries/highlights.scm"
         ]
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/nix-community/tree-sitter-nix@git-1633dac"
+          "github.com/nix-community/tree-sitter-nix@git-c426297"
         ]
       },
       "summary": "highlights, tags queries ship with the parser repository."
@@ -20963,14 +21013,14 @@
         "highlights": [
           "queries/highlights.scm"
         ],
-        "tags": [
-          "queries/tags.scm"
+        "injections": [
+          "queries/injections.scm"
         ],
         "locals": [
           "queries/locals.scm"
         ],
-        "injections": [
-          "queries/injections.scm"
+        "tags": [
+          "queries/tags.scm"
         ]
       },
       "parserCompatibility": {
@@ -21024,7 +21074,7 @@
       "id": "pack-parser-parser-swift",
       "name": "Swift Parser Bundle",
       "package": "github.com/alex-pinkus/tree-sitter-swift",
-      "version": "git-a8bf5cf",
+      "version": "git-99bc1b3",
       "languages": [
         "swift"
       ],
@@ -21065,7 +21115,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/alex-pinkus/tree-sitter-swift@git-a8bf5cf"
+          "github.com/alex-pinkus/tree-sitter-swift@git-99bc1b3"
         ]
       },
       "summary": "highlights, injections, locals queries ship with the parser repository."
