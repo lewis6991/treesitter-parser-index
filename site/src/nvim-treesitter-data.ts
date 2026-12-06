@@ -177,7 +177,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter-grammars/tree-sitter-bitbake@git-a5d04fd"
+      "github.com/tree-sitter-grammars/tree-sitter-bitbake@git-9e1af18"
     ]
   },
   {
@@ -249,7 +249,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/c3lang/tree-sitter-c3@git-3d673a3"
+      "github.com/c3lang/tree-sitter-c3@git-a279a2f"
     ]
   },
   {
@@ -781,7 +781,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/alexmozaidze/tree-sitter-fennel@git-8c0d338"
+      "github.com/alexmozaidze/tree-sitter-fennel@git-7221fb4"
     ]
   },
   {
@@ -964,7 +964,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter-grammars/tree-sitter-gitattributes@git-1b7af09"
+      "github.com/tree-sitter-grammars/tree-sitter-gitattributes@git-8aa2846"
     ]
   },
   {
@@ -1654,7 +1654,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/kcl-lang/tree-sitter-kcl@git-9d104d1"
+      "github.com/kcl-lang/tree-sitter-kcl@git-28e40b9"
     ]
   },
   {
@@ -1759,7 +1759,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/latex-lsp/tree-sitter-latex@git-fa8df44"
+      "github.com/latex-lsp/tree-sitter-latex@git-1d82222"
     ]
   },
   {
@@ -1818,7 +1818,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/savonet/tree-sitter-liquidsoap@git-91ac373"
+      "github.com/savonet/tree-sitter-liquidsoap@git-270e01c"
     ]
   },
   {
@@ -1964,7 +1964,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter-grammars/tree-sitter-meson@git-aa8d472"
+      "github.com/tree-sitter-grammars/tree-sitter-meson@git-3c4304d"
     ]
   },
   {
@@ -2054,7 +2054,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/nix-community/tree-sitter-nix@git-1633dac"
+      "github.com/nix-community/tree-sitter-nix@git-5c5a01a"
     ]
   },
   {
@@ -2995,7 +2995,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter-grammars/tree-sitter-starlark@git-a453dbf"
+      "github.com/tree-sitter-grammars/tree-sitter-starlark@git-5654e45"
     ]
   },
   {
@@ -3091,7 +3091,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/alex-pinkus/tree-sitter-swift@git-a8bf5cf"
+      "github.com/alex-pinkus/tree-sitter-swift@git-1522fed"
     ]
   },
   {
@@ -3200,7 +3200,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/vrischmann/tree-sitter-templ@git-a9f0190"
+      "github.com/vrischmann/tree-sitter-templ@git-825362e"
     ]
   },
   {
@@ -3461,7 +3461,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/vlang/v-analyzer@git-7801a67"
+      "github.com/vlang/v-analyzer@git-1edcc6f"
     ]
   },
   {
