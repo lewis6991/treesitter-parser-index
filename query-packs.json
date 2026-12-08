@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-08",
   "kind": "prototype-query-packs",
   "count": 262,
   "items": [
@@ -7,7 +7,7 @@
       "id": "pack-neovim-treesitter-runtime",
       "name": "nvim-treesitter",
       "package": "github.com/nvim-treesitter/nvim-treesitter",
-      "version": "git-5cd21b8",
+      "version": "git-a7250f6",
       "languages": [
         "ada",
         "agda",
@@ -1418,7 +1418,7 @@
             "locals"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter/tree-sitter-go@git-2346a3a"
+            "github.com/stefanvanburen/tree-sitter-go@git-8a58344"
           ]
         },
         {
@@ -4400,7 +4400,7 @@
             "textobjects"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter/tree-sitter-go@git-2346a3a"
+            "github.com/stefanvanburen/tree-sitter-go@git-8a58344"
           ]
         },
         {
@@ -5245,7 +5245,7 @@
             "context"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter/tree-sitter-go@git-2346a3a"
+            "github.com/stefanvanburen/tree-sitter-go@git-8a58344"
           ]
         },
         {
@@ -6632,7 +6632,7 @@
       "id": "pack-pulsar-language-c-c",
       "name": "Pulsar C",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "c"
       ],
@@ -6683,7 +6683,7 @@
       "id": "pack-pulsar-language-csharp-csharp",
       "name": "Pulsar C#",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "c_sharp"
       ],
@@ -6733,7 +6733,7 @@
       "id": "pack-pulsar-language-c-cpp",
       "name": "Pulsar C++",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "cpp"
       ],
@@ -6784,7 +6784,7 @@
       "id": "pack-pulsar-language-clojure-clojure",
       "name": "Pulsar Clojure",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "clojure"
       ],
@@ -6831,7 +6831,7 @@
       "id": "pack-pulsar-language-clojure-edn",
       "name": "Pulsar Clojure EDN",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "clojure"
       ],
@@ -6874,7 +6874,7 @@
       "id": "pack-pulsar-language-css-css",
       "name": "Pulsar CSS",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "css"
       ],
@@ -6922,7 +6922,7 @@
       "id": "pack-pulsar-language-html-ejs",
       "name": "Pulsar EJS",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "embedded_template"
       ],
@@ -6966,7 +6966,7 @@
       "id": "pack-pulsar-language-html-erb",
       "name": "Pulsar ERB",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "embedded_template"
       ],
@@ -7010,7 +7010,7 @@
       "id": "pack-pulsar-language-gfm-gfm",
       "name": "Pulsar GitHub Markdown",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "markdown"
       ],
@@ -7054,7 +7054,7 @@
       "id": "pack-pulsar-language-go-go",
       "name": "Pulsar Go",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "go"
       ],
@@ -7098,7 +7098,7 @@
       "id": "pack-pulsar-language-html-html",
       "name": "Pulsar HTML",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "html"
       ],
@@ -7142,7 +7142,7 @@
       "id": "pack-pulsar-language-hyperlink-hyperlink",
       "name": "Pulsar Hyperlink",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "hyperlink"
       ],
@@ -7178,7 +7178,7 @@
       "id": "pack-pulsar-language-java-java",
       "name": "Pulsar Java",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "java"
       ],
@@ -7226,7 +7226,7 @@
       "id": "pack-pulsar-language-javascript-javascript",
       "name": "Pulsar JavaScript",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "javascript"
       ],
@@ -7278,7 +7278,7 @@
       "id": "pack-pulsar-language-javascript-regex",
       "name": "Pulsar JavaScript RegExp",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "regex"
       ],
@@ -7314,7 +7314,7 @@
       "id": "pack-pulsar-language-javascript-jsdoc",
       "name": "Pulsar JSDoc",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "jsdoc"
       ],
@@ -7358,7 +7358,7 @@
       "id": "pack-pulsar-language-json-json",
       "name": "Pulsar JSON",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "json"
       ],
@@ -7409,7 +7409,7 @@
       "id": "pack-pulsar-language-json-json-with-comments",
       "name": "Pulsar JSON with Comments",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "json"
       ],
@@ -7457,7 +7457,7 @@
       "id": "pack-pulsar-language-gfm-gfm-inline",
       "name": "Pulsar Markdown Inline",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "markdown_inline"
       ],
@@ -7493,7 +7493,7 @@
       "id": "pack-pulsar-language-php-php",
       "name": "Pulsar Php",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "php"
       ],
@@ -7541,7 +7541,7 @@
       "id": "pack-pulsar-language-php-phpdoc",
       "name": "Pulsar Phpdoc",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "phpdoc"
       ],
@@ -7577,7 +7577,7 @@
       "id": "pack-pulsar-language-python-python",
       "name": "Pulsar Python",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "python"
       ],
@@ -7625,7 +7625,7 @@
       "id": "pack-pulsar-language-ruby-regex",
       "name": "Pulsar Regex",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "regex"
       ],
@@ -7661,7 +7661,7 @@
       "id": "pack-pulsar-language-typescript-regex",
       "name": "Pulsar Regex",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "regex"
       ],
@@ -7697,7 +7697,7 @@
       "id": "pack-pulsar-language-ruby-ruby",
       "name": "Pulsar Ruby",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "ruby"
       ],
@@ -7749,7 +7749,7 @@
       "id": "pack-pulsar-language-rust-bundled-rust",
       "name": "Pulsar Rust",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "rust"
       ],
@@ -7797,7 +7797,7 @@
       "id": "pack-pulsar-language-sass-scss",
       "name": "Pulsar SCSS",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "scss"
       ],
@@ -7845,7 +7845,7 @@
       "id": "pack-pulsar-language-shellscript-bash",
       "name": "Pulsar Shell Script",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "bash"
       ],
@@ -7893,7 +7893,7 @@
       "id": "pack-pulsar-language-todo-todo",
       "name": "Pulsar TODO",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "todo"
       ],
@@ -7929,7 +7929,7 @@
       "id": "pack-pulsar-language-toml-toml",
       "name": "Pulsar TOML",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "toml"
       ],
@@ -7973,7 +7973,7 @@
       "id": "pack-pulsar-language-typescript-typescript",
       "name": "Pulsar TypeScript",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "typescript"
       ],
@@ -8021,7 +8021,7 @@
       "id": "pack-pulsar-language-typescript-tsx",
       "name": "Pulsar TypeScript (React)",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "tsx"
       ],
@@ -8078,7 +8078,7 @@
       "id": "pack-pulsar-language-yaml-yaml",
       "name": "Pulsar YAML",
       "package": "github.com/pulsar-edit/pulsar",
-      "version": "git-40116de",
+      "version": "git-30f35ae",
       "languages": [
         "yaml"
       ],
@@ -12469,7 +12469,7 @@
       "id": "pack-zed-core-runtime",
       "name": "Zed Core Grammars",
       "package": "github.com/zed-industries/zed",
-      "version": "git-344bcda",
+      "version": "git-dae18d9",
       "languages": [
         "bash",
         "c",
@@ -12807,7 +12807,7 @@
       "id": "pack-zed-glsl-glsl",
       "name": "Zed Glsl Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-344bcda",
+      "version": "git-dae18d9",
       "languages": [
         "glsl"
       ],
@@ -12854,7 +12854,7 @@
       "id": "pack-zed-html-html",
       "name": "Zed Html Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-344bcda",
+      "version": "git-dae18d9",
       "languages": [
         "html"
       ],
@@ -12909,7 +12909,7 @@
       "id": "pack-zed-proto-proto",
       "name": "Zed Proto Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-344bcda",
+      "version": "git-dae18d9",
       "languages": [
         "proto"
       ],
@@ -13633,7 +13633,7 @@
       "id": "pack-parser-parser-carve",
       "name": "Carve Parser Bundle",
       "package": "github.com/markup-carve/tree-sitter-carve",
-      "version": "git-b4ca386",
+      "version": "git-156f313",
       "languages": [
         "carve"
       ],
@@ -13669,7 +13669,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/markup-carve/tree-sitter-carve@git-b4ca386"
+          "github.com/markup-carve/tree-sitter-carve@git-156f313"
         ]
       },
       "summary": "highlights, tags queries ship with the parser repository."
@@ -15434,7 +15434,7 @@
       "id": "pack-parser-parser-whatsapp-erlang-erlang",
       "name": "Erlang Parser Bundle",
       "package": "github.com/WhatsApp/tree-sitter-erlang",
-      "version": "git-d40106a",
+      "version": "git-050f27b",
       "languages": [
         "erlang"
       ],
@@ -15465,7 +15465,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/WhatsApp/tree-sitter-erlang@git-d40106a"
+          "github.com/WhatsApp/tree-sitter-erlang@git-050f27b"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
@@ -16241,7 +16241,7 @@
       "summary": "highlights, locals, tags queries ship with the parser repository."
     },
     {
-      "id": "pack-parser-parser-go",
+      "id": "pack-parser-parser-tree-sitter-go-go",
       "name": "Go Parser Bundle",
       "package": "github.com/tree-sitter/tree-sitter-go",
       "version": "git-2346a3a",
@@ -18107,7 +18107,7 @@
       "id": "pack-parser-parser-mlir",
       "name": "Mlir Parser Bundle",
       "package": "github.com/artagnon/tree-sitter-mlir",
-      "version": "git-a07be11",
+      "version": "git-ca8611f",
       "languages": [
         "mlir"
       ],
@@ -18143,7 +18143,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/artagnon/tree-sitter-mlir@git-a07be11"
+          "github.com/artagnon/tree-sitter-mlir@git-ca8611f"
         ]
       },
       "summary": "highlights, locals queries ship with the parser repository."
@@ -19912,7 +19912,7 @@
       "id": "pack-parser-parser-roc",
       "name": "Roc Parser Bundle",
       "package": "github.com/faldor20/tree-sitter-roc",
-      "version": "git-19cc624",
+      "version": "git-dbff3e8",
       "languages": [
         "roc"
       ],
@@ -19953,7 +19953,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/faldor20/tree-sitter-roc@git-19cc624"
+          "github.com/faldor20/tree-sitter-roc@git-dbff3e8"
         ]
       },
       "summary": "highlights, locals, tags queries ship with the parser repository."
@@ -20794,7 +20794,7 @@
       "id": "pack-parser-parser-ssh-client-config",
       "name": "SshClientConfig Parser Bundle",
       "package": "github.com/metio/tree-sitter-ssh-client-config",
-      "version": "git-06677b8",
+      "version": "git-f2c0664",
       "languages": [
         "ssh-client-config"
       ],
@@ -20825,7 +20825,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/metio/tree-sitter-ssh-client-config@git-06677b8"
+          "github.com/metio/tree-sitter-ssh-client-config@git-f2c0664"
         ]
       },
       "summary": "highlights queries ship with the parser repository."

@@ -241,7 +241,7 @@ export const NVIM_CONTEXT_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "context"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter/tree-sitter-go@git-2346a3a"
+      "github.com/stefanvanburen/tree-sitter-go@git-8a58344"
     ]
   },
   {

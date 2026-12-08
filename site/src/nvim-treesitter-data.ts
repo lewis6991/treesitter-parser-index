@@ -1085,7 +1085,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter/tree-sitter-go@git-2346a3a"
+      "github.com/stefanvanburen/tree-sitter-go@git-8a58344"
     ]
   },
   {

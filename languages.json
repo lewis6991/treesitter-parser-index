@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-08",
   "kind": "prototype-languages",
   "count": 542,
   "items": [
@@ -3430,7 +3430,7 @@
     },
     {
       "language": "go",
-      "parserCount": 1,
+      "parserCount": 2,
       "queryPackCount": 9,
       "editors": [
         "helix",
