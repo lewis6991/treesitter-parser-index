@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08",
+  "generatedAt": "2026-12-09",
   "kind": "prototype-query-packs",
   "count": 262,
   "items": [
@@ -5839,7 +5839,7 @@
       "id": "pack-neovim-aerial",
       "name": "aerial.nvim",
       "package": "github.com/stevearc/aerial.nvim",
-      "version": "git-fcc00b2",
+      "version": "git-2f9fb98",
       "languages": [
         "bash",
         "c",
@@ -12469,7 +12469,7 @@
       "id": "pack-zed-core-runtime",
       "name": "Zed Core Grammars",
       "package": "github.com/zed-industries/zed",
-      "version": "git-dae18d9",
+      "version": "git-16c77d8",
       "languages": [
         "bash",
         "c",
@@ -12807,7 +12807,7 @@
       "id": "pack-zed-glsl-glsl",
       "name": "Zed Glsl Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-dae18d9",
+      "version": "git-16c77d8",
       "languages": [
         "glsl"
       ],
@@ -12854,7 +12854,7 @@
       "id": "pack-zed-html-html",
       "name": "Zed Html Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-dae18d9",
+      "version": "git-16c77d8",
       "languages": [
         "html"
       ],
@@ -12909,7 +12909,7 @@
       "id": "pack-zed-proto-proto",
       "name": "Zed Proto Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-dae18d9",
+      "version": "git-16c77d8",
       "languages": [
         "proto"
       ],
@@ -18107,7 +18107,7 @@
       "id": "pack-parser-parser-mlir",
       "name": "Mlir Parser Bundle",
       "package": "github.com/artagnon/tree-sitter-mlir",
-      "version": "git-ca8611f",
+      "version": "git-d671e97",
       "languages": [
         "mlir"
       ],
@@ -18143,7 +18143,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/artagnon/tree-sitter-mlir@git-ca8611f"
+          "github.com/artagnon/tree-sitter-mlir@git-d671e97"
         ]
       },
       "summary": "highlights, locals queries ship with the parser repository."
@@ -22516,7 +22516,7 @@
       "id": "pack-parser-parser-xo",
       "name": "Xo Parser Bundle",
       "package": "github.com/xo-lang/tree-sitter-xo",
-      "version": "git-e49e5ce",
+      "version": "git-9e3fd02",
       "languages": [
         "xo"
       ],
@@ -22557,7 +22557,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/xo-lang/tree-sitter-xo@git-e49e5ce"
+          "github.com/xo-lang/tree-sitter-xo@git-9e3fd02"
         ]
       },
       "summary": "highlights, injections, locals queries ship with the parser repository."
