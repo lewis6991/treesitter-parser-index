@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09",
+  "generatedAt": "2026-12-10",
   "kind": "prototype-index",
   "counts": {
     "parsers": 549,
-    "queryPacks": 262,
+    "queryPacks": 263,
     "targets": 31,
     "languages": 542,
     "editors": 5,

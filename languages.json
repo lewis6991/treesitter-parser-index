@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09",
+  "generatedAt": "2026-12-10",
   "kind": "prototype-languages",
   "count": 542,
   "items": [
@@ -6590,7 +6590,7 @@
     {
       "language": "ohm",
       "parserCount": 1,
-      "queryPackCount": 1,
+      "queryPackCount": 2,
       "editors": [
         "helix",
         "lapce"
@@ -6599,9 +6599,12 @@
         "highlights",
         "indents",
         "injections",
+        "locals",
+        "tags",
         "textobjects"
       ],
       "queryRoots": [
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": false,
