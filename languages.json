@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10",
+  "generatedAt": "2026-12-11",
   "kind": "prototype-languages",
   "count": 542,
   "items": [
@@ -7173,7 +7173,7 @@
         "queries",
         "runtime/queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -8660,7 +8660,7 @@
     {
       "language": "smali",
       "parserCount": 1,
-      "queryPackCount": 4,
+      "queryPackCount": 5,
       "editors": [
         "helix",
         "lapce",

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10",
+  "generatedAt": "2026-12-11",
   "kind": "prototype-query-packs",
-  "count": 263,
+  "count": 264,
   "items": [
     {
       "id": "pack-neovim-treesitter-runtime",
@@ -12469,7 +12469,7 @@
       "id": "pack-zed-core-runtime",
       "name": "Zed Core Grammars",
       "package": "github.com/zed-industries/zed",
-      "version": "git-9d87420",
+      "version": "git-3eac46f",
       "languages": [
         "bash",
         "c",
@@ -12807,7 +12807,7 @@
       "id": "pack-zed-glsl-glsl",
       "name": "Zed Glsl Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-9d87420",
+      "version": "git-3eac46f",
       "languages": [
         "glsl"
       ],
@@ -12854,7 +12854,7 @@
       "id": "pack-zed-html-html",
       "name": "Zed Html Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-9d87420",
+      "version": "git-3eac46f",
       "languages": [
         "html"
       ],
@@ -12909,7 +12909,7 @@
       "id": "pack-zed-proto-proto",
       "name": "Zed Proto Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-9d87420",
+      "version": "git-3eac46f",
       "languages": [
         "proto"
       ],
@@ -13117,11 +13117,11 @@
         "highlights": [
           "queries/highlights.scm"
         ],
-        "tags": [
-          "queries/tags.scm"
-        ],
         "locals": [
           "queries/locals.scm"
+        ],
+        "tags": [
+          "queries/tags.scm"
         ]
       },
       "parserCompatibility": {
@@ -18107,7 +18107,7 @@
       "id": "pack-parser-parser-mlir",
       "name": "Mlir Parser Bundle",
       "package": "github.com/artagnon/tree-sitter-mlir",
-      "version": "git-d671e97",
+      "version": "git-e20d416",
       "languages": [
         "mlir"
       ],
@@ -18143,7 +18143,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/artagnon/tree-sitter-mlir@git-d671e97"
+          "github.com/artagnon/tree-sitter-mlir@git-e20d416"
         ]
       },
       "summary": "highlights, locals queries ship with the parser repository."
@@ -20347,7 +20347,7 @@
       "id": "pack-parser-parser-sdml",
       "name": "Sdml Parser Bundle",
       "package": "github.com/sdm-lang/tree-sitter-sdml",
-      "version": "git-d21870e",
+      "version": "git-6d23b7b",
       "languages": [
         "sdml"
       ],
@@ -20393,7 +20393,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/sdm-lang/tree-sitter-sdml@git-d21870e"
+          "github.com/sdm-lang/tree-sitter-sdml@git-6d23b7b"
         ]
       },
       "summary": "highlights, injections, locals, tags queries ship with the parser repository."
@@ -20554,6 +20554,48 @@
       "parserCompatibility": {
         "tested": [
           "github.com/konomanoasa/tree-sitter-sh@git-73b68f2"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-smali",
+      "name": "Smali Parser Bundle",
+      "package": "github.com/tree-sitter-grammars/tree-sitter-smali",
+      "version": "git-cdf4fd7",
+      "languages": [
+        "smali"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "smali",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "tree-sitter-grammars"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [
+        "neovim@>=0.11/core:highlights"
+      ],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/tree-sitter-grammars/tree-sitter-smali@git-cdf4fd7"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
