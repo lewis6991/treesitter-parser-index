@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-16",
   "kind": "prototype-query-packs",
   "count": 265,
   "items": [
@@ -12469,7 +12469,7 @@
       "id": "pack-zed-core-runtime",
       "name": "Zed Core Grammars",
       "package": "github.com/zed-industries/zed",
-      "version": "git-635c316",
+      "version": "git-329ef48",
       "languages": [
         "bash",
         "c",
@@ -12807,7 +12807,7 @@
       "id": "pack-zed-glsl-glsl",
       "name": "Zed Glsl Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-635c316",
+      "version": "git-329ef48",
       "languages": [
         "glsl"
       ],
@@ -12854,7 +12854,7 @@
       "id": "pack-zed-html-html",
       "name": "Zed Html Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-635c316",
+      "version": "git-329ef48",
       "languages": [
         "html"
       ],
@@ -12909,7 +12909,7 @@
       "id": "pack-zed-proto-proto",
       "name": "Zed Proto Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-635c316",
+      "version": "git-329ef48",
       "languages": [
         "proto"
       ],
@@ -13117,11 +13117,11 @@
         "highlights": [
           "queries/highlights.scm"
         ],
-        "tags": [
-          "queries/tags.scm"
-        ],
         "locals": [
           "queries/locals.scm"
+        ],
+        "tags": [
+          "queries/tags.scm"
         ]
       },
       "parserCompatibility": {
@@ -16239,7 +16239,7 @@
       "id": "pack-parser-parser-glimmer-typescript",
       "name": "GlimmerTypescript Parser Bundle",
       "package": "github.com/ember-tooling/tree-sitter-glimmer-typescript",
-      "version": "git-12d9894",
+      "version": "git-9a29960",
       "languages": [
         "glimmer-typescript"
       ],
@@ -16280,7 +16280,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/ember-tooling/tree-sitter-glimmer-typescript@git-12d9894"
+          "github.com/ember-tooling/tree-sitter-glimmer-typescript@git-9a29960"
         ]
       },
       "summary": "highlights, locals, tags queries ship with the parser repository."
@@ -17845,7 +17845,7 @@
       "id": "pack-parser-parser-magik",
       "name": "Magik Parser Bundle",
       "package": "github.com/krn-robin/tree-sitter-magik",
-      "version": "git-ed72470",
+      "version": "git-4deddbc",
       "languages": [
         "magik"
       ],
@@ -17876,7 +17876,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/krn-robin/tree-sitter-magik@git-ed72470"
+          "github.com/krn-robin/tree-sitter-magik@git-4deddbc"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
@@ -18152,7 +18152,7 @@
       "id": "pack-parser-parser-mlir",
       "name": "Mlir Parser Bundle",
       "package": "github.com/artagnon/tree-sitter-mlir",
-      "version": "git-c55adff",
+      "version": "git-61036da",
       "languages": [
         "mlir"
       ],
@@ -18188,7 +18188,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/artagnon/tree-sitter-mlir@git-c55adff"
+          "github.com/artagnon/tree-sitter-mlir@git-61036da"
         ]
       },
       "summary": "highlights, locals queries ship with the parser repository."
@@ -18304,11 +18304,11 @@
         "tags"
       ],
       "queries": {
-        "tags": [
-          "queries/tags.scm"
-        ],
         "highlights": [
           "queries/highlights.scm"
+        ],
+        "tags": [
+          "queries/tags.scm"
         ]
       },
       "parserCompatibility": {
@@ -18837,7 +18837,7 @@
       "id": "pack-parser-parser-tree-sitter-perl-perl-perl",
       "name": "Perl Parser Bundle",
       "package": "github.com/tree-sitter-perl/tree-sitter-perl",
-      "version": "git-958801e",
+      "version": "git-7dec31c",
       "languages": [
         "perl"
       ],
@@ -18870,7 +18870,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/tree-sitter-perl/tree-sitter-perl@git-958801e"
+          "github.com/tree-sitter-perl/tree-sitter-perl@git-7dec31c"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
@@ -19070,7 +19070,7 @@
       "id": "pack-parser-parser-plum",
       "name": "Plum Parser Bundle",
       "package": "github.com/plumlang/tree-sitter-plum",
-      "version": "git-c244377",
+      "version": "git-7a39b71",
       "languages": [
         "plum"
       ],
@@ -19104,19 +19104,19 @@
         "highlights": [
           "queries/highlights.scm"
         ],
-        "injections": [
-          "queries/injections.scm"
-        ],
         "locals": [
           "queries/locals.scm"
         ],
         "tags": [
           "queries/tags.scm"
+        ],
+        "injections": [
+          "queries/injections.scm"
         ]
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/plumlang/tree-sitter-plum@git-c244377"
+          "github.com/plumlang/tree-sitter-plum@git-7a39b71"
         ]
       },
       "summary": "highlights, injections, locals, tags queries ship with the parser repository."
@@ -20342,7 +20342,7 @@
       "id": "pack-parser-parser-scala",
       "name": "Scala Parser Bundle",
       "package": "github.com/tree-sitter/tree-sitter-scala",
-      "version": "git-d25364a",
+      "version": "git-f1a92e8",
       "languages": [
         "scala"
       ],
@@ -20383,7 +20383,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/tree-sitter/tree-sitter-scala@git-d25364a"
+          "github.com/tree-sitter/tree-sitter-scala@git-f1a92e8"
         ]
       },
       "summary": "highlights, locals, tags queries ship with the parser repository."
