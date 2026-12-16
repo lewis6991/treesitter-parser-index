@@ -4910,7 +4910,7 @@
       "id": "pack-neovim-context",
       "name": "nvim-treesitter-context",
       "package": "github.com/nvim-treesitter/nvim-treesitter-context",
-      "version": "git-67f432e",
+      "version": "git-020b45f",
       "languages": [
         "ada",
         "apex",
@@ -12469,7 +12469,7 @@
       "id": "pack-zed-core-runtime",
       "name": "Zed Core Grammars",
       "package": "github.com/zed-industries/zed",
-      "version": "git-329ef48",
+      "version": "git-1cab1cb",
       "languages": [
         "bash",
         "c",
@@ -12807,7 +12807,7 @@
       "id": "pack-zed-glsl-glsl",
       "name": "Zed Glsl Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-329ef48",
+      "version": "git-1cab1cb",
       "languages": [
         "glsl"
       ],
@@ -12854,7 +12854,7 @@
       "id": "pack-zed-html-html",
       "name": "Zed Html Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-329ef48",
+      "version": "git-1cab1cb",
       "languages": [
         "html"
       ],
@@ -12909,7 +12909,7 @@
       "id": "pack-zed-proto-proto",
       "name": "Zed Proto Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-329ef48",
+      "version": "git-1cab1cb",
       "languages": [
         "proto"
       ],
@@ -14355,7 +14355,7 @@
       "id": "pack-parser-parser-c-sharp",
       "name": "CSharp Parser Bundle",
       "package": "github.com/tree-sitter/tree-sitter-c-sharp",
-      "version": "git-e3971fc",
+      "version": "git-3db5b2b",
       "languages": [
         "c-sharp"
       ],
@@ -14365,6 +14365,8 @@
           "language": "c-sharp",
           "queryKinds": [
             "highlights",
+            "injections",
+            "locals",
             "tags"
           ]
         }
@@ -14379,11 +14381,19 @@
       "targets": [],
       "queryKinds": [
         "highlights",
+        "injections",
+        "locals",
         "tags"
       ],
       "queries": {
         "highlights": [
           "queries/highlights.scm"
+        ],
+        "locals": [
+          "queries/locals.scm"
+        ],
+        "injections": [
+          "queries/injections.scm"
         ],
         "tags": [
           "queries/tags.scm"
@@ -14391,10 +14401,10 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/tree-sitter/tree-sitter-c-sharp@git-e3971fc"
+          "github.com/tree-sitter/tree-sitter-c-sharp@git-3db5b2b"
         ]
       },
-      "summary": "highlights, tags queries ship with the parser repository."
+      "summary": "highlights, injections, locals, tags queries ship with the parser repository."
     },
     {
       "id": "pack-parser-parser-css",
@@ -16239,7 +16249,7 @@
       "id": "pack-parser-parser-glimmer-typescript",
       "name": "GlimmerTypescript Parser Bundle",
       "package": "github.com/ember-tooling/tree-sitter-glimmer-typescript",
-      "version": "git-9a29960",
+      "version": "git-d4485f6",
       "languages": [
         "glimmer-typescript"
       ],
@@ -16280,7 +16290,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/ember-tooling/tree-sitter-glimmer-typescript@git-9a29960"
+          "github.com/ember-tooling/tree-sitter-glimmer-typescript@git-d4485f6"
         ]
       },
       "summary": "highlights, locals, tags queries ship with the parser repository."
@@ -19104,14 +19114,14 @@
         "highlights": [
           "queries/highlights.scm"
         ],
+        "injections": [
+          "queries/injections.scm"
+        ],
         "locals": [
           "queries/locals.scm"
         ],
         "tags": [
           "queries/tags.scm"
-        ],
-        "injections": [
-          "queries/injections.scm"
         ]
       },
       "parserCompatibility": {
@@ -20896,7 +20906,7 @@
       "id": "pack-parser-parser-sql",
       "name": "SQL Parser Bundle",
       "package": "github.com/DerekStride/tree-sitter-sql",
-      "version": "git-4cd7224",
+      "version": "git-6d4b4c1",
       "languages": [
         "sql"
       ],
@@ -20927,7 +20937,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/DerekStride/tree-sitter-sql@git-4cd7224"
+          "github.com/DerekStride/tree-sitter-sql@git-6d4b4c1"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
