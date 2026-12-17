@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16",
+  "generatedAt": "2026-12-17",
   "kind": "prototype-parsers",
   "count": 550,
   "items": [
@@ -2439,17 +2439,38 @@
       "version": "git-51ad141"
     },
     {
-      "id": "parser-c-sharp",
-      "name": "CSharp",
-      "language": "c-sharp",
-      "package": "github.com/tree-sitter/tree-sitter-c-sharp",
-      "version": "git-3db5b2b",
-      "sourceCommit": "3db5b2b504ca9d7d2122d7b6867427960285e30b",
-      "lastUpdated": "2026-12-16",
-      "upstreamSemver": "0.25.0",
       "abi": 15,
-      "owners": [
-        "tree-sitter"
+      "artifacts": [
+        {
+          "format": "tar.gz",
+          "kind": "source-archive"
+        },
+        {
+          "format": "wasm",
+          "kind": "release-asset",
+          "name": "tree-sitter-c_sharp.wasm"
+        }
+      ],
+      "bundledQueries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ],
+        "injections": [
+          "queries/injections.scm"
+        ],
+        "locals": [
+          "queries/locals.scm"
+        ],
+        "tags": [
+          "queries/tags.scm"
+        ]
+      },
+      "bundledQueryEditors": [],
+      "bundledQueryKinds": [
+        "highlights",
+        "injections",
+        "locals",
+        "tags"
       ],
       "capabilities": {
         "buildFromSource": true,
@@ -2457,39 +2478,18 @@
         "sourceArchive": true,
         "wasm": true
       },
-      "artifacts": [
-        {
-          "kind": "source-archive",
-          "format": "tar.gz"
-        },
-        {
-          "kind": "release-asset",
-          "format": "wasm",
-          "name": "tree-sitter-c_sharp.wasm"
-        }
+      "id": "parser-c-sharp",
+      "language": "c-sharp",
+      "lastUpdated": "2026-12-16",
+      "name": "CSharp",
+      "owners": [
+        "tree-sitter"
       ],
-      "bundledQueryKinds": [
-        "highlights",
-        "injections",
-        "locals",
-        "tags"
-      ],
-      "bundledQueries": {
-        "highlights": [
-          "queries/highlights.scm"
-        ],
-        "locals": [
-          "queries/locals.scm"
-        ],
-        "injections": [
-          "queries/injections.scm"
-        ],
-        "tags": [
-          "queries/tags.scm"
-        ]
-      },
-      "bundledQueryEditors": [],
-      "summary": "Real parser repo snapshot. highlights, injections, locals, tags queries. Latest release tag 0.25.0. Official tree-sitter repository."
+      "package": "github.com/tree-sitter/tree-sitter-c-sharp",
+      "sourceCommit": "3db5b2b504ca9d7d2122d7b6867427960285e30b",
+      "summary": "Real parser repo snapshot. highlights, injections, locals, tags queries. Latest release tag 0.25.0. Official tree-sitter repository.",
+      "upstreamSemver": "0.25.0",
+      "version": "git-3db5b2b"
     },
     {
       "abi": 15,
@@ -5575,34 +5575,12 @@
       "version": "git-d9cf7a2"
     },
     {
-      "id": "parser-glimmer-typescript",
-      "name": "GlimmerTypescript",
-      "language": "glimmer-typescript",
-      "package": "github.com/ember-tooling/tree-sitter-glimmer-typescript",
-      "version": "git-d4485f6",
-      "sourceCommit": "d4485f6d69392428cd8bbb4cbc035ddea5520ad5",
-      "lastUpdated": "2026-12-16",
-      "upstreamSemver": "0.3.1",
       "abi": 14,
-      "owners": [
-        "ember-tooling"
-      ],
-      "capabilities": {
-        "buildFromSource": true,
-        "customScanner": false,
-        "sourceArchive": true,
-        "wasm": false
-      },
       "artifacts": [
         {
-          "kind": "source-archive",
-          "format": "tar.gz"
+          "format": "tar.gz",
+          "kind": "source-archive"
         }
-      ],
-      "bundledQueryKinds": [
-        "highlights",
-        "locals",
-        "tags"
       ],
       "bundledQueries": {
         "highlights": [
@@ -5616,7 +5594,29 @@
         ]
       },
       "bundledQueryEditors": [],
-      "summary": "Real parser repo snapshot. highlights, locals, tags queries. Latest release tag 0.3.1. Grammar path ./."
+      "bundledQueryKinds": [
+        "highlights",
+        "locals",
+        "tags"
+      ],
+      "capabilities": {
+        "buildFromSource": true,
+        "customScanner": false,
+        "sourceArchive": true,
+        "wasm": false
+      },
+      "id": "parser-glimmer-typescript",
+      "language": "glimmer-typescript",
+      "lastUpdated": "2026-12-16",
+      "name": "GlimmerTypescript",
+      "owners": [
+        "ember-tooling"
+      ],
+      "package": "github.com/ember-tooling/tree-sitter-glimmer-typescript",
+      "sourceCommit": "d4485f6d69392428cd8bbb4cbc035ddea5520ad5",
+      "summary": "Real parser repo snapshot. highlights, locals, tags queries. Latest release tag 0.3.1. Grammar path ./.",
+      "upstreamSemver": "0.3.1",
+      "version": "git-d4485f6"
     },
     {
       "abi": 14,
@@ -10006,12 +10006,32 @@
       "version": "git-41ff24a"
     },
     {
+      "id": "parser-matlab",
+      "name": "Matlab",
+      "language": "matlab",
+      "package": "github.com/acristoffers/tree-sitter-matlab",
+      "version": "git-0027368",
+      "sourceCommit": "002736822c8ed98e008e91ec738267472de3c4cb",
+      "lastUpdated": "2026-12-17",
+      "upstreamSemver": "1.3.4",
       "abi": 15,
+      "owners": [
+        "acristoffers"
+      ],
+      "capabilities": {
+        "buildFromSource": true,
+        "customScanner": true,
+        "sourceArchive": true,
+        "wasm": false
+      },
       "artifacts": [
         {
-          "format": "tar.gz",
-          "kind": "source-archive"
+          "kind": "source-archive",
+          "format": "tar.gz"
         }
+      ],
+      "bundledQueryKinds": [
+        "highlights"
       ],
       "bundledQueries": {
         "highlights": [
@@ -10021,27 +10041,7 @@
       "bundledQueryEditors": [
         "neovim"
       ],
-      "bundledQueryKinds": [
-        "highlights"
-      ],
-      "capabilities": {
-        "buildFromSource": true,
-        "customScanner": true,
-        "sourceArchive": true,
-        "wasm": false
-      },
-      "id": "parser-matlab",
-      "language": "matlab",
-      "lastUpdated": "2026-11-20",
-      "name": "Matlab",
-      "owners": [
-        "acristoffers"
-      ],
-      "package": "github.com/acristoffers/tree-sitter-matlab",
-      "sourceCommit": "1bdb8cf5e73620892a199f659ceb9c06d02e4b2f",
-      "summary": "Real parser repo snapshot. highlights queries. Latest release tag 1.3.4.",
-      "upstreamSemver": "1.3.4",
-      "version": "git-1bdb8cf"
+      "summary": "Real parser repo snapshot. highlights queries. Latest release tag 1.3.4."
     },
     {
       "abi": 15,
@@ -13245,34 +13245,34 @@
       "version": "git-58a2279"
     },
     {
-      "id": "parser-racket",
-      "name": "Racket",
-      "language": "racket",
-      "package": "github.com/6cdh/tree-sitter-racket",
-      "version": "git-5306401",
-      "sourceCommit": "530640107e733f2fcac6ba63c505331d886b45d4",
-      "lastUpdated": "2026-12-16",
-      "upstreamSemver": "0.25.0",
       "abi": 15,
-      "owners": [
-        "6cdh"
+      "artifacts": [
+        {
+          "format": "tar.gz",
+          "kind": "source-archive"
+        }
       ],
+      "bundledQueries": {},
+      "bundledQueryEditors": [],
+      "bundledQueryKinds": [],
       "capabilities": {
         "buildFromSource": true,
         "customScanner": true,
         "sourceArchive": true,
         "wasm": false
       },
-      "artifacts": [
-        {
-          "kind": "source-archive",
-          "format": "tar.gz"
-        }
+      "id": "parser-racket",
+      "language": "racket",
+      "lastUpdated": "2026-12-16",
+      "name": "Racket",
+      "owners": [
+        "6cdh"
       ],
-      "bundledQueryKinds": [],
-      "bundledQueries": {},
-      "bundledQueryEditors": [],
-      "summary": "Real parser repo snapshot. No bundled query files detected. Latest release tag 0.25.0."
+      "package": "github.com/6cdh/tree-sitter-racket",
+      "sourceCommit": "530640107e733f2fcac6ba63c505331d886b45d4",
+      "summary": "Real parser repo snapshot. No bundled query files detected. Latest release tag 0.25.0.",
+      "upstreamSemver": "0.25.0",
+      "version": "git-5306401"
     },
     {
       "abi": 15,
@@ -15283,32 +15283,12 @@
       "version": "git-0f66ff5"
     },
     {
-      "id": "parser-sql",
-      "name": "SQL",
-      "language": "sql",
-      "package": "github.com/DerekStride/tree-sitter-sql",
-      "version": "git-6d4b4c1",
-      "sourceCommit": "6d4b4c1d6000050a2dc6c3fb33b30cfdd8ae6a97",
-      "lastUpdated": "2026-12-16",
-      "upstreamSemver": "0.3.13",
       "abi": null,
-      "owners": [
-        "DerekStride"
-      ],
-      "capabilities": {
-        "buildFromSource": true,
-        "customScanner": true,
-        "sourceArchive": true,
-        "wasm": false
-      },
       "artifacts": [
         {
-          "kind": "source-archive",
-          "format": "tar.gz"
+          "format": "tar.gz",
+          "kind": "source-archive"
         }
-      ],
-      "bundledQueryKinds": [
-        "highlights"
       ],
       "bundledQueries": {
         "highlights": [
@@ -15316,7 +15296,27 @@
         ]
       },
       "bundledQueryEditors": [],
-      "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.3.13."
+      "bundledQueryKinds": [
+        "highlights"
+      ],
+      "capabilities": {
+        "buildFromSource": true,
+        "customScanner": true,
+        "sourceArchive": true,
+        "wasm": false
+      },
+      "id": "parser-sql",
+      "language": "sql",
+      "lastUpdated": "2026-12-16",
+      "name": "SQL",
+      "owners": [
+        "DerekStride"
+      ],
+      "package": "github.com/DerekStride/tree-sitter-sql",
+      "sourceCommit": "6d4b4c1d6000050a2dc6c3fb33b30cfdd8ae6a97",
+      "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.3.13.",
+      "upstreamSemver": "0.3.13",
+      "version": "git-6d4b4c1"
     },
     {
       "abi": 14,
@@ -15349,21 +15349,17 @@
       "version": "git-072c969"
     },
     {
+      "id": "parser-ssh-client-config",
+      "name": "SshClientConfig",
+      "language": "ssh-client-config",
+      "package": "github.com/metio/tree-sitter-ssh-client-config",
+      "version": "git-c7a5e62",
+      "sourceCommit": "c7a5e62c04f82f31402bf210e37175d98c71eb52",
+      "lastUpdated": "2026-12-14",
+      "upstreamSemver": "2026.12.17",
       "abi": 14,
-      "artifacts": [
-        {
-          "format": "tar.gz",
-          "kind": "source-archive"
-        }
-      ],
-      "bundledQueries": {
-        "highlights": [
-          "queries/highlights.scm"
-        ]
-      },
-      "bundledQueryEditors": [],
-      "bundledQueryKinds": [
-        "highlights"
+      "owners": [
+        "metio"
       ],
       "capabilities": {
         "buildFromSource": true,
@@ -15371,18 +15367,22 @@
         "sourceArchive": true,
         "wasm": false
       },
-      "id": "parser-ssh-client-config",
-      "language": "ssh-client-config",
-      "lastUpdated": "2026-12-14",
-      "name": "SshClientConfig",
-      "owners": [
-        "metio"
+      "artifacts": [
+        {
+          "kind": "source-archive",
+          "format": "tar.gz"
+        }
       ],
-      "package": "github.com/metio/tree-sitter-ssh-client-config",
-      "sourceCommit": "c7a5e62c04f82f31402bf210e37175d98c71eb52",
-      "summary": "Real parser repo snapshot. highlights queries. Latest release tag 2026.12.10.",
-      "upstreamSemver": "2026.12.10",
-      "version": "git-c7a5e62"
+      "bundledQueryKinds": [
+        "highlights"
+      ],
+      "bundledQueries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "bundledQueryEditors": [],
+      "summary": "Real parser repo snapshot. highlights queries. Latest release tag 2026.12.17."
     },
     {
       "abi": 15,
