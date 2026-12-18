@@ -61,7 +61,7 @@ export const NVIM_TEXTOBJECTS_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "textobjects"
     ],
     "testedParserRefs": [
-      "github.com/uyha/tree-sitter-cmake@git-a3ec2b2"
+      "github.com/uyha/tree-sitter-cmake@git-v0.7.6"
     ]
   },
   {
@@ -88,7 +88,7 @@ export const NVIM_TEXTOBJECTS_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "textobjects"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter-grammars/tree-sitter-cuda@git-d58080a"
+      "github.com/tree-sitter-grammars/tree-sitter-cuda@git-v0.21.2"
     ]
   },
   {
@@ -139,7 +139,7 @@ export const NVIM_TEXTOBJECTS_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "textobjects"
     ],
     "testedParserRefs": [
-      "github.com/simonvic/tree-sitter-enforce@git-f6daecc"
+      "github.com/simonvic/tree-sitter-enforce@git-v0.4.1"
     ]
   },
   {
@@ -220,7 +220,7 @@ export const NVIM_TEXTOBJECTS_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "textobjects"
     ],
     "testedParserRefs": [
-      "github.com/stefanvanburen/tree-sitter-go@git-228db22"
+      "github.com/stefanvanburen/tree-sitter-go@git-v0.25.2"
     ]
   },
   {
@@ -406,7 +406,7 @@ export const NVIM_TEXTOBJECTS_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "textobjects"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter/tree-sitter-ocaml@git-a1c562e"
+      "github.com/tree-sitter/tree-sitter-ocaml@git-v0.26.0"
     ]
   },
   {
@@ -424,7 +424,7 @@ export const NVIM_TEXTOBJECTS_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "textobjects"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter-perl/tree-sitter-perl@git-958801e"
+      "github.com/tree-sitter-perl/tree-sitter-perl@git-v2.1.3"
     ]
   },
   {
@@ -433,7 +433,7 @@ export const NVIM_TEXTOBJECTS_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "textobjects"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter/tree-sitter-php@git-c1e1349"
+      "github.com/tree-sitter/tree-sitter-php@git-v0.25.2"
     ]
   },
   {
@@ -442,7 +442,7 @@ export const NVIM_TEXTOBJECTS_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "textobjects"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter/tree-sitter-php@git-c1e1349"
+      "github.com/tree-sitter/tree-sitter-php@git-v0.25.2"
     ]
   },
   {
@@ -478,7 +478,7 @@ export const NVIM_TEXTOBJECTS_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "textobjects"
     ],
     "testedParserRefs": [
-      "github.com/r-lib/tree-sitter-r@git-58a2279"
+      "github.com/r-lib/tree-sitter-r@git-v1.3.0"
     ]
   },
   {
@@ -523,7 +523,7 @@ export const NVIM_TEXTOBJECTS_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "textobjects"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter/tree-sitter-scala@git-f5d6aad"
+      "github.com/tree-sitter/tree-sitter-scala@git-v0.26.1"
     ]
   },
   {
@@ -703,7 +703,7 @@ export const NVIM_TEXTOBJECTS_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "textobjects"
     ],
     "testedParserRefs": [
-      "github.com/georgeharker/tree-sitter-zsh@git-77eee01"
+      "github.com/georgeharker/tree-sitter-zsh@git-v0.64.3"
     ]
   }
 ];
