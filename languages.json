@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-19",
   "kind": "prototype-languages",
   "count": 543,
   "items": [
@@ -5671,8 +5671,8 @@
     },
     {
       "language": "luau",
-      "parserCount": 2,
-      "queryPackCount": 3,
+      "parserCount": 3,
+      "queryPackCount": 4,
       "editors": [
         "helix",
         "lapce",
@@ -5688,6 +5688,7 @@
       ],
       "queryRoots": [
         "helix-queries",
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": true,

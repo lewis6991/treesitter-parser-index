@@ -212,7 +212,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/sgruszka/tree-sitter-bpftrace@git-v0.6.1"
+      "github.com/sgruszka/tree-sitter-bpftrace@git-v0.6.2"
     ]
   },
   {
@@ -261,7 +261,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter/tree-sitter-c-sharp@git-v0.24.0"
+      "github.com/tree-sitter/tree-sitter-c-sharp@git-v0.25.0"
     ]
   },
   {
@@ -273,7 +273,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/opa-oz/tree-sitter-caddy@git-2686186"
+      "github.com/opa-oz/tree-sitter-caddy@git-2b0dd90"
     ]
   },
   {
@@ -615,7 +615,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/glehmann/tree-sitter-earthfile@git-5baef88"
+      "github.com/glehmann/tree-sitter-earthfile@git-19724a9"
     ]
   },
   {
@@ -679,7 +679,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/elixir-lang/tree-sitter-elixir@git-549a016"
+      "github.com/elixir-lang/tree-sitter-elixir@git-2dbaf8f"
     ]
   },
   {
@@ -1035,7 +1035,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/ember-tooling/tree-sitter-glimmer-typescript@git-12d9894"
+      "github.com/ember-tooling/tree-sitter-glimmer-typescript@git-d4485f6"
     ]
   },
   {
@@ -1510,7 +1510,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/rmuir/tree-sitter-javadoc@git-d2b4d37"
+      "github.com/rmuir/tree-sitter-javadoc@git-13287f1"
     ]
   },
   {
@@ -1930,7 +1930,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/acristoffers/tree-sitter-matlab@git-1bdb8cf"
+      "github.com/acristoffers/tree-sitter-matlab@git-04fc94a"
     ]
   },
   {
@@ -1975,7 +1975,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/artagnon/tree-sitter-mlir@git-e20d416"
+      "github.com/artagnon/tree-sitter-mlir@git-79ca0a3"
     ]
   },
   {
@@ -2054,7 +2054,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/nix-community/tree-sitter-nix@git-5c5a01a"
+      "github.com/nix-community/tree-sitter-nix@git-a122db1"
     ]
   },
   {
@@ -2079,7 +2079,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/nushell/tree-sitter-nu@git-5a5f9c2"
+      "github.com/nushell/tree-sitter-nu@git-9981702"
     ]
   },
   {
@@ -2195,7 +2195,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter-perl/tree-sitter-perl@git-v2.1.3"
+      "github.com/tree-sitter-perl/tree-sitter-perl@git-v2.1.4"
     ]
   },
   {
@@ -2391,7 +2391,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/zealot128/tree-sitter-pug@git-13e9195"
+      "github.com/zealot128/tree-sitter-pug@git-27d9808"
     ]
   },
   {
@@ -2508,7 +2508,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/6cdh/tree-sitter-racket@git-b3cbbde"
+      "github.com/6cdh/tree-sitter-racket@git-5306401"
     ]
   },
   {
@@ -2654,7 +2654,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/Hubro/tree-sitter-robot@git-v1.3.0"
+      "github.com/Hubro/tree-sitter-robot@git-85c0bf6"
     ]
   },
   {
@@ -2676,7 +2676,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/faldor20/tree-sitter-roc@git-40e52f3"
+      "github.com/faldor20/tree-sitter-roc@git-dbff3e8"
     ]
   },
   {
@@ -2956,7 +2956,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/DerekStride/tree-sitter-sql@git-2d08852"
+      "github.com/DerekStride/tree-sitter-sql@git-df94628"
     ]
   },
   {
@@ -3125,7 +3125,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/gmlarumbe/tree-sitter-systemverilog@git-ad3921b"
+      "github.com/gmlarumbe/tree-sitter-systemverilog@git-2cb57bd"
     ]
   },
   {
@@ -3200,7 +3200,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/vrischmann/tree-sitter-templ@git-825362e"
+      "github.com/vrischmann/tree-sitter-templ@git-2121fb0"
     ]
   },
   {
@@ -3422,7 +3422,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/kylegoetz/tree-sitter-unison@git-f336027"
+      "github.com/kylegoetz/tree-sitter-unison@git-bd38522"
     ]
   },
   {
@@ -3705,7 +3705,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "indents"
     ],
     "testedParserRefs": [
-      "github.com/kristoff-it/ziggy@git-4353b20"
+      "github.com/kristoff-it/ziggy@git-7fc62a5"
     ]
   },
   {
@@ -3715,7 +3715,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "indents"
     ],
     "testedParserRefs": [
-      "github.com/kristoff-it/ziggy@git-4353b20"
+      "github.com/kristoff-it/ziggy@git-7fc62a5"
     ]
   },
   {

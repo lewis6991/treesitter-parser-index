@@ -43,7 +43,7 @@ export const NVIM_CONTEXT_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "context"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter/tree-sitter-c-sharp@git-v0.24.0"
+      "github.com/tree-sitter/tree-sitter-c-sharp@git-v0.25.0"
     ]
   },
   {
@@ -151,7 +151,7 @@ export const NVIM_CONTEXT_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "context"
     ],
     "testedParserRefs": [
-      "github.com/elixir-lang/tree-sitter-elixir@git-549a016"
+      "github.com/elixir-lang/tree-sitter-elixir@git-2dbaf8f"
     ]
   },
   {
@@ -430,7 +430,7 @@ export const NVIM_CONTEXT_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "context"
     ],
     "testedParserRefs": [
-      "github.com/acristoffers/tree-sitter-matlab@git-1bdb8cf"
+      "github.com/acristoffers/tree-sitter-matlab@git-04fc94a"
     ]
   },
   {
@@ -448,7 +448,7 @@ export const NVIM_CONTEXT_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "context"
     ],
     "testedParserRefs": [
-      "github.com/nix-community/tree-sitter-nix@git-5c5a01a"
+      "github.com/nix-community/tree-sitter-nix@git-a122db1"
     ]
   },
   {
@@ -457,7 +457,7 @@ export const NVIM_CONTEXT_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "context"
     ],
     "testedParserRefs": [
-      "github.com/nushell/tree-sitter-nu@git-5a5f9c2"
+      "github.com/nushell/tree-sitter-nu@git-9981702"
     ]
   },
   {
@@ -610,7 +610,7 @@ export const NVIM_CONTEXT_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "context"
     ],
     "testedParserRefs": [
-      "github.com/DerekStride/tree-sitter-sql@git-2d08852"
+      "github.com/DerekStride/tree-sitter-sql@git-df94628"
     ]
   },
   {
@@ -646,7 +646,7 @@ export const NVIM_CONTEXT_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "context"
     ],
     "testedParserRefs": [
-      "github.com/gmlarumbe/tree-sitter-systemverilog@git-ad3921b"
+      "github.com/gmlarumbe/tree-sitter-systemverilog@git-2cb57bd"
     ]
   },
   {
@@ -682,7 +682,7 @@ export const NVIM_CONTEXT_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "context"
     ],
     "testedParserRefs": [
-      "github.com/vrischmann/tree-sitter-templ@git-825362e"
+      "github.com/vrischmann/tree-sitter-templ@git-2121fb0"
     ]
   },
   {
