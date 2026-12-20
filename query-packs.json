@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19",
+  "generatedAt": "2026-12-20",
   "kind": "prototype-query-packs",
   "count": 266,
   "items": [
@@ -7,7 +7,7 @@
       "id": "pack-neovim-treesitter-runtime",
       "name": "nvim-treesitter",
       "package": "github.com/nvim-treesitter/nvim-treesitter",
-      "version": "git-dcd974b",
+      "version": "git-ac130d8",
       "languages": [
         "ada",
         "agda",
@@ -13678,7 +13678,7 @@
       "id": "pack-parser-parser-carve",
       "name": "Carve Parser Bundle",
       "package": "github.com/markup-carve/tree-sitter-carve",
-      "version": "git-00216d5",
+      "version": "git-8df8b96",
       "languages": [
         "carve"
       ],
@@ -13714,7 +13714,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/markup-carve/tree-sitter-carve@git-00216d5"
+          "github.com/markup-carve/tree-sitter-carve@git-8df8b96"
         ]
       },
       "summary": "highlights, tags queries ship with the parser repository."
@@ -14535,7 +14535,7 @@
       "id": "pack-parser-parser-cuda",
       "name": "CUDA Parser Bundle",
       "package": "github.com/tree-sitter-grammars/tree-sitter-cuda",
-      "version": "git-789499e",
+      "version": "git-6f98196",
       "languages": [
         "cuda"
       ],
@@ -14566,7 +14566,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/tree-sitter-grammars/tree-sitter-cuda@git-789499e"
+          "github.com/tree-sitter-grammars/tree-sitter-cuda@git-6f98196"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
@@ -18364,11 +18364,11 @@
         "tags"
       ],
       "queries": {
-        "tags": [
-          "queries/tags.scm"
-        ],
         "highlights": [
           "queries/highlights.scm"
+        ],
+        "tags": [
+          "queries/tags.scm"
         ]
       },
       "parserCompatibility": {
@@ -21506,7 +21506,7 @@
       "id": "pack-parser-parser-tera",
       "name": "Tera Parser Bundle",
       "package": "github.com/uncenter/tree-sitter-tera",
-      "version": "git-5fff136",
+      "version": "git-72c5ede",
       "languages": [
         "tera"
       ],
@@ -21547,7 +21547,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/uncenter/tree-sitter-tera@git-5fff136"
+          "github.com/uncenter/tree-sitter-tera@git-72c5ede"
         ]
       },
       "summary": "highlights, injections, locals queries ship with the parser repository."
@@ -22151,7 +22151,7 @@
       "id": "pack-parser-parser-unison",
       "name": "Unison Parser Bundle",
       "package": "github.com/kylegoetz/tree-sitter-unison",
-      "version": "git-bd38522",
+      "version": "git-b083754",
       "languages": [
         "unison"
       ],
@@ -22182,7 +22182,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/kylegoetz/tree-sitter-unison@git-bd38522"
+          "github.com/kylegoetz/tree-sitter-unison@git-b083754"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
