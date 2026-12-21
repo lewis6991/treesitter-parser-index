@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20",
+  "generatedAt": "2026-12-21",
   "kind": "prototype-languages",
   "count": 543,
   "items": [
@@ -1163,7 +1163,7 @@
     },
     {
       "language": "comment",
-      "parserCount": 1,
+      "parserCount": 2,
       "queryPackCount": 2,
       "editors": [
         "helix",
