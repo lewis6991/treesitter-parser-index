@@ -250,7 +250,7 @@ export const NVIM_CONTEXT_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "context"
     ],
     "testedParserRefs": [
-      "github.com/bkegley/tree-sitter-graphql@git-5e66e96"
+      "github.com/joowani/tree-sitter-graphql@git-b1d368c"
     ]
   },
   {
@@ -583,7 +583,7 @@ export const NVIM_CONTEXT_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "context"
     ],
     "testedParserRefs": [
-      "github.com/serenadeai/tree-sitter-scss@git-c478c68"
+      "github.com/simeonoff/tree-sitter-scss@git-db0072f"
     ]
   },
   {
@@ -763,7 +763,7 @@ export const NVIM_CONTEXT_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "context"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter-grammars/tree-sitter-vim@git-039c8d0"
+      "github.com/tree-sitter-grammars/tree-sitter-vim@git-70521bc"
     ]
   },
   {

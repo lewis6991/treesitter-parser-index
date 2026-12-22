@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-22",
   "kind": "prototype-languages",
   "count": 543,
   "items": [
@@ -653,6 +653,7 @@
         "neovim"
       ],
       "queryKinds": [
+        "folds",
         "highlights",
         "injections"
       ],
@@ -3699,7 +3700,7 @@
     },
     {
       "language": "graphql",
-      "parserCount": 1,
+      "parserCount": 2,
       "queryPackCount": 3,
       "editors": [
         "helix",
@@ -3927,7 +3928,8 @@
       ],
       "queryKinds": [
         "folds",
-        "highlights"
+        "highlights",
+        "injections"
       ],
       "queryRoots": [
         "runtime/queries"
@@ -8448,7 +8450,7 @@
     },
     {
       "language": "scss",
-      "parserCount": 2,
+      "parserCount": 3,
       "queryPackCount": 5,
       "editors": [
         "helix",
@@ -10406,6 +10408,7 @@
         "context",
         "folds",
         "highlights",
+        "indents",
         "injections",
         "locals",
         "outline"
@@ -10460,7 +10463,6 @@
       "queryRoots": [
         "after/queries",
         "queries",
-        "queries/vim",
         "runtime/queries"
       ],
       "hasWasm": true,
@@ -11105,7 +11107,8 @@
       ],
       "queryKinds": [
         "highlights",
-        "indents"
+        "indents",
+        "injections"
       ],
       "queryRoots": [
         "runtime/queries"
@@ -11122,7 +11125,8 @@
       ],
       "queryKinds": [
         "highlights",
-        "indents"
+        "indents",
+        "injections"
       ],
       "queryRoots": [
         "runtime/queries"
