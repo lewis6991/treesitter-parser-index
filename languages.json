@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22",
+  "generatedAt": "2026-12-23",
   "kind": "prototype-languages",
   "count": 543,
   "items": [
@@ -5330,8 +5330,8 @@
     },
     {
       "language": "lean",
-      "parserCount": 1,
-      "queryPackCount": 2,
+      "parserCount": 2,
+      "queryPackCount": 3,
       "editors": [
         "helix",
         "lapce"

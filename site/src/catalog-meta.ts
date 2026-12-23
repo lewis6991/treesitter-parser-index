@@ -1,10 +1,10 @@
-export const CATALOG_GENERATED_AT = '2026-12-22';
-export const NVIM_TREESITTER_VERSION = 'git-adb5e8f';
+export const CATALOG_GENERATED_AT = '2026-12-23';
+export const NVIM_TREESITTER_VERSION = 'git-ddf3ac0';
 export const NVIM_CONTEXT_VERSION = 'git-31ec3ec';
 export const NVIM_AERIAL_VERSION = 'git-2f9fb98';
 export const NVIM_MATCHUP_VERSION = 'git-0106b1a';
 export const HELIX_RUNTIME_VERSION = 'git-ffcec2e';
 export const NVIM_TEXTOBJECTS_VERSION = 'git-34c0fd6';
-export const ZED_CORE_VERSION = 'git-f8d55a0';
+export const ZED_CORE_VERSION = 'git-0608a2c';
 export const PULSAR_VERSION = 'git-79e4f1e';
-export const ZED_VERSION = 'git-f8d55a0';
+export const ZED_VERSION = 'git-0608a2c';

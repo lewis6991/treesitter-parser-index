@@ -121,7 +121,7 @@ export const NVIM_TEXTOBJECTS_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "textobjects"
     ],
     "testedParserRefs": [
-      "github.com/elixir-lang/tree-sitter-elixir@git-2dbaf8f"
+      "github.com/elixir-lang/tree-sitter-elixir@git-8361af6"
     ]
   },
   {
@@ -325,7 +325,7 @@ export const NVIM_TEXTOBJECTS_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "textobjects"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter-grammars/tree-sitter-julia@git-9b92fdd"
+      "github.com/tree-sitter-grammars/tree-sitter-julia@git-31529b0"
     ]
   },
   {
@@ -577,7 +577,7 @@ export const NVIM_TEXTOBJECTS_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "textobjects"
     ],
     "testedParserRefs": [
-      "github.com/gmlarumbe/tree-sitter-systemverilog@git-2cb57bd"
+      "github.com/gmlarumbe/tree-sitter-systemverilog@git-b9b112a"
     ]
   },
   {
