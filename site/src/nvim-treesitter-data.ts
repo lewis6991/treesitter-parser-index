@@ -1765,6 +1765,18 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     ]
   },
   {
+    "language": "lean",
+    "queryKinds": [
+      "folds",
+      "highlights",
+      "injections",
+      "locals"
+    ],
+    "testedParserRefs": [
+      "github.com/tree-sitter-grammars/tree-sitter-lean@git-06f4927"
+    ]
+  },
+  {
     "language": "ledger",
     "queryKinds": [
       "folds",
@@ -3524,11 +3536,12 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
   {
     "language": "vimdoc",
     "queryKinds": [
+      "folds",
       "highlights",
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/neovim/tree-sitter-vimdoc@git-cf5f037"
+      "github.com/neovim/tree-sitter-vimdoc@git-b2d85c1"
     ]
   },
   {

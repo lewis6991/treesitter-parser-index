@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23",
+  "generatedAt": "2026-12-24",
   "kind": "prototype-languages",
   "count": 543,
   "items": [
@@ -5331,10 +5331,11 @@
     {
       "language": "lean",
       "parserCount": 2,
-      "queryPackCount": 3,
+      "queryPackCount": 4,
       "editors": [
         "helix",
-        "lapce"
+        "lapce",
+        "neovim"
       ],
       "queryKinds": [
         "folds",
@@ -10476,6 +10477,7 @@
         "neovim"
       ],
       "queryKinds": [
+        "folds",
         "highlights",
         "injections",
         "outline"

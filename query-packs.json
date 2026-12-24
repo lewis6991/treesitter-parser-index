@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23",
+  "generatedAt": "2026-12-24",
   "kind": "prototype-query-packs",
   "count": 267,
   "items": [
@@ -7,7 +7,7 @@
       "id": "pack-neovim-treesitter-runtime",
       "name": "nvim-treesitter",
       "package": "github.com/nvim-treesitter/nvim-treesitter",
-      "version": "git-ddf3ac0",
+      "version": "git-e5761b2",
       "languages": [
         "ada",
         "agda",
@@ -161,6 +161,7 @@
         "kusto",
         "lalrpop",
         "latex",
+        "lean",
         "ledger",
         "leo",
         "linkerscript",
@@ -332,7 +333,7 @@
         "ziggy_schema",
         "zsh"
       ],
-      "languageCount": 322,
+      "languageCount": 323,
       "languageDetails": [
         {
           "language": "ada",
@@ -2098,6 +2099,18 @@
           ]
         },
         {
+          "language": "lean",
+          "queryKinds": [
+            "folds",
+            "highlights",
+            "injections",
+            "locals"
+          ],
+          "testedParserRefs": [
+            "github.com/tree-sitter-grammars/tree-sitter-lean@git-06f4927"
+          ]
+        },
+        {
           "language": "ledger",
           "queryKinds": [
             "folds",
@@ -3857,11 +3870,12 @@
         {
           "language": "vimdoc",
           "queryKinds": [
+            "folds",
             "highlights",
             "injections"
           ],
           "testedParserRefs": [
-            "github.com/neovim/tree-sitter-vimdoc@git-cf5f037"
+            "github.com/neovim/tree-sitter-vimdoc@git-b2d85c1"
           ]
         },
         {
@@ -4096,7 +4110,7 @@
         "locals": "runtime/queries/{language}/locals.scm"
       },
       "parserCompatibility": {},
-      "summary": "Queries live under runtime/queries for 322 languages."
+      "summary": "Queries live under runtime/queries for 323 languages."
     },
     {
       "id": "pack-neovim-textobjects",
@@ -12474,7 +12488,7 @@
       "id": "pack-zed-core-runtime",
       "name": "Zed Core Grammars",
       "package": "github.com/zed-industries/zed",
-      "version": "git-0608a2c",
+      "version": "git-51241d4",
       "languages": [
         "bash",
         "c",
@@ -12812,7 +12826,7 @@
       "id": "pack-zed-glsl-glsl",
       "name": "Zed Glsl Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-0608a2c",
+      "version": "git-51241d4",
       "languages": [
         "glsl"
       ],
@@ -12859,7 +12873,7 @@
       "id": "pack-zed-html-html",
       "name": "Zed Html Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-0608a2c",
+      "version": "git-51241d4",
       "languages": [
         "html"
       ],
@@ -12914,7 +12928,7 @@
       "id": "pack-zed-proto-proto",
       "name": "Zed Proto Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-0608a2c",
+      "version": "git-51241d4",
       "languages": [
         "proto"
       ],
@@ -13336,7 +13350,7 @@
       "id": "pack-parser-parser-konomanoasa-bash-bash",
       "name": "Bash Parser Bundle",
       "package": "github.com/konomanoasa/tree-sitter-bash",
-      "version": "git-04a4784",
+      "version": "git-dac4ad8",
       "languages": [
         "bash"
       ],
@@ -13367,7 +13381,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/konomanoasa/tree-sitter-bash@git-04a4784"
+          "github.com/konomanoasa/tree-sitter-bash@git-dac4ad8"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
@@ -14310,7 +14324,7 @@
       "id": "pack-parser-parser-cpp",
       "name": "CPP Parser Bundle",
       "package": "github.com/tree-sitter/tree-sitter-cpp",
-      "version": "git-c009222",
+      "version": "git-70095df",
       "languages": [
         "cpp"
       ],
@@ -14351,7 +14365,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/tree-sitter/tree-sitter-cpp@git-c009222"
+          "github.com/tree-sitter/tree-sitter-cpp@git-70095df"
         ]
       },
       "summary": "highlights, injections, tags queries ship with the parser repository."
@@ -14360,7 +14374,7 @@
       "id": "pack-parser-parser-c-sharp",
       "name": "CSharp Parser Bundle",
       "package": "github.com/tree-sitter/tree-sitter-c-sharp",
-      "version": "git-d029bdb",
+      "version": "git-5d0a9d9",
       "languages": [
         "c-sharp"
       ],
@@ -14394,11 +14408,11 @@
         "highlights": [
           "queries/highlights.scm"
         ],
-        "injections": [
-          "queries/injections.scm"
-        ],
         "locals": [
           "queries/locals.scm"
+        ],
+        "injections": [
+          "queries/injections.scm"
         ],
         "tags": [
           "queries/tags.scm"
@@ -14406,7 +14420,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/tree-sitter/tree-sitter-c-sharp@git-d029bdb"
+          "github.com/tree-sitter/tree-sitter-c-sharp@git-5d0a9d9"
         ]
       },
       "summary": "highlights, injections, locals, tags queries ship with the parser repository."
@@ -17106,7 +17120,7 @@
       "id": "pack-parser-parser-tree-sitter-grammars-julia-julia",
       "name": "Julia Parser Bundle",
       "package": "github.com/tree-sitter-grammars/tree-sitter-julia",
-      "version": "git-31529b0",
+      "version": "git-6a23d82",
       "languages": [
         "julia"
       ],
@@ -17147,7 +17161,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/tree-sitter-grammars/tree-sitter-julia@git-31529b0"
+          "github.com/tree-sitter-grammars/tree-sitter-julia@git-6a23d82"
         ]
       },
       "summary": "highlights, injections, locals queries ship with the parser repository."
@@ -17820,7 +17834,7 @@
       "id": "pack-parser-parser-0hirume-luau-luau",
       "name": "Luau Parser Bundle",
       "package": "github.com/0hirume/tree-sitter-luau",
-      "version": "git-846346d",
+      "version": "git-b15ac60",
       "languages": [
         "luau"
       ],
@@ -17861,7 +17875,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/0hirume/tree-sitter-luau@git-846346d"
+          "github.com/0hirume/tree-sitter-luau@git-b15ac60"
         ]
       },
       "summary": "highlights, injections, locals queries ship with the parser repository."
@@ -19034,7 +19048,7 @@
       "id": "pack-parser-parser-php",
       "name": "PHP Parser Bundle",
       "package": "github.com/tree-sitter/tree-sitter-php",
-      "version": "git-c1e1349",
+      "version": "git-5c10d02",
       "languages": [
         "php"
       ],
@@ -19076,7 +19090,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/tree-sitter/tree-sitter-php@git-c1e1349"
+          "github.com/tree-sitter/tree-sitter-php@git-5c10d02"
         ]
       },
       "summary": "highlights, injections, tags queries ship with the parser repository."
@@ -19085,7 +19099,7 @@
       "id": "pack-parser-parser-php-only",
       "name": "PHP_Only Parser Bundle",
       "package": "github.com/tree-sitter/tree-sitter-php",
-      "version": "git-c1e1349",
+      "version": "git-5c10d02",
       "languages": [
         "php_only"
       ],
@@ -19126,7 +19140,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/tree-sitter/tree-sitter-php@git-c1e1349"
+          "github.com/tree-sitter/tree-sitter-php@git-5c10d02"
         ]
       },
       "summary": "highlights, injections, tags queries ship with the parser repository."
@@ -19320,7 +19334,7 @@
       "id": "pack-parser-parser-posix-awk",
       "name": "Posix Awk Parser Bundle",
       "package": "github.com/konomanoasa/tree-sitter-posix-awk",
-      "version": "git-79be306",
+      "version": "git-22dd343",
       "languages": [
         "posix_awk"
       ],
@@ -19351,7 +19365,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/konomanoasa/tree-sitter-posix-awk@git-79be306"
+          "github.com/konomanoasa/tree-sitter-posix-awk@git-22dd343"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
@@ -20037,7 +20051,7 @@
       "id": "pack-parser-parser-rescript",
       "name": "ReScript Parser Bundle",
       "package": "github.com/rescript-lang/tree-sitter-rescript",
-      "version": "git-d93f5cb",
+      "version": "git-d23cd68",
       "languages": [
         "rescript"
       ],
@@ -20078,7 +20092,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/rescript-lang/tree-sitter-rescript@git-d93f5cb"
+          "github.com/rescript-lang/tree-sitter-rescript@git-d23cd68"
         ]
       },
       "summary": "highlights, injections, locals queries ship with the parser repository."
@@ -22506,7 +22520,7 @@
       "id": "pack-parser-parser-vimdoc",
       "name": "Vimdoc Parser Bundle",
       "package": "github.com/neovim/tree-sitter-vimdoc",
-      "version": "git-cf5f037",
+      "version": "git-b2d85c1",
       "languages": [
         "vimdoc"
       ],
@@ -22544,7 +22558,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/neovim/tree-sitter-vimdoc@git-cf5f037"
+          "github.com/neovim/tree-sitter-vimdoc@git-b2d85c1"
         ]
       },
       "summary": "highlights, injections queries ship with the parser repository."
