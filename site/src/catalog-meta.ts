@@ -1,4 +1,4 @@
-export const CATALOG_GENERATED_AT = '2026-12-24';
+export const CATALOG_GENERATED_AT = '2026-12-25';
 export const NVIM_TREESITTER_VERSION = 'git-e5761b2';
 export const NVIM_CONTEXT_VERSION = 'git-31ec3ec';
 export const NVIM_AERIAL_VERSION = 'git-2f9fb98';

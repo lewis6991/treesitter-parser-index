@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24",
+  "generatedAt": "2026-12-25",
   "kind": "prototype-query-packs",
   "count": 267,
   "items": [
@@ -13697,7 +13697,7 @@
       "id": "pack-parser-parser-carve",
       "name": "Carve Parser Bundle",
       "package": "github.com/markup-carve/tree-sitter-carve",
-      "version": "git-8df8b96",
+      "version": "git-319af4b",
       "languages": [
         "carve"
       ],
@@ -13733,7 +13733,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/markup-carve/tree-sitter-carve@git-8df8b96"
+          "github.com/markup-carve/tree-sitter-carve@git-319af4b"
         ]
       },
       "summary": "highlights, tags queries ship with the parser repository."
@@ -14408,11 +14408,11 @@
         "highlights": [
           "queries/highlights.scm"
         ],
-        "locals": [
-          "queries/locals.scm"
-        ],
         "injections": [
           "queries/injections.scm"
+        ],
+        "locals": [
+          "queries/locals.scm"
         ],
         "tags": [
           "queries/tags.scm"
@@ -18104,7 +18104,7 @@
       "id": "pack-parser-parser-matlab",
       "name": "Matlab Parser Bundle",
       "package": "github.com/acristoffers/tree-sitter-matlab",
-      "version": "git-04fc94a",
+      "version": "git-057bdcc",
       "languages": [
         "matlab"
       ],
@@ -18137,7 +18137,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/acristoffers/tree-sitter-matlab@git-04fc94a"
+          "github.com/acristoffers/tree-sitter-matlab@git-057bdcc"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
@@ -20576,7 +20576,7 @@
       "id": "pack-parser-parser-sed-ere",
       "name": "Sed Ere Parser Bundle",
       "package": "github.com/konomanoasa/tree-sitter-sed",
-      "version": "git-b3f569d",
+      "version": "git-64f828b",
       "languages": [
         "sed_ere"
       ],
@@ -20607,7 +20607,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/konomanoasa/tree-sitter-sed@git-b3f569d"
+          "github.com/konomanoasa/tree-sitter-sed@git-64f828b"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
@@ -20616,7 +20616,7 @@
       "id": "pack-parser-parser-sed",
       "name": "Sed Parser Bundle",
       "package": "github.com/konomanoasa/tree-sitter-sed",
-      "version": "git-b3f569d",
+      "version": "git-64f828b",
       "languages": [
         "sed"
       ],
@@ -20647,7 +20647,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/konomanoasa/tree-sitter-sed@git-b3f569d"
+          "github.com/konomanoasa/tree-sitter-sed@git-64f828b"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
@@ -21065,7 +21065,7 @@
       "id": "pack-parser-parser-ssh-client-config",
       "name": "SshClientConfig Parser Bundle",
       "package": "github.com/metio/tree-sitter-ssh-client-config",
-      "version": "git-87097cc",
+      "version": "git-5e7b475",
       "languages": [
         "ssh-client-config"
       ],
@@ -21096,7 +21096,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/metio/tree-sitter-ssh-client-config@git-87097cc"
+          "github.com/metio/tree-sitter-ssh-client-config@git-5e7b475"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
