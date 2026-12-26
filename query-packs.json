@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25",
+  "generatedAt": "2026-12-26",
   "kind": "prototype-query-packs",
   "count": 267,
   "items": [
@@ -7,7 +7,7 @@
       "id": "pack-neovim-treesitter-runtime",
       "name": "nvim-treesitter",
       "package": "github.com/nvim-treesitter/nvim-treesitter",
-      "version": "git-e5761b2",
+      "version": "git-8ba77e7",
       "languages": [
         "ada",
         "agda",
@@ -596,7 +596,7 @@
             "locals"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter/tree-sitter-c-sharp@git-v0.25.0"
+            "github.com/tree-sitter/tree-sitter-c-sharp@git-v0.25.1"
           ]
         },
         {
@@ -753,7 +753,7 @@
             "locals"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter/tree-sitter-cpp@git-c009222"
+            "github.com/tree-sitter/tree-sitter-cpp@git-70095df"
           ]
         },
         {
@@ -950,7 +950,7 @@
             "injections"
           ],
           "testedParserRefs": [
-            "github.com/glehmann/tree-sitter-earthfile@git-19724a9"
+            "github.com/glehmann/tree-sitter-earthfile@git-64ab242"
           ]
         },
         {
@@ -1506,7 +1506,7 @@
             "injections"
           ],
           "testedParserRefs": [
-            "github.com/joowani/tree-sitter-graphql@git-b1d368c"
+            "github.com/joowani/tree-sitter-graphql@git-53ca05c"
           ]
         },
         {
@@ -1966,7 +1966,7 @@
             "locals"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter-grammars/tree-sitter-julia@git-31529b0"
+            "github.com/tree-sitter-grammars/tree-sitter-julia@git-6a23d82"
           ]
         },
         {
@@ -2107,7 +2107,7 @@
             "locals"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter-grammars/tree-sitter-lean@git-06f4927"
+            "github.com/tree-sitter-grammars/tree-sitter-lean@git-17e58e0"
           ]
         },
         {
@@ -2278,7 +2278,7 @@
             "locals"
           ],
           "testedParserRefs": [
-            "github.com/acristoffers/tree-sitter-matlab@git-04fc94a"
+            "github.com/acristoffers/tree-sitter-matlab@git-057bdcc"
           ]
         },
         {
@@ -2556,7 +2556,7 @@
             "locals"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter/tree-sitter-php@git-v0.25.2"
+            "github.com/tree-sitter/tree-sitter-php@git-v0.26.0"
           ]
         },
         {
@@ -2569,7 +2569,7 @@
             "locals"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter/tree-sitter-php@git-v0.25.2"
+            "github.com/tree-sitter/tree-sitter-php@git-v0.26.0"
           ]
         },
         {
@@ -2969,7 +2969,7 @@
             "locals"
           ],
           "testedParserRefs": [
-            "github.com/rescript-lang/tree-sitter-rescript@git-d93f5cb"
+            "github.com/rescript-lang/tree-sitter-rescript@git-d23cd68"
           ]
         },
         {
@@ -4251,7 +4251,7 @@
             "textobjects"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter/tree-sitter-c-sharp@git-v0.25.0"
+            "github.com/tree-sitter/tree-sitter-c-sharp@git-v0.25.1"
           ]
         },
         {
@@ -4269,7 +4269,7 @@
             "textobjects"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter/tree-sitter-cpp@git-c009222"
+            "github.com/tree-sitter/tree-sitter-cpp@git-70095df"
           ]
         },
         {
@@ -4524,7 +4524,7 @@
             "textobjects"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter-grammars/tree-sitter-julia@git-31529b0"
+            "github.com/tree-sitter-grammars/tree-sitter-julia@git-6a23d82"
           ]
         },
         {
@@ -4569,7 +4569,7 @@
             "textobjects"
           ],
           "testedParserRefs": [
-            "github.com/acristoffers/tree-sitter-matlab@git-04fc94a"
+            "github.com/acristoffers/tree-sitter-matlab@git-057bdcc"
           ]
         },
         {
@@ -4632,7 +4632,7 @@
             "textobjects"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter/tree-sitter-php@git-v0.25.2"
+            "github.com/tree-sitter/tree-sitter-php@git-v0.26.0"
           ]
         },
         {
@@ -4641,7 +4641,7 @@
             "textobjects"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter/tree-sitter-php@git-v0.25.2"
+            "github.com/tree-sitter/tree-sitter-php@git-v0.26.0"
           ]
         },
         {
@@ -5066,7 +5066,7 @@
             "context"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter/tree-sitter-c-sharp@git-v0.25.0"
+            "github.com/tree-sitter/tree-sitter-c-sharp@git-v0.25.1"
           ]
         },
         {
@@ -5102,7 +5102,7 @@
             "context"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter/tree-sitter-cpp@git-c009222"
+            "github.com/tree-sitter/tree-sitter-cpp@git-70095df"
           ]
         },
         {
@@ -5273,7 +5273,7 @@
             "context"
           ],
           "testedParserRefs": [
-            "github.com/joowani/tree-sitter-graphql@git-b1d368c"
+            "github.com/joowani/tree-sitter-graphql@git-53ca05c"
           ]
         },
         {
@@ -5381,7 +5381,7 @@
             "context"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter-grammars/tree-sitter-julia@git-31529b0"
+            "github.com/tree-sitter-grammars/tree-sitter-julia@git-6a23d82"
           ]
         },
         {
@@ -5453,7 +5453,7 @@
             "context"
           ],
           "testedParserRefs": [
-            "github.com/acristoffers/tree-sitter-matlab@git-04fc94a"
+            "github.com/acristoffers/tree-sitter-matlab@git-057bdcc"
           ]
         },
         {
@@ -5525,7 +5525,7 @@
             "context"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter/tree-sitter-php@git-v0.25.2"
+            "github.com/tree-sitter/tree-sitter-php@git-v0.26.0"
           ]
         },
         {
@@ -5534,7 +5534,7 @@
             "context"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter/tree-sitter-php@git-v0.25.2"
+            "github.com/tree-sitter/tree-sitter-php@git-v0.26.0"
           ]
         },
         {
@@ -5858,7 +5858,7 @@
       "id": "pack-neovim-aerial",
       "name": "aerial.nvim",
       "package": "github.com/stevearc/aerial.nvim",
-      "version": "git-2f9fb98",
+      "version": "git-ca2041d",
       "languages": [
         "bash",
         "c",
@@ -12488,7 +12488,7 @@
       "id": "pack-zed-core-runtime",
       "name": "Zed Core Grammars",
       "package": "github.com/zed-industries/zed",
-      "version": "git-51241d4",
+      "version": "git-653d9b9",
       "languages": [
         "bash",
         "c",
@@ -12826,7 +12826,7 @@
       "id": "pack-zed-glsl-glsl",
       "name": "Zed Glsl Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-51241d4",
+      "version": "git-653d9b9",
       "languages": [
         "glsl"
       ],
@@ -12873,7 +12873,7 @@
       "id": "pack-zed-html-html",
       "name": "Zed Html Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-51241d4",
+      "version": "git-653d9b9",
       "languages": [
         "html"
       ],
@@ -12928,7 +12928,7 @@
       "id": "pack-zed-proto-proto",
       "name": "Zed Proto Extension",
       "package": "github.com/zed-industries/zed",
-      "version": "git-51241d4",
+      "version": "git-653d9b9",
       "languages": [
         "proto"
       ],
@@ -18281,7 +18281,7 @@
       "id": "pack-parser-parser-mlir",
       "name": "Mlir Parser Bundle",
       "package": "github.com/artagnon/tree-sitter-mlir",
-      "version": "git-883387b",
+      "version": "git-1750e08",
       "languages": [
         "mlir"
       ],
@@ -18317,7 +18317,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/artagnon/tree-sitter-mlir@git-883387b"
+          "github.com/artagnon/tree-sitter-mlir@git-1750e08"
         ]
       },
       "summary": "highlights, locals queries ship with the parser repository."
