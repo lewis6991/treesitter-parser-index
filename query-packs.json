@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26",
+  "generatedAt": "2026-12-27",
   "kind": "prototype-query-packs",
   "count": 267,
   "items": [
@@ -13697,7 +13697,7 @@
       "id": "pack-parser-parser-carve",
       "name": "Carve Parser Bundle",
       "package": "github.com/markup-carve/tree-sitter-carve",
-      "version": "git-319af4b",
+      "version": "git-807c4e4",
       "languages": [
         "carve"
       ],
@@ -13733,7 +13733,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/markup-carve/tree-sitter-carve@git-319af4b"
+          "github.com/markup-carve/tree-sitter-carve@git-807c4e4"
         ]
       },
       "summary": "highlights, tags queries ship with the parser repository."
@@ -17974,7 +17974,7 @@
       "id": "pack-parser-parser-magik",
       "name": "Magik Parser Bundle",
       "package": "github.com/krn-robin/tree-sitter-magik",
-      "version": "git-f22f021",
+      "version": "git-2d40c82",
       "languages": [
         "magik"
       ],
@@ -18005,7 +18005,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/krn-robin/tree-sitter-magik@git-f22f021"
+          "github.com/krn-robin/tree-sitter-magik@git-2d40c82"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
@@ -21345,7 +21345,7 @@
       "id": "pack-parser-parser-swift",
       "name": "Swift Parser Bundle",
       "package": "github.com/alex-pinkus/tree-sitter-swift",
-      "version": "git-722a65a",
+      "version": "git-02f875a",
       "languages": [
         "swift"
       ],
@@ -21386,7 +21386,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/alex-pinkus/tree-sitter-swift@git-722a65a"
+          "github.com/alex-pinkus/tree-sitter-swift@git-02f875a"
         ]
       },
       "summary": "highlights, injections, locals queries ship with the parser repository."
