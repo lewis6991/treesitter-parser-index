@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-27",
+  "generatedAt": "2026-12-28",
   "kind": "prototype-languages",
-  "count": 543,
+  "count": 544,
   "items": [
     {
       "language": "_gjs",
@@ -815,7 +815,7 @@
     {
       "language": "cairo",
       "parserCount": 2,
-      "queryPackCount": 2,
+      "queryPackCount": 3,
       "editors": [
         "helix",
         "lapce",
@@ -830,6 +830,7 @@
         "textobjects"
       ],
       "queryRoots": [
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": false,
@@ -838,7 +839,7 @@
     {
       "language": "capnp",
       "parserCount": 1,
-      "queryPackCount": 3,
+      "queryPackCount": 4,
       "editors": [
         "helix",
         "lapce",
@@ -1312,7 +1313,7 @@
     {
       "language": "cpon",
       "parserCount": 2,
-      "queryPackCount": 2,
+      "queryPackCount": 3,
       "editors": [
         "helix",
         "lapce",
@@ -1326,6 +1327,7 @@
         "locals"
       ],
       "queryRoots": [
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": false,
@@ -2613,7 +2615,7 @@
     {
       "language": "firrtl",
       "parserCount": 1,
-      "queryPackCount": 1,
+      "queryPackCount": 2,
       "editors": [
         "neovim"
       ],
@@ -2625,6 +2627,7 @@
         "locals"
       ],
       "queryRoots": [
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": false,
@@ -2839,7 +2842,7 @@
     {
       "language": "func",
       "parserCount": 1,
-      "queryPackCount": 1,
+      "queryPackCount": 2,
       "editors": [
         "neovim"
       ],
@@ -2848,6 +2851,7 @@
         "injections"
       ],
       "queryRoots": [
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": false,
@@ -3405,7 +3409,7 @@
     {
       "language": "gn",
       "parserCount": 2,
-      "queryPackCount": 2,
+      "queryPackCount": 3,
       "editors": [
         "helix",
         "lapce",
@@ -3419,6 +3423,7 @@
         "locals"
       ],
       "queryRoots": [
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": false,
@@ -3792,7 +3797,7 @@
     {
       "language": "gstlaunch",
       "parserCount": 1,
-      "queryPackCount": 1,
+      "queryPackCount": 2,
       "editors": [
         "neovim"
       ],
@@ -3800,6 +3805,7 @@
         "highlights"
       ],
       "queryRoots": [
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": false,
@@ -3850,7 +3856,7 @@
     {
       "language": "hare",
       "parserCount": 2,
-      "queryPackCount": 2,
+      "queryPackCount": 3,
       "editors": [
         "helix",
         "lapce",
@@ -3865,6 +3871,7 @@
         "textobjects"
       ],
       "queryRoots": [
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": false,
@@ -3962,7 +3969,7 @@
     {
       "language": "hcl",
       "parserCount": 1,
-      "queryPackCount": 5,
+      "queryPackCount": 6,
       "editors": [
         "helix",
         "lapce",
@@ -3980,6 +3987,7 @@
       ],
       "queryRoots": [
         "queries",
+        "queries/hcl",
         "runtime/queries"
       ],
       "hasWasm": true,
@@ -5422,7 +5430,7 @@
     {
       "language": "linkerscript",
       "parserCount": 1,
-      "queryPackCount": 1,
+      "queryPackCount": 2,
       "editors": [
         "neovim"
       ],
@@ -5434,6 +5442,7 @@
         "locals"
       ],
       "queryRoots": [
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": false,
@@ -5657,7 +5666,7 @@
     {
       "language": "luap",
       "parserCount": 1,
-      "queryPackCount": 2,
+      "queryPackCount": 3,
       "editors": [
         "helix",
         "lapce",
@@ -5667,6 +5676,7 @@
         "highlights"
       ],
       "queryRoots": [
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": false,
@@ -6388,7 +6398,7 @@
     {
       "language": "nqc",
       "parserCount": 1,
-      "queryPackCount": 1,
+      "queryPackCount": 2,
       "editors": [
         "neovim"
       ],
@@ -6400,6 +6410,7 @@
         "locals"
       ],
       "queryRoots": [
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": false,
@@ -7029,6 +7040,23 @@
       "hasReleaseArtifacts": true
     },
     {
+      "language": "plsql",
+      "parserCount": 1,
+      "queryPackCount": 1,
+      "editors": [],
+      "queryKinds": [
+        "highlights",
+        "injections",
+        "locals",
+        "tags"
+      ],
+      "queryRoots": [
+        "queries"
+      ],
+      "hasWasm": false,
+      "hasReleaseArtifacts": true
+    },
+    {
       "language": "plum",
       "parserCount": 1,
       "queryPackCount": 1,
@@ -7048,7 +7076,7 @@
     {
       "language": "po",
       "parserCount": 1,
-      "queryPackCount": 2,
+      "queryPackCount": 3,
       "editors": [
         "helix",
         "lapce",
@@ -7061,6 +7089,7 @@
         "textobjects"
       ],
       "queryRoots": [
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": false,
@@ -7118,7 +7147,7 @@
     {
       "language": "pony",
       "parserCount": 1,
-      "queryPackCount": 1,
+      "queryPackCount": 2,
       "editors": [
         "neovim"
       ],
@@ -7127,9 +7156,11 @@
         "highlights",
         "indents",
         "injections",
-        "locals"
+        "locals",
+        "tags"
       ],
       "queryRoots": [
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": false,
@@ -7836,7 +7867,7 @@
     {
       "language": "re2c",
       "parserCount": 1,
-      "queryPackCount": 1,
+      "queryPackCount": 2,
       "editors": [
         "neovim"
       ],
@@ -7848,6 +7879,7 @@
         "locals"
       ],
       "queryRoots": [
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": false,
@@ -8105,7 +8137,7 @@
     {
       "language": "ron",
       "parserCount": 1,
-      "queryPackCount": 2,
+      "queryPackCount": 3,
       "editors": [
         "helix",
         "lapce",
@@ -8121,6 +8153,7 @@
         "tags"
       ],
       "queryRoots": [
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": false,
@@ -8982,7 +9015,7 @@
     {
       "language": "squirrel",
       "parserCount": 1,
-      "queryPackCount": 1,
+      "queryPackCount": 2,
       "editors": [
         "neovim"
       ],
@@ -8994,6 +9027,7 @@
         "locals"
       ],
       "queryRoots": [
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": false,
@@ -9242,7 +9276,7 @@
     {
       "language": "svelte",
       "parserCount": 2,
-      "queryPackCount": 5,
+      "queryPackCount": 6,
       "editors": [
         "helix",
         "lapce",
@@ -9425,7 +9459,7 @@
     {
       "language": "tablegen",
       "parserCount": 2,
-      "queryPackCount": 2,
+      "queryPackCount": 3,
       "editors": [
         "helix",
         "lapce",
@@ -9440,6 +9474,7 @@
         "textobjects"
       ],
       "queryRoots": [
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": false,
@@ -9590,7 +9625,7 @@
     {
       "language": "terraform",
       "parserCount": 1,
-      "queryPackCount": 4,
+      "queryPackCount": 5,
       "editors": [
         "neovim"
       ],
@@ -9605,6 +9640,7 @@
       ],
       "queryRoots": [
         "queries",
+        "repo-managed paths",
         "runtime/queries"
       ],
       "hasWasm": true,
@@ -9671,7 +9707,7 @@
     {
       "language": "thrift",
       "parserCount": 1,
-      "queryPackCount": 2,
+      "queryPackCount": 3,
       "editors": [
         "helix",
         "lapce",
@@ -9685,6 +9721,7 @@
         "locals"
       ],
       "queryRoots": [
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": false,
@@ -10157,7 +10194,7 @@
     {
       "language": "ungrammar",
       "parserCount": 1,
-      "queryPackCount": 2,
+      "queryPackCount": 3,
       "editors": [
         "helix",
         "lapce",
@@ -10171,6 +10208,7 @@
         "locals"
       ],
       "queryRoots": [
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": false,
@@ -10241,7 +10279,7 @@
     {
       "language": "uxntal",
       "parserCount": 2,
-      "queryPackCount": 2,
+      "queryPackCount": 3,
       "editors": [
         "helix",
         "lapce",
@@ -10255,6 +10293,7 @@
         "locals"
       ],
       "queryRoots": [
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": false,
@@ -11022,7 +11061,7 @@
     {
       "language": "yuck",
       "parserCount": 1,
-      "queryPackCount": 2,
+      "queryPackCount": 3,
       "editors": [
         "helix",
         "lapce",
@@ -11037,6 +11076,7 @@
         "rainbows"
       ],
       "queryRoots": [
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": false,
