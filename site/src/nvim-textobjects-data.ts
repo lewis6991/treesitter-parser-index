@@ -694,7 +694,7 @@ export const NVIM_TEXTOBJECTS_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "textobjects"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter-grammars/tree-sitter-zig@git-3de9d9f"
+      "github.com/tree-sitter-grammars/tree-sitter-zig@git-1cd0cd7"
     ]
   },
   {

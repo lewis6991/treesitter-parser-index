@@ -1773,7 +1773,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter-grammars/tree-sitter-lean@git-6f4ce06"
+      "github.com/tree-sitter-grammars/tree-sitter-lean@git-edb7158"
     ]
   },
   {
@@ -2690,7 +2690,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/faldor20/tree-sitter-roc@git-dbff3e8"
+      "github.com/faldor20/tree-sitter-roc@git-49c5144"
     ]
   },
   {
@@ -3711,7 +3711,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter-grammars/tree-sitter-zig@git-3de9d9f"
+      "github.com/tree-sitter-grammars/tree-sitter-zig@git-1cd0cd7"
     ]
   },
   {

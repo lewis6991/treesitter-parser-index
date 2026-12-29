@@ -808,7 +808,7 @@ export const NVIM_CONTEXT_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "context"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter-grammars/tree-sitter-zig@git-3de9d9f"
+      "github.com/tree-sitter-grammars/tree-sitter-zig@git-1cd0cd7"
     ]
   }
 ];
