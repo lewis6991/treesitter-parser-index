@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2026-12-30",
   "kind": "prototype-query-packs",
-  "count": 292,
+  "count": 332,
   "items": [
     {
       "id": "pack-neovim-treesitter-runtime",
       "name": "nvim-treesitter",
       "package": "github.com/nvim-treesitter/nvim-treesitter",
-      "version": "git-f4f7bbd",
+      "version": "git-eb11bad",
       "languages": [
         "ada",
         "agda",
@@ -45,6 +45,7 @@
         "cpon",
         "cpp",
         "css",
+        "cst",
         "csv",
         "cuda",
         "cue",
@@ -73,6 +74,7 @@
         "embedded_template",
         "enforce",
         "erlang",
+        "expl3",
         "facility",
         "faust",
         "fennel",
@@ -289,6 +291,7 @@
         "templ",
         "tera",
         "terraform",
+        "test",
         "textproto",
         "thrift",
         "tiger",
@@ -333,7 +336,7 @@
         "ziggy_schema",
         "zsh"
       ],
-      "languageCount": 323,
+      "languageCount": 326,
       "languageDetails": [
         {
           "language": "ada",
@@ -485,7 +488,7 @@
             "injections"
           ],
           "testedParserRefs": [
-            "github.com/latex-lsp/tree-sitter-bibtex@git-8d04ed2"
+            "github.com/NvimTeX/tree-sitter-bibtex@git-f4228a7"
           ]
         },
         {
@@ -704,7 +707,7 @@
             "locals"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter-grammars/tree-sitter-commonlisp@git-5d54a8a"
+            "github.com/tree-sitter-grammars/tree-sitter-commonlisp@git-78bc749"
           ]
         },
         {
@@ -766,6 +769,15 @@
           ],
           "testedParserRefs": [
             "github.com/tree-sitter/tree-sitter-css@git-dda5cfc"
+          ]
+        },
+        {
+          "language": "cst",
+          "queryKinds": [
+            "highlights"
+          ],
+          "testedParserRefs": [
+            "github.com/tree-sitter-grammars/tree-sitter-cst@git-d0c89f7"
           ]
         },
         {
@@ -1083,6 +1095,17 @@
           ],
           "testedParserRefs": [
             "github.com/WhatsApp/tree-sitter-erlang@git-0.23.0"
+          ]
+        },
+        {
+          "language": "expl3",
+          "queryKinds": [
+            "folds",
+            "highlights",
+            "injections"
+          ],
+          "testedParserRefs": [
+            "github.com/NvimTeX/tree-sitter-expl3@git-60b4297"
           ]
         },
         {
@@ -1585,7 +1608,7 @@
             "locals"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter-grammars/tree-sitter-haskell@git-35084ce"
+            "github.com/tree-sitter-grammars/tree-sitter-haskell@git-93a66d7"
           ]
         },
         {
@@ -1966,7 +1989,7 @@
             "locals"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter-grammars/tree-sitter-julia@git-6a23d82"
+            "github.com/tree-sitter-grammars/tree-sitter-julia@git-8417f73"
           ]
         },
         {
@@ -2107,7 +2130,7 @@
             "locals"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter-grammars/tree-sitter-lean@git-edb7158"
+            "github.com/tree-sitter-grammars/tree-sitter-lean@git-abde1ba"
           ]
         },
         {
@@ -2440,7 +2463,7 @@
             "locals"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter-grammars/tree-sitter-objc@git-5d70a4c"
+            "github.com/tree-sitter-grammars/tree-sitter-objc@git-fbf8cb2"
           ]
         },
         {
@@ -3574,6 +3597,17 @@
           ]
         },
         {
+          "language": "test",
+          "queryKinds": [
+            "folds",
+            "highlights",
+            "injections"
+          ],
+          "testedParserRefs": [
+            "github.com/tree-sitter-grammars/tree-sitter-test@git-718f1a4"
+          ]
+        },
+        {
           "language": "textproto",
           "queryKinds": [
             "folds",
@@ -4110,7 +4144,7 @@
         "locals": "runtime/queries/{language}/locals.scm"
       },
       "parserCompatibility": {},
-      "summary": "Queries live under runtime/queries for 323 languages."
+      "summary": "Queries live under runtime/queries for 326 languages."
     },
     {
       "id": "pack-neovim-textobjects",
@@ -4233,7 +4267,7 @@
             "textobjects"
           ],
           "testedParserRefs": [
-            "github.com/latex-lsp/tree-sitter-bibtex@git-8d04ed2"
+            "github.com/NvimTeX/tree-sitter-bibtex@git-f4228a7"
           ]
         },
         {
@@ -4437,7 +4471,7 @@
             "textobjects"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter-grammars/tree-sitter-haskell@git-35084ce"
+            "github.com/tree-sitter-grammars/tree-sitter-haskell@git-93a66d7"
           ]
         },
         {
@@ -4524,7 +4558,7 @@
             "textobjects"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter-grammars/tree-sitter-julia@git-6a23d82"
+            "github.com/tree-sitter-grammars/tree-sitter-julia@git-8417f73"
           ]
         },
         {
@@ -5291,7 +5325,7 @@
             "context"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter-grammars/tree-sitter-haskell@git-35084ce"
+            "github.com/tree-sitter-grammars/tree-sitter-haskell@git-93a66d7"
           ]
         },
         {
@@ -5381,7 +5415,7 @@
             "context"
           ],
           "testedParserRefs": [
-            "github.com/tree-sitter-grammars/tree-sitter-julia@git-6a23d82"
+            "github.com/tree-sitter-grammars/tree-sitter-julia@git-8417f73"
           ]
         },
         {
@@ -13347,6 +13381,46 @@
       "summary": "highlights, injections queries ship with the parser repository."
     },
     {
+      "id": "pack-parser-parser-konomanoasa-awk-awk",
+      "name": "Awk Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-awk",
+      "version": "git-46ec83c",
+      "languages": [
+        "awk"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "awk",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-awk@git-46ec83c"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
       "id": "pack-parser-parser-konomanoasa-bash-bash",
       "name": "Bash Parser Bundle",
       "package": "github.com/konomanoasa/tree-sitter-bash",
@@ -13552,6 +13626,46 @@
       "parserCompatibility": {
         "tested": [
           "github.com/katrinafyi/tree-sitter-boogie@git-2582a67"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-konomanoasa-c-c",
+      "name": "C Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-c",
+      "version": "git-b52243b",
+      "languages": [
+        "c"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "c",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-c@git-b52243b"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
@@ -13799,7 +13913,7 @@
       "id": "pack-parser-parser-carve",
       "name": "Carve Parser Bundle",
       "package": "github.com/markup-carve/tree-sitter-carve",
-      "version": "git-6c8d5fd",
+      "version": "git-7595bb2",
       "languages": [
         "carve"
       ],
@@ -13835,7 +13949,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/markup-carve/tree-sitter-carve@git-6c8d5fd"
+          "github.com/markup-carve/tree-sitter-carve@git-7595bb2"
         ]
       },
       "summary": "highlights, tags queries ship with the parser repository."
@@ -14251,7 +14365,47 @@
       "summary": "highlights, tags queries ship with the parser repository."
     },
     {
-      "id": "pack-parser-parser-cmake",
+      "id": "pack-parser-parser-konomanoasa-cmake-cmake",
+      "name": "Cmake Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-cmake",
+      "version": "git-ff42c05",
+      "languages": [
+        "cmake"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "cmake",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-cmake@git-ff42c05"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-uyha-cmake-cmake",
       "name": "Cmake Parser Bundle",
       "package": "github.com/uyha/tree-sitter-cmake",
       "version": "git-5e38efc",
@@ -14296,7 +14450,7 @@
       "id": "pack-parser-parser-commonlisp",
       "name": "CommonLisp Parser Bundle",
       "package": "github.com/tree-sitter-grammars/tree-sitter-commonlisp",
-      "version": "git-5d54a8a",
+      "version": "git-78bc749",
       "languages": [
         "commonlisp"
       ],
@@ -14332,7 +14486,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/tree-sitter-grammars/tree-sitter-commonlisp@git-5d54a8a"
+          "github.com/tree-sitter-grammars/tree-sitter-commonlisp@git-78bc749"
         ]
       },
       "summary": "highlights, tags queries ship with the parser repository."
@@ -14423,6 +14577,46 @@
       "summary": "highlights, injections queries ship with the parser repository."
     },
     {
+      "id": "pack-parser-parser-corpus",
+      "name": "Corpus Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-corpus",
+      "version": "git-bc6a746",
+      "languages": [
+        "corpus"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "corpus",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-corpus@git-bc6a746"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
       "id": "pack-parser-parser-tree-sitter-grammars-cpon-cpon",
       "name": "CPON Parser Bundle",
       "package": "github.com/tree-sitter-grammars/tree-sitter-cpon",
@@ -14473,7 +14667,47 @@
       "summary": "highlights, injections, locals queries ship with the parser repository."
     },
     {
-      "id": "pack-parser-parser-cpp",
+      "id": "pack-parser-parser-konomanoasa-cpp-cpp",
+      "name": "Cpp Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-cpp",
+      "version": "git-51608db",
+      "languages": [
+        "cpp"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "cpp",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-cpp@git-51608db"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-tree-sitter-cpp-cpp",
       "name": "CPP Parser Bundle",
       "package": "github.com/tree-sitter/tree-sitter-cpp",
       "version": "git-70095df",
@@ -14578,7 +14812,47 @@
       "summary": "highlights, injections, locals, tags queries ship with the parser repository."
     },
     {
-      "id": "pack-parser-parser-css",
+      "id": "pack-parser-parser-konomanoasa-css-css",
+      "name": "Css Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-css",
+      "version": "git-cbca3d2",
+      "languages": [
+        "css"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "css",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-css@git-cbca3d2"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-tree-sitter-css-css",
       "name": "CSS Parser Bundle",
       "package": "github.com/tree-sitter/tree-sitter-css",
       "version": "git-dda5cfc",
@@ -14621,7 +14895,7 @@
       "id": "pack-parser-parser-cst",
       "name": "CST Parser Bundle",
       "package": "github.com/tree-sitter-grammars/tree-sitter-cst",
-      "version": "git-d0c89f7",
+      "version": "git-7cf90ba",
       "languages": [
         "cst"
       ],
@@ -14652,7 +14926,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/tree-sitter-grammars/tree-sitter-cst@git-d0c89f7"
+          "github.com/tree-sitter-grammars/tree-sitter-cst@git-7cf90ba"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
@@ -15353,7 +15627,7 @@
       "summary": "highlights queries ship with the parser repository."
     },
     {
-      "id": "pack-parser-parser-editorconfig",
+      "id": "pack-parser-parser-valdezfomar-editorconfig-editorconfig",
       "name": "Editorconfig Parser Bundle",
       "package": "github.com/ValdezFOmar/tree-sitter-editorconfig",
       "version": "git-fcbed28",
@@ -15390,6 +15664,46 @@
       "parserCompatibility": {
         "tested": [
           "github.com/ValdezFOmar/tree-sitter-editorconfig@git-fcbed28"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-konomanoasa-editorconfig-editorconfig",
+      "name": "Editorconfig Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-editorconfig",
+      "version": "git-6133cab",
+      "languages": [
+        "editorconfig"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "editorconfig",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-editorconfig@git-6133cab"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
@@ -15435,7 +15749,7 @@
       "summary": "highlights queries ship with the parser repository."
     },
     {
-      "id": "pack-parser-parser-elisp",
+      "id": "pack-parser-parser-wilfred-elisp-elisp",
       "name": "Elisp Parser Bundle",
       "package": "github.com/Wilfred/tree-sitter-elisp",
       "version": "git-0cbf090",
@@ -15470,6 +15784,46 @@
       "parserCompatibility": {
         "tested": [
           "github.com/Wilfred/tree-sitter-elisp@git-0cbf090"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-konomanoasa-elisp-elisp",
+      "name": "Elisp Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-elisp",
+      "version": "git-ea1b13b",
+      "languages": [
+        "elisp"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "elisp",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-elisp@git-ea1b13b"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
@@ -16264,6 +16618,126 @@
       "summary": "highlights, locals, tags queries ship with the parser repository."
     },
     {
+      "id": "pack-parser-parser-ghexpr",
+      "name": "Ghexpr Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-ghexpr",
+      "version": "git-671e7a3",
+      "languages": [
+        "ghexpr"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "ghexpr",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-ghexpr@git-671e7a3"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-ghexpr-windows",
+      "name": "Ghexpr Windows Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-ghexpr",
+      "version": "git-671e7a3",
+      "languages": [
+        "ghexpr_windows"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "ghexpr_windows",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "ghexpr_windows/queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "ghexpr_windows/queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-ghexpr@git-671e7a3"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-konomanoasa-gitattributes-gitattributes",
+      "name": "Gitattributes Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-gitattributes",
+      "version": "git-3e6f8f1",
+      "languages": [
+        "gitattributes"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "gitattributes",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-gitattributes@git-3e6f8f1"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
       "id": "pack-parser-parser-tree-sitter-grammars-gitattributes-gitattributes",
       "name": "GitAttributes Parser Bundle",
       "package": "github.com/tree-sitter-grammars/tree-sitter-gitattributes",
@@ -16304,6 +16778,46 @@
       "summary": "highlights queries ship with the parser repository."
     },
     {
+      "id": "pack-parser-parser-gitconfig",
+      "name": "Gitconfig Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-gitconfig",
+      "version": "git-2082f94",
+      "languages": [
+        "gitconfig"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "gitconfig",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-gitconfig@git-2082f94"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
       "id": "pack-parser-parser-git-config",
       "name": "GitConfig Parser Bundle",
       "package": "github.com/the-mikedavis/tree-sitter-git-config",
@@ -16339,6 +16853,46 @@
       "parserCompatibility": {
         "tested": [
           "github.com/the-mikedavis/tree-sitter-git-config@git-3a61756"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-konomanoasa-gitignore-gitignore",
+      "name": "Gitignore Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-gitignore",
+      "version": "git-7166cbe",
+      "languages": [
+        "gitignore"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "gitignore",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-gitignore@git-7166cbe"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
@@ -16609,6 +17163,46 @@
       "summary": "highlights, injections, locals queries ship with the parser repository."
     },
     {
+      "id": "pack-parser-parser-konomanoasa-go-go",
+      "name": "Go Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-go",
+      "version": "git-cd9b8bf",
+      "languages": [
+        "go"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "go",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-go@git-cd9b8bf"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
       "id": "pack-parser-parser-tree-sitter-go-go",
       "name": "Go Parser Bundle",
       "package": "github.com/tree-sitter/tree-sitter-go",
@@ -16654,7 +17248,87 @@
       "summary": "highlights, tags queries ship with the parser repository."
     },
     {
-      "id": "pack-parser-parser-gosum",
+      "id": "pack-parser-parser-konomanoasa-gomod-gomod",
+      "name": "Gomod Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-gomod",
+      "version": "git-993698e",
+      "languages": [
+        "gomod"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "gomod",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-gomod@git-993698e"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-konomanoasa-gosum-gosum",
+      "name": "Gosum Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-gosum",
+      "version": "git-b1ca0fb",
+      "languages": [
+        "gosum"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "gosum",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-gosum@git-b1ca0fb"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-tree-sitter-grammars-go-sum-gosum",
       "name": "GoSum Parser Bundle",
       "package": "github.com/tree-sitter-grammars/tree-sitter-go-sum",
       "version": "git-f54d6a4",
@@ -16689,6 +17363,46 @@
       "parserCompatibility": {
         "tested": [
           "github.com/tree-sitter-grammars/tree-sitter-go-sum@git-f54d6a4"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-konomanoasa-gowork-gowork",
+      "name": "Gowork Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-gowork",
+      "version": "git-3d72769",
+      "languages": [
+        "gowork"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "gowork",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-gowork@git-3d72769"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
@@ -16814,6 +17528,46 @@
       "summary": "highlights queries ship with the parser repository."
     },
     {
+      "id": "pack-parser-parser-gyp",
+      "name": "Gyp Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-gyp",
+      "version": "git-7c88f3d",
+      "languages": [
+        "gyp"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "gyp",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-gyp@git-7c88f3d"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
       "id": "pack-parser-parser-tree-sitter-grammars-hare-hare",
       "name": "Hare Parser Bundle",
       "package": "github.com/tree-sitter-grammars/tree-sitter-hare",
@@ -16909,7 +17663,7 @@
       "id": "pack-parser-parser-tree-sitter-grammars-haskell-haskell",
       "name": "Haskell Parser Bundle",
       "package": "github.com/tree-sitter-grammars/tree-sitter-haskell",
-      "version": "git-35084ce",
+      "version": "git-93a66d7",
       "languages": [
         "haskell"
       ],
@@ -16940,7 +17694,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/tree-sitter-grammars/tree-sitter-haskell@git-35084ce"
+          "github.com/tree-sitter-grammars/tree-sitter-haskell@git-93a66d7"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
@@ -17029,7 +17783,7 @@
       "id": "pack-parser-parser-hcl",
       "name": "HCL Parser Bundle",
       "package": "github.com/tree-sitter-grammars/tree-sitter-hcl",
-      "version": "git-9c8e673",
+      "version": "git-ab500d3",
       "languages": [
         "hcl"
       ],
@@ -17065,7 +17819,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/tree-sitter-grammars/tree-sitter-hcl@git-9c8e673"
+          "github.com/tree-sitter-grammars/tree-sitter-hcl@git-ab500d3"
         ]
       },
       "summary": "highlights, injections queries ship with the parser repository."
@@ -17111,7 +17865,47 @@
       "summary": "highlights queries ship with the parser repository."
     },
     {
-      "id": "pack-parser-parser-html",
+      "id": "pack-parser-parser-konomanoasa-html-html",
+      "name": "Html Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-html",
+      "version": "git-a597fb9",
+      "languages": [
+        "html"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "html",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-html@git-a597fb9"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-tree-sitter-html-html",
       "name": "HTML Parser Bundle",
       "package": "github.com/tree-sitter/tree-sitter-html",
       "version": "git-73a3947",
@@ -17331,6 +18125,46 @@
       "summary": "highlights queries ship with the parser repository."
     },
     {
+      "id": "pack-parser-parser-inline-css",
+      "name": "Inline Css Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-css",
+      "version": "git-cbca3d2",
+      "languages": [
+        "inline_css"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "inline_css",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "inline_css/queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "inline_css/queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-css@git-cbca3d2"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
       "id": "pack-parser-parser-java",
       "name": "Java Parser Bundle",
       "package": "github.com/tree-sitter/tree-sitter-java",
@@ -17508,7 +18342,47 @@
       "summary": "highlights queries ship with the parser repository."
     },
     {
-      "id": "pack-parser-parser-json",
+      "id": "pack-parser-parser-konomanoasa-json-json",
+      "name": "Json Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-json",
+      "version": "git-8bc081c",
+      "languages": [
+        "json"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "json",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-json@git-8bc081c"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-tree-sitter-json-json",
       "name": "JSON Parser Bundle",
       "package": "github.com/tree-sitter/tree-sitter-json",
       "version": "git-254c42a",
@@ -17551,7 +18425,7 @@
       "id": "pack-parser-parser-tree-sitter-grammars-julia-julia",
       "name": "Julia Parser Bundle",
       "package": "github.com/tree-sitter-grammars/tree-sitter-julia",
-      "version": "git-6a23d82",
+      "version": "git-8417f73",
       "languages": [
         "julia"
       ],
@@ -17592,7 +18466,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/tree-sitter-grammars/tree-sitter-julia@git-6a23d82"
+          "github.com/tree-sitter-grammars/tree-sitter-julia@git-8417f73"
         ]
       },
       "summary": "highlights, injections, locals queries ship with the parser repository."
@@ -18065,7 +18939,7 @@
       "id": "pack-parser-parser-tree-sitter-grammars-lean-lean",
       "name": "Lean Parser Bundle",
       "package": "github.com/tree-sitter-grammars/tree-sitter-lean",
-      "version": "git-edb7158",
+      "version": "git-abde1ba",
       "languages": [
         "lean"
       ],
@@ -18106,7 +18980,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/tree-sitter-grammars/tree-sitter-lean@git-edb7158"
+          "github.com/tree-sitter-grammars/tree-sitter-lean@git-abde1ba"
         ]
       },
       "summary": "highlights, injections, locals queries ship with the parser repository."
@@ -18259,7 +19133,47 @@
       "summary": "highlights queries ship with the parser repository."
     },
     {
-      "id": "pack-parser-parser-lua",
+      "id": "pack-parser-parser-konomanoasa-lua-lua",
+      "name": "Lua Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-lua",
+      "version": "git-489d249",
+      "languages": [
+        "lua"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "lua",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-lua@git-489d249"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-tree-sitter-grammars-lua-lua",
       "name": "Lua Parser Bundle",
       "package": "github.com/tree-sitter-grammars/tree-sitter-lua",
       "version": "git-2eb7203",
@@ -18534,7 +19448,127 @@
       "summary": "highlights queries ship with the parser repository."
     },
     {
-      "id": "pack-parser-parser-markdown",
+      "id": "pack-parser-parser-mailmap",
+      "name": "Mailmap Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-mailmap",
+      "version": "git-43c9978",
+      "languages": [
+        "mailmap"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "mailmap",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-mailmap@git-43c9978"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-konomanoasa-make-make",
+      "name": "Make Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-make",
+      "version": "git-35ddace",
+      "languages": [
+        "make"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "make",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-make@git-35ddace"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-konomanoasa-markdown-markdown",
+      "name": "Markdown Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-markdown",
+      "version": "git-1a13bac",
+      "languages": [
+        "markdown"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "markdown",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-markdown@git-1a13bac"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-tree-sitter-grammars-markdown-markdown",
       "name": "Markdown Parser Bundle",
       "package": "github.com/tree-sitter-grammars/tree-sitter-markdown",
       "version": "git-a17750c",
@@ -18622,6 +19656,46 @@
         ]
       },
       "summary": "highlights, injections queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-mathjax",
+      "name": "Mathjax Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-mathjax",
+      "version": "git-fcda529",
+      "languages": [
+        "mathjax"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "mathjax",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-mathjax@git-fcda529"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
     },
     {
       "id": "pack-parser-parser-matlab",
@@ -19056,6 +20130,46 @@
       "summary": "highlights queries ship with the parser repository."
     },
     {
+      "id": "pack-parser-parser-npmrc",
+      "name": "Npmrc Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-npmrc",
+      "version": "git-4754082",
+      "languages": [
+        "npmrc"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "npmrc",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-npmrc@git-4754082"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
       "id": "pack-parser-parser-nqc",
       "name": "NQC Parser Bundle",
       "package": "github.com/tree-sitter-grammars/tree-sitter-nqc",
@@ -19199,7 +20313,7 @@
       "id": "pack-parser-parser-objc",
       "name": "Objc Parser Bundle",
       "package": "github.com/tree-sitter-grammars/tree-sitter-objc",
-      "version": "git-5d70a4c",
+      "version": "git-fbf8cb2",
       "languages": [
         "objc"
       ],
@@ -19240,7 +20354,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/tree-sitter-grammars/tree-sitter-objc@git-5d70a4c"
+          "github.com/tree-sitter-grammars/tree-sitter-objc@git-fbf8cb2"
         ]
       },
       "summary": "highlights, injections, locals queries ship with the parser repository."
@@ -19496,6 +20610,46 @@
       "summary": "highlights, injections, locals, tags queries ship with the parser repository."
     },
     {
+      "id": "pack-parser-parser-pbxproj",
+      "name": "Pbxproj Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-pbxproj",
+      "version": "git-3f6057e",
+      "languages": [
+        "pbxproj"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "pbxproj",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-pbxproj@git-3f6057e"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
       "id": "pack-parser-parser-tree-sitter-grammars-pem-pem",
       "name": "PEM Parser Bundle",
       "package": "github.com/tree-sitter-grammars/tree-sitter-pem",
@@ -19621,7 +20775,7 @@
       "id": "pack-parser-parser-php",
       "name": "PHP Parser Bundle",
       "package": "github.com/tree-sitter/tree-sitter-php",
-      "version": "git-bf1cb98",
+      "version": "git-fe440b9",
       "languages": [
         "php"
       ],
@@ -19663,7 +20817,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/tree-sitter/tree-sitter-php@git-bf1cb98"
+          "github.com/tree-sitter/tree-sitter-php@git-fe440b9"
         ]
       },
       "summary": "highlights, injections, tags queries ship with the parser repository."
@@ -19672,7 +20826,7 @@
       "id": "pack-parser-parser-php-only",
       "name": "PHP_Only Parser Bundle",
       "package": "github.com/tree-sitter/tree-sitter-php",
-      "version": "git-bf1cb98",
+      "version": "git-fe440b9",
       "languages": [
         "php_only"
       ],
@@ -19713,10 +20867,50 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/tree-sitter/tree-sitter-php@git-bf1cb98"
+          "github.com/tree-sitter/tree-sitter-php@git-fe440b9"
         ]
       },
       "summary": "highlights, injections, tags queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-pkgconf",
+      "name": "Pkgconf Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-pkgconf",
+      "version": "git-49b73ff",
+      "languages": [
+        "pkgconf"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "pkgconf",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-pkgconf@git-49b73ff"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
     },
     {
       "id": "pack-parser-parser-pkl",
@@ -20101,6 +21295,86 @@
       "summary": "highlights queries ship with the parser repository."
     },
     {
+      "id": "pack-parser-parser-posix-sed-ere",
+      "name": "Posix Sed Ere Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-posix-sed",
+      "version": "git-860833a",
+      "languages": [
+        "posix_sed_ere"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "posix_sed_ere",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "posix_sed_ere/queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "posix_sed_ere/queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-posix-sed@git-860833a"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-posix-sed",
+      "name": "Posix Sed Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-posix-sed",
+      "version": "git-860833a",
+      "languages": [
+        "posix_sed"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "posix_sed",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-posix-sed@git-860833a"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
       "id": "pack-parser-parser-airbus-cert-powershell-powershell",
       "name": "Powershell Parser Bundle",
       "package": "github.com/airbus-cert/tree-sitter-powershell",
@@ -20396,7 +21670,47 @@
       "summary": "highlights queries ship with the parser repository."
     },
     {
-      "id": "pack-parser-parser-python",
+      "id": "pack-parser-parser-konomanoasa-python-python",
+      "name": "Python Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-python",
+      "version": "git-2a8c343",
+      "languages": [
+        "python"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "python",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-python@git-2a8c343"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-tree-sitter-python-python",
       "name": "Python Parser Bundle",
       "package": "github.com/tree-sitter/tree-sitter-python",
       "version": "git-26855ea",
@@ -20486,7 +21800,47 @@
       "summary": "highlights, locals queries ship with the parser repository."
     },
     {
-      "id": "pack-parser-parser-query",
+      "id": "pack-parser-parser-konomanoasa-query-query",
+      "name": "Query Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-query",
+      "version": "git-846340d",
+      "languages": [
+        "query"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "query",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-query@git-846340d"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-tree-sitter-grammars-query-query",
       "name": "Query Parser Bundle",
       "package": "github.com/tree-sitter-grammars/tree-sitter-query",
       "version": "git-c92c0dc",
@@ -21200,7 +22554,47 @@
       "summary": "highlights queries ship with the parser repository."
     },
     {
-      "id": "pack-parser-parser-rust",
+      "id": "pack-parser-parser-konomanoasa-rust-rust",
+      "name": "Rust Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-rust",
+      "version": "git-73d17aa",
+      "languages": [
+        "rust"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "rust",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-rust@git-73d17aa"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-tree-sitter-rust-rust",
       "name": "Rust Parser Bundle",
       "package": "github.com/tree-sitter/tree-sitter-rust",
       "version": "git-77a3747",
@@ -21857,7 +23251,7 @@
       "id": "pack-parser-parser-sql",
       "name": "SQL Parser Bundle",
       "package": "github.com/DerekStride/tree-sitter-sql",
-      "version": "git-6d4b4c1",
+      "version": "git-bf06433",
       "languages": [
         "sql"
       ],
@@ -21888,7 +23282,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/DerekStride/tree-sitter-sql@git-6d4b4c1"
+          "github.com/DerekStride/tree-sitter-sql@git-bf06433"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
@@ -22276,10 +23670,10 @@
       "summary": "highlights, injections, locals queries ship with the parser repository."
     },
     {
-      "id": "pack-parser-parser-swift",
+      "id": "pack-parser-parser-alex-pinkus-swift-swift",
       "name": "Swift Parser Bundle",
       "package": "github.com/alex-pinkus/tree-sitter-swift",
-      "version": "git-c4456e1",
+      "version": "git-cfa3278",
       "languages": [
         "swift"
       ],
@@ -22320,10 +23714,50 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/alex-pinkus/tree-sitter-swift@git-c4456e1"
+          "github.com/alex-pinkus/tree-sitter-swift@git-cfa3278"
         ]
       },
       "summary": "highlights, injections, locals queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-konomanoasa-swift-swift",
+      "name": "Swift Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-swift",
+      "version": "git-31440ae",
+      "languages": [
+        "swift"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "swift",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-swift@git-31440ae"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
     },
     {
       "id": "pack-parser-parser-systemverilog",
@@ -22476,7 +23910,7 @@
       "id": "pack-parser-parser-tcl",
       "name": "Tcl Parser Bundle",
       "package": "github.com/tree-sitter-grammars/tree-sitter-tcl",
-      "version": "git-180bdc9",
+      "version": "git-f63a8c2",
       "languages": [
         "tcl"
       ],
@@ -22507,7 +23941,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/tree-sitter-grammars/tree-sitter-tcl@git-180bdc9"
+          "github.com/tree-sitter-grammars/tree-sitter-tcl@git-f63a8c2"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
@@ -22611,7 +24045,7 @@
       "id": "pack-parser-parser-terraform",
       "name": "Terraform Parser Bundle",
       "package": "github.com/tree-sitter-grammars/tree-sitter-hcl",
-      "version": "git-9c8e673",
+      "version": "git-ab500d3",
       "languages": [
         "terraform"
       ],
@@ -22649,7 +24083,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/tree-sitter-grammars/tree-sitter-hcl@git-9c8e673"
+          "github.com/tree-sitter-grammars/tree-sitter-hcl@git-ab500d3"
         ]
       },
       "summary": "highlights, injections queries ship with the parser repository."
@@ -22658,7 +24092,7 @@
       "id": "pack-parser-parser-test",
       "name": "Test Parser Bundle",
       "package": "github.com/tree-sitter-grammars/tree-sitter-test",
-      "version": "git-718f1a4",
+      "version": "git-81ebbc6",
       "languages": [
         "test"
       ],
@@ -22694,7 +24128,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/tree-sitter-grammars/tree-sitter-test@git-718f1a4"
+          "github.com/tree-sitter-grammars/tree-sitter-test@git-81ebbc6"
         ]
       },
       "summary": "highlights, injections queries ship with the parser repository."
@@ -22797,7 +24231,47 @@
       "summary": "highlights, locals queries ship with the parser repository."
     },
     {
-      "id": "pack-parser-parser-toml",
+      "id": "pack-parser-parser-konomanoasa-toml-toml",
+      "name": "Toml Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-toml",
+      "version": "git-33800b2",
+      "languages": [
+        "toml"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "toml",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-toml@git-33800b2"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-tree-sitter-grammars-toml-toml",
       "name": "TOML Parser Bundle",
       "package": "github.com/tree-sitter-grammars/tree-sitter-toml",
       "version": "git-3aed569",
@@ -22927,6 +24401,46 @@
       "parserCompatibility": {
         "tested": [
           "github.com/noorwachid/tree-sitter-gularen@git-9b089d7"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-tssexp",
+      "name": "Tssexp Parser Bundle",
+      "package": "github.com/tree-sitter-grammars/tree-sitter-tssexp",
+      "version": "git-57b6d2d",
+      "languages": [
+        "tssexp"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "tssexp",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "tree-sitter-grammars"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/tree-sitter-grammars/tree-sitter-tssexp@git-57b6d2d"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
@@ -23067,7 +24581,47 @@
       "summary": "highlights, injections queries ship with the parser repository."
     },
     {
-      "id": "pack-parser-parser-typescript",
+      "id": "pack-parser-parser-konomanoasa-typescript-typescript",
+      "name": "Typescript Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-typescript",
+      "version": "git-16aab56",
+      "languages": [
+        "typescript"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "typescript",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-typescript@git-16aab56"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
+      "id": "pack-parser-parser-tree-sitter-typescript-typescript",
       "name": "TypeScript Parser Bundle",
       "package": "github.com/tree-sitter/tree-sitter-typescript",
       "version": "git-75b3874",
@@ -23936,6 +25490,46 @@
       "summary": "highlights queries ship with the parser repository."
     },
     {
+      "id": "pack-parser-parser-konomanoasa-xml-xml",
+      "name": "Xml Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-xml",
+      "version": "git-5262589",
+      "languages": [
+        "xml"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "xml",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-xml@git-5262589"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
       "id": "pack-parser-parser-tree-sitter-grammars-xml-xml",
       "name": "XML Parser Bundle",
       "package": "github.com/tree-sitter-grammars/tree-sitter-xml",
@@ -24071,10 +25665,50 @@
       "summary": "highlights, injections queries ship with the parser repository."
     },
     {
+      "id": "pack-parser-parser-konomanoasa-yaml-yaml",
+      "name": "Yaml Parser Bundle",
+      "package": "github.com/konomanoasa/tree-sitter-yaml",
+      "version": "git-8b9c277",
+      "languages": [
+        "yaml"
+      ],
+      "languageCount": 1,
+      "languageDetails": [
+        {
+          "language": "yaml",
+          "queryKinds": [
+            "highlights"
+          ]
+        }
+      ],
+      "owners": [
+        "konomanoasa"
+      ],
+      "layout": {
+        "installRoot": ".",
+        "queryRoot": "queries"
+      },
+      "targets": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queries": {
+        "highlights": [
+          "queries/highlights.scm"
+        ]
+      },
+      "parserCompatibility": {
+        "tested": [
+          "github.com/konomanoasa/tree-sitter-yaml@git-8b9c277"
+        ]
+      },
+      "summary": "highlights queries ship with the parser repository."
+    },
+    {
       "id": "pack-parser-parser-tree-sitter-grammars-yaml-yaml",
       "name": "YAML Parser Bundle",
       "package": "github.com/tree-sitter-grammars/tree-sitter-yaml",
-      "version": "git-aac6d68",
+      "version": "git-5388350",
       "languages": [
         "yaml"
       ],
@@ -24105,7 +25739,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/tree-sitter-grammars/tree-sitter-yaml@git-aac6d68"
+          "github.com/tree-sitter-grammars/tree-sitter-yaml@git-5388350"
         ]
       },
       "summary": "highlights queries ship with the parser repository."
@@ -24164,7 +25798,7 @@
       "id": "pack-parser-parser-zig",
       "name": "Zig Parser Bundle",
       "package": "github.com/tree-sitter-grammars/tree-sitter-zig",
-      "version": "git-1cd0cd7",
+      "version": "git-6cf5c45",
       "languages": [
         "zig"
       ],
@@ -24200,7 +25834,7 @@
       },
       "parserCompatibility": {
         "tested": [
-          "github.com/tree-sitter-grammars/tree-sitter-zig@git-1cd0cd7"
+          "github.com/tree-sitter-grammars/tree-sitter-zig@git-6cf5c45"
         ]
       },
       "summary": "highlights, injections queries ship with the parser repository."

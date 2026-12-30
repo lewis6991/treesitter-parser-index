@@ -268,7 +268,7 @@ export const NVIM_CONTEXT_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "context"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter-grammars/tree-sitter-haskell@git-35084ce"
+      "github.com/tree-sitter-grammars/tree-sitter-haskell@git-93a66d7"
     ]
   },
   {
@@ -358,7 +358,7 @@ export const NVIM_CONTEXT_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "context"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter-grammars/tree-sitter-julia@git-6a23d82"
+      "github.com/tree-sitter-grammars/tree-sitter-julia@git-8417f73"
     ]
   },
   {

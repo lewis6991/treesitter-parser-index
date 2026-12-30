@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29",
+  "generatedAt": "2026-12-30",
   "kind": "prototype-languages",
-  "count": 544,
+  "count": 559,
   "items": [
     {
       "language": "_gjs",
@@ -344,8 +344,8 @@
     },
     {
       "language": "awk",
-      "parserCount": 1,
-      "queryPackCount": 2,
+      "parserCount": 2,
+      "queryPackCount": 3,
       "editors": [
         "helix",
         "lapce",
@@ -358,6 +358,7 @@
         "textobjects"
       ],
       "queryRoots": [
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": false,
@@ -488,7 +489,7 @@
     },
     {
       "language": "bibtex",
-      "parserCount": 1,
+      "parserCount": 2,
       "queryPackCount": 3,
       "editors": [
         "helix",
@@ -684,8 +685,8 @@
     },
     {
       "language": "c",
-      "parserCount": 2,
-      "queryPackCount": 10,
+      "parserCount": 3,
+      "queryPackCount": 11,
       "editors": [
         "helix",
         "lapce",
@@ -1120,8 +1121,8 @@
     },
     {
       "language": "cmake",
-      "parserCount": 1,
-      "queryPackCount": 6,
+      "parserCount": 2,
+      "queryPackCount": 7,
       "editors": [
         "helix",
         "lapce",
@@ -1311,6 +1312,20 @@
       "hasReleaseArtifacts": true
     },
     {
+      "language": "corpus",
+      "parserCount": 1,
+      "queryPackCount": 1,
+      "editors": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queryRoots": [
+        "queries"
+      ],
+      "hasWasm": false,
+      "hasReleaseArtifacts": true
+    },
+    {
       "language": "cpon",
       "parserCount": 2,
       "queryPackCount": 3,
@@ -1335,8 +1350,8 @@
     },
     {
       "language": "cpp",
-      "parserCount": 1,
-      "queryPackCount": 9,
+      "parserCount": 2,
+      "queryPackCount": 10,
       "editors": [
         "helix",
         "lapce",
@@ -1374,7 +1389,7 @@
     {
       "language": "cross_config",
       "parserLanguage": "toml",
-      "parserCount": 1,
+      "parserCount": 2,
       "queryPackCount": 1,
       "editors": [
         "helix",
@@ -1417,8 +1432,8 @@
     },
     {
       "language": "css",
-      "parserCount": 1,
-      "queryPackCount": 8,
+      "parserCount": 2,
+      "queryPackCount": 9,
       "editors": [
         "helix",
         "lapce",
@@ -1461,13 +1476,16 @@
     {
       "language": "cst",
       "parserCount": 1,
-      "queryPackCount": 1,
-      "editors": [],
+      "queryPackCount": 2,
+      "editors": [
+        "neovim"
+      ],
       "queryKinds": [
         "highlights"
       ],
       "queryRoots": [
-        "queries"
+        "queries",
+        "runtime/queries"
       ],
       "hasWasm": true,
       "hasReleaseArtifacts": true
@@ -1883,7 +1901,7 @@
     {
       "language": "docker_compose",
       "parserLanguage": "yaml",
-      "parserCount": 2,
+      "parserCount": 3,
       "queryPackCount": 1,
       "editors": [
         "helix",
@@ -2124,8 +2142,8 @@
     },
     {
       "language": "editorconfig",
-      "parserCount": 1,
-      "queryPackCount": 3,
+      "parserCount": 2,
+      "queryPackCount": 4,
       "editors": [
         "neovim"
       ],
@@ -2238,8 +2256,8 @@
     },
     {
       "language": "elisp",
-      "parserCount": 1,
-      "queryPackCount": 2,
+      "parserCount": 2,
+      "queryPackCount": 3,
       "editors": [
         "helix",
         "lapce"
@@ -2502,6 +2520,24 @@
       ],
       "queryKinds": [
         "highlights"
+      ],
+      "queryRoots": [
+        "runtime/queries"
+      ],
+      "hasWasm": false,
+      "hasReleaseArtifacts": true
+    },
+    {
+      "language": "expl3",
+      "parserCount": 1,
+      "queryPackCount": 1,
+      "editors": [
+        "neovim"
+      ],
+      "queryKinds": [
+        "folds",
+        "highlights",
+        "injections"
       ],
       "queryRoots": [
         "runtime/queries"
@@ -2998,6 +3034,34 @@
       "hasReleaseArtifacts": true
     },
     {
+      "language": "ghexpr",
+      "parserCount": 1,
+      "queryPackCount": 1,
+      "editors": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queryRoots": [
+        "queries"
+      ],
+      "hasWasm": false,
+      "hasReleaseArtifacts": true
+    },
+    {
+      "language": "ghexpr_windows",
+      "parserCount": 1,
+      "queryPackCount": 1,
+      "editors": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queryRoots": [
+        "ghexpr_windows/queries"
+      ],
+      "hasWasm": false,
+      "hasReleaseArtifacts": true
+    },
+    {
       "language": "ghostty",
       "parserCount": 1,
       "queryPackCount": 1,
@@ -3018,7 +3082,7 @@
     {
       "language": "git_attributes",
       "parserLanguage": "gitattributes",
-      "parserCount": 2,
+      "parserCount": 3,
       "queryPackCount": 1,
       "editors": [
         "helix",
@@ -3036,7 +3100,7 @@
     {
       "language": "git_cliff_config",
       "parserLanguage": "toml",
-      "parserCount": 1,
+      "parserCount": 2,
       "queryPackCount": 1,
       "editors": [
         "helix",
@@ -3100,7 +3164,7 @@
     {
       "language": "git_ignore",
       "parserLanguage": "gitignore",
-      "parserCount": 1,
+      "parserCount": 2,
       "queryPackCount": 1,
       "editors": [
         "helix",
@@ -3155,8 +3219,8 @@
     },
     {
       "language": "gitattributes",
-      "parserCount": 2,
-      "queryPackCount": 2,
+      "parserCount": 3,
+      "queryPackCount": 3,
       "editors": [
         "neovim"
       ],
@@ -3192,9 +3256,23 @@
       "hasReleaseArtifacts": true
     },
     {
+      "language": "gitconfig",
+      "parserCount": 1,
+      "queryPackCount": 1,
+      "editors": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queryRoots": [
+        "queries"
+      ],
+      "hasWasm": false,
+      "hasReleaseArtifacts": true
+    },
+    {
       "language": "github_action",
       "parserLanguage": "yaml",
-      "parserCount": 2,
+      "parserCount": 3,
       "queryPackCount": 1,
       "editors": [
         "helix",
@@ -3215,8 +3293,8 @@
     },
     {
       "language": "gitignore",
-      "parserCount": 1,
-      "queryPackCount": 1,
+      "parserCount": 2,
+      "queryPackCount": 2,
       "editors": [
         "neovim"
       ],
@@ -3225,6 +3303,7 @@
         "injections"
       ],
       "queryRoots": [
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": false,
@@ -3233,7 +3312,7 @@
     {
       "language": "gitlab_ci",
       "parserLanguage": "yaml",
-      "parserCount": 2,
+      "parserCount": 3,
       "queryPackCount": 1,
       "editors": [
         "helix",
@@ -3451,8 +3530,8 @@
     },
     {
       "language": "go",
-      "parserCount": 2,
-      "queryPackCount": 9,
+      "parserCount": 3,
+      "queryPackCount": 10,
       "editors": [
         "helix",
         "lapce",
@@ -3569,8 +3648,8 @@
     },
     {
       "language": "gomod",
-      "parserCount": 1,
-      "queryPackCount": 3,
+      "parserCount": 2,
+      "queryPackCount": 4,
       "editors": [
         "helix",
         "lapce",
@@ -3584,6 +3663,7 @@
       ],
       "queryRoots": [
         "crates/grammars/src",
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": false,
@@ -3601,8 +3681,8 @@
     },
     {
       "language": "gosum",
-      "parserCount": 1,
-      "queryPackCount": 2,
+      "parserCount": 2,
+      "queryPackCount": 3,
       "editors": [
         "neovim"
       ],
@@ -3649,8 +3729,8 @@
     },
     {
       "language": "gowork",
-      "parserCount": 1,
-      "queryPackCount": 3,
+      "parserCount": 2,
+      "queryPackCount": 4,
       "editors": [
         "helix",
         "lapce",
@@ -3663,6 +3743,7 @@
       ],
       "queryRoots": [
         "crates/grammars/src",
+        "queries",
         "runtime/queries"
       ],
       "hasWasm": false,
@@ -3830,6 +3911,20 @@
       ],
       "queryRoots": [
         "runtime/queries"
+      ],
+      "hasWasm": false,
+      "hasReleaseArtifacts": true
+    },
+    {
+      "language": "gyp",
+      "parserCount": 1,
+      "queryPackCount": 1,
+      "editors": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queryRoots": [
+        "queries"
       ],
       "hasWasm": false,
       "hasReleaseArtifacts": true
@@ -4187,8 +4282,8 @@
     },
     {
       "language": "html",
-      "parserCount": 1,
-      "queryPackCount": 9,
+      "parserCount": 2,
+      "queryPackCount": 10,
       "editors": [
         "helix",
         "lapce",
@@ -4484,6 +4579,20 @@
       "hasReleaseArtifacts": true
     },
     {
+      "language": "inline_css",
+      "parserCount": 1,
+      "queryPackCount": 1,
+      "editors": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queryRoots": [
+        "inline_css/queries"
+      ],
+      "hasWasm": false,
+      "hasReleaseArtifacts": true
+    },
+    {
       "language": "ispc",
       "parserCount": 1,
       "queryPackCount": 1,
@@ -4695,7 +4804,7 @@
     {
       "language": "jjconfig",
       "parserLanguage": "toml",
-      "parserCount": 1,
+      "parserCount": 2,
       "queryPackCount": 1,
       "editors": [
         "helix",
@@ -4816,8 +4925,8 @@
     },
     {
       "language": "json",
-      "parserCount": 1,
-      "queryPackCount": 9,
+      "parserCount": 2,
+      "queryPackCount": 10,
       "editors": [
         "helix",
         "lapce",
@@ -4885,7 +4994,7 @@
     {
       "language": "json_ld",
       "parserLanguage": "json",
-      "parserCount": 1,
+      "parserCount": 2,
       "queryPackCount": 1,
       "editors": [
         "helix",
@@ -4907,7 +5016,7 @@
     {
       "language": "jsonc",
       "parserLanguage": "json",
-      "parserCount": 2,
+      "parserCount": 3,
       "queryPackCount": 2,
       "editors": [
         "helix",
@@ -5602,8 +5711,8 @@
     },
     {
       "language": "lua",
-      "parserCount": 1,
-      "queryPackCount": 7,
+      "parserCount": 2,
+      "queryPackCount": 8,
       "editors": [
         "helix",
         "lapce",
@@ -5774,9 +5883,23 @@
       "hasReleaseArtifacts": true
     },
     {
+      "language": "mailmap",
+      "parserCount": 1,
+      "queryPackCount": 1,
+      "editors": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queryRoots": [
+        "queries"
+      ],
+      "hasWasm": false,
+      "hasReleaseArtifacts": true
+    },
+    {
       "language": "make",
-      "parserCount": 2,
-      "queryPackCount": 4,
+      "parserCount": 3,
+      "queryPackCount": 5,
       "editors": [
         "helix",
         "lapce",
@@ -5817,8 +5940,8 @@
     },
     {
       "language": "markdown",
-      "parserCount": 1,
-      "queryPackCount": 9,
+      "parserCount": 2,
+      "queryPackCount": 10,
       "editors": [
         "helix",
         "lapce",
@@ -5878,7 +6001,7 @@
     {
       "language": "markdown_rustdoc",
       "parserLanguage": "markdown",
-      "parserCount": 1,
+      "parserCount": 2,
       "queryPackCount": 1,
       "editors": [
         "helix",
@@ -5892,6 +6015,20 @@
         "runtime/queries"
       ],
       "hasWasm": true,
+      "hasReleaseArtifacts": true
+    },
+    {
+      "language": "mathjax",
+      "parserCount": 1,
+      "queryPackCount": 1,
+      "editors": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queryRoots": [
+        "queries"
+      ],
+      "hasWasm": false,
       "hasReleaseArtifacts": true
     },
     {
@@ -6032,7 +6169,7 @@
     {
       "language": "miseconfig",
       "parserLanguage": "toml",
-      "parserCount": 1,
+      "parserCount": 2,
       "queryPackCount": 1,
       "editors": [
         "helix",
@@ -6133,7 +6270,7 @@
     {
       "language": "msbuild",
       "parserLanguage": "xml",
-      "parserCount": 3,
+      "parserCount": 4,
       "queryPackCount": 1,
       "editors": [
         "helix",
@@ -6203,7 +6340,7 @@
     {
       "language": "nestedtext",
       "parserLanguage": "yaml",
-      "parserCount": 2,
+      "parserCount": 3,
       "queryPackCount": 1,
       "editors": [
         "helix",
@@ -6394,6 +6531,20 @@
       ],
       "hasWasm": false,
       "hasReleaseArtifacts": false
+    },
+    {
+      "language": "npmrc",
+      "parserCount": 1,
+      "queryPackCount": 1,
+      "editors": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queryRoots": [
+        "queries"
+      ],
+      "hasWasm": false,
+      "hasReleaseArtifacts": true
     },
     {
       "language": "nqc",
@@ -6757,6 +6908,20 @@
       "hasReleaseArtifacts": true
     },
     {
+      "language": "pbxproj",
+      "parserCount": 1,
+      "queryPackCount": 1,
+      "editors": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queryRoots": [
+        "queries"
+      ],
+      "hasWasm": false,
+      "hasReleaseArtifacts": true
+    },
+    {
       "language": "pem",
       "parserCount": 2,
       "queryPackCount": 3,
@@ -7017,6 +7182,20 @@
       "hasReleaseArtifacts": true
     },
     {
+      "language": "pkgconf",
+      "parserCount": 1,
+      "queryPackCount": 1,
+      "editors": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queryRoots": [
+        "queries"
+      ],
+      "hasWasm": false,
+      "hasReleaseArtifacts": true
+    },
+    {
       "language": "pkl",
       "parserCount": 1,
       "queryPackCount": 3,
@@ -7196,6 +7375,34 @@
       ],
       "queryRoots": [
         "queries"
+      ],
+      "hasWasm": false,
+      "hasReleaseArtifacts": true
+    },
+    {
+      "language": "posix_sed",
+      "parserCount": 1,
+      "queryPackCount": 1,
+      "editors": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queryRoots": [
+        "queries"
+      ],
+      "hasWasm": false,
+      "hasReleaseArtifacts": true
+    },
+    {
+      "language": "posix_sed_ere",
+      "parserCount": 1,
+      "queryPackCount": 1,
+      "editors": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queryRoots": [
+        "posix_sed_ere/queries"
       ],
       "hasWasm": false,
       "hasReleaseArtifacts": true
@@ -7511,8 +7718,8 @@
     },
     {
       "language": "python",
-      "parserCount": 1,
-      "queryPackCount": 9,
+      "parserCount": 2,
+      "queryPackCount": 10,
       "editors": [
         "helix",
         "lapce",
@@ -7650,7 +7857,7 @@
     {
       "language": "quarto",
       "parserLanguage": "markdown",
-      "parserCount": 1,
+      "parserCount": 2,
       "queryPackCount": 1,
       "editors": [
         "helix",
@@ -7669,8 +7876,8 @@
     },
     {
       "language": "query",
-      "parserCount": 1,
-      "queryPackCount": 3,
+      "parserCount": 2,
+      "queryPackCount": 4,
       "editors": [
         "neovim"
       ],
@@ -8035,7 +8242,7 @@
     {
       "language": "rmarkdown",
       "parserLanguage": "markdown",
-      "parserCount": 1,
+      "parserCount": 2,
       "queryPackCount": 1,
       "editors": [
         "helix",
@@ -8288,8 +8495,8 @@
     },
     {
       "language": "rust",
-      "parserCount": 1,
-      "queryPackCount": 9,
+      "parserCount": 2,
+      "queryPackCount": 10,
       "editors": [
         "helix",
         "lapce",
@@ -8344,7 +8551,7 @@
     {
       "language": "rust_format_args_macro",
       "parserLanguage": "rust",
-      "parserCount": 1,
+      "parserCount": 2,
       "queryPackCount": 1,
       "editors": [
         "helix",
@@ -8383,7 +8590,7 @@
     {
       "language": "sage",
       "parserLanguage": "python",
-      "parserCount": 1,
+      "parserCount": 2,
       "queryPackCount": 1,
       "editors": [
         "helix",
@@ -9108,7 +9315,7 @@
     {
       "language": "starlark",
       "parserLanguage": "python",
-      "parserCount": 2,
+      "parserCount": 3,
       "queryPackCount": 5,
       "editors": [
         "helix",
@@ -9327,8 +9534,8 @@
     },
     {
       "language": "swift",
-      "parserCount": 1,
-      "queryPackCount": 6,
+      "parserCount": 2,
+      "queryPackCount": 7,
       "editors": [
         "helix",
         "lapce",
@@ -9649,14 +9856,18 @@
     {
       "language": "test",
       "parserCount": 1,
-      "queryPackCount": 1,
-      "editors": [],
+      "queryPackCount": 2,
+      "editors": [
+        "neovim"
+      ],
       "queryKinds": [
+        "folds",
         "highlights",
         "injections"
       ],
       "queryRoots": [
-        "queries/test"
+        "queries/test",
+        "runtime/queries"
       ],
       "hasWasm": true,
       "hasReleaseArtifacts": true
@@ -9750,7 +9961,7 @@
     {
       "language": "tilt",
       "parserLanguage": "python",
-      "parserCount": 1,
+      "parserCount": 2,
       "queryPackCount": 1,
       "editors": [
         "helix",
@@ -9856,8 +10067,8 @@
     },
     {
       "language": "toml",
-      "parserCount": 1,
-      "queryPackCount": 7,
+      "parserCount": 2,
+      "queryPackCount": 8,
       "editors": [
         "helix",
         "lapce",
@@ -9946,7 +10157,7 @@
     {
       "language": "tsq",
       "parserLanguage": "query",
-      "parserCount": 1,
+      "parserCount": 2,
       "queryPackCount": 1,
       "editors": [
         "helix",
@@ -9962,6 +10173,20 @@
         "runtime/queries"
       ],
       "hasWasm": true,
+      "hasReleaseArtifacts": true
+    },
+    {
+      "language": "tssexp",
+      "parserCount": 1,
+      "queryPackCount": 1,
+      "editors": [],
+      "queryKinds": [
+        "highlights"
+      ],
+      "queryRoots": [
+        "queries"
+      ],
+      "hasWasm": false,
       "hasReleaseArtifacts": true
     },
     {
@@ -10064,8 +10289,8 @@
     },
     {
       "language": "typescript",
-      "parserCount": 1,
-      "queryPackCount": 9,
+      "parserCount": 2,
+      "queryPackCount": 10,
       "editors": [
         "helix",
         "lapce",
@@ -10616,7 +10841,7 @@
     {
       "language": "webc",
       "parserLanguage": "html",
-      "parserCount": 1,
+      "parserCount": 2,
       "queryPackCount": 1,
       "editors": [
         "helix",
@@ -10776,7 +11001,7 @@
     {
       "language": "woodpecker_ci",
       "parserLanguage": "yaml",
-      "parserCount": 2,
+      "parserCount": 3,
       "queryPackCount": 1,
       "editors": [
         "helix",
@@ -10874,8 +11099,8 @@
     },
     {
       "language": "xml",
-      "parserCount": 3,
-      "queryPackCount": 6,
+      "parserCount": 4,
+      "queryPackCount": 7,
       "editors": [
         "helix",
         "lapce",
@@ -10985,8 +11210,8 @@
     },
     {
       "language": "yaml",
-      "parserCount": 2,
-      "queryPackCount": 8,
+      "parserCount": 3,
+      "queryPackCount": 9,
       "editors": [
         "helix",
         "lapce",
@@ -11095,7 +11320,7 @@
     {
       "language": "zed_keybind_context",
       "parserLanguage": "rust",
-      "parserCount": 1,
+      "parserCount": 2,
       "queryPackCount": 1,
       "editors": [
         "zed"

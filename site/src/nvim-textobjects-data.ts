@@ -34,7 +34,7 @@ export const NVIM_TEXTOBJECTS_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "textobjects"
     ],
     "testedParserRefs": [
-      "github.com/latex-lsp/tree-sitter-bibtex@git-8d04ed2"
+      "github.com/NvimTeX/tree-sitter-bibtex@git-f4228a7"
     ]
   },
   {
@@ -238,7 +238,7 @@ export const NVIM_TEXTOBJECTS_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "textobjects"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter-grammars/tree-sitter-haskell@git-35084ce"
+      "github.com/tree-sitter-grammars/tree-sitter-haskell@git-93a66d7"
     ]
   },
   {
@@ -325,7 +325,7 @@ export const NVIM_TEXTOBJECTS_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "textobjects"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter-grammars/tree-sitter-julia@git-6a23d82"
+      "github.com/tree-sitter-grammars/tree-sitter-julia@git-8417f73"
     ]
   },
   {
