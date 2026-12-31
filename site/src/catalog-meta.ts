@@ -1,5 +1,5 @@
-export const CATALOG_GENERATED_AT = '2026-12-30';
-export const NVIM_TREESITTER_VERSION = 'git-eb11bad';
+export const CATALOG_GENERATED_AT = '2026-12-31';
+export const NVIM_TREESITTER_VERSION = 'git-5cc7f4c';
 export const NVIM_CONTEXT_VERSION = 'git-31ec3ec';
 export const NVIM_AERIAL_VERSION = 'git-ca2041d';
 export const NVIM_MATCHUP_VERSION = 'git-0106b1a';

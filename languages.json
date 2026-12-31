@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30",
+  "generatedAt": "2026-12-31",
   "kind": "prototype-languages",
   "count": 559,
   "items": [
@@ -4282,8 +4282,8 @@
     },
     {
       "language": "html",
-      "parserCount": 2,
-      "queryPackCount": 10,
+      "parserCount": 3,
+      "queryPackCount": 11,
       "editors": [
         "helix",
         "lapce",
@@ -10178,13 +10178,17 @@
     {
       "language": "tssexp",
       "parserCount": 1,
-      "queryPackCount": 1,
-      "editors": [],
+      "queryPackCount": 2,
+      "editors": [
+        "neovim"
+      ],
       "queryKinds": [
+        "folds",
         "highlights"
       ],
       "queryRoots": [
-        "queries"
+        "queries",
+        "runtime/queries"
       ],
       "hasWasm": false,
       "hasReleaseArtifacts": true
@@ -10613,10 +10617,15 @@
     {
       "language": "vcl",
       "parserCount": 1,
-      "queryPackCount": 0,
+      "queryPackCount": 1,
       "editors": [],
-      "queryKinds": [],
-      "queryRoots": [],
+      "queryKinds": [
+        "highlights",
+        "tags"
+      ],
+      "queryRoots": [
+        "queries"
+      ],
       "hasWasm": false,
       "hasReleaseArtifacts": true
     },
@@ -10841,7 +10850,7 @@
     {
       "language": "webc",
       "parserLanguage": "html",
-      "parserCount": 2,
+      "parserCount": 3,
       "queryPackCount": 1,
       "editors": [
         "helix",
