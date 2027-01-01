@@ -3571,7 +3571,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter-grammars/tree-sitter-vim@git-ba41904"
+      "github.com/tree-sitter-grammars/tree-sitter-vim@git-b2c1be0"
     ]
   },
   {

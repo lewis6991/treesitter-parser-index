@@ -763,7 +763,7 @@ export const NVIM_CONTEXT_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "context"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter-grammars/tree-sitter-vim@git-ba41904"
+      "github.com/tree-sitter-grammars/tree-sitter-vim@git-b2c1be0"
     ]
   },
   {

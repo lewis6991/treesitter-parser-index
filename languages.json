@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31",
+  "generatedAt": "2027-01-01",
   "kind": "prototype-languages",
   "count": 559,
   "items": [
@@ -361,7 +361,7 @@
         "queries",
         "runtime/queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -1142,7 +1142,7 @@
         "queries",
         "runtime/queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -1322,7 +1322,7 @@
       "queryRoots": [
         "queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -1707,7 +1707,7 @@
       "queryRoots": [
         "queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -2271,7 +2271,7 @@
         "queries",
         "runtime/queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -3044,7 +3044,7 @@
       "queryRoots": [
         "queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -3058,7 +3058,7 @@
       "queryRoots": [
         "ghexpr_windows/queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -3094,7 +3094,7 @@
       "queryRoots": [
         "runtime/queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -3177,7 +3177,7 @@
       "queryRoots": [
         "runtime/queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -3233,7 +3233,7 @@
         "queries",
         "runtime/queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -3266,7 +3266,7 @@
       "queryRoots": [
         "queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -3306,7 +3306,7 @@
         "queries",
         "runtime/queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -3666,7 +3666,7 @@
         "queries",
         "runtime/queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -3693,7 +3693,7 @@
         "queries",
         "runtime/queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -3746,7 +3746,7 @@
         "queries",
         "runtime/queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -3926,7 +3926,7 @@
       "queryRoots": [
         "queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -4589,7 +4589,7 @@
       "queryRoots": [
         "inline_css/queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -5893,7 +5893,7 @@
       "queryRoots": [
         "queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -6028,7 +6028,7 @@
       "queryRoots": [
         "queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -6543,7 +6543,7 @@
       "queryRoots": [
         "queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -6918,7 +6918,7 @@
       "queryRoots": [
         "queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -7192,7 +7192,7 @@
       "queryRoots": [
         "queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -7376,7 +7376,7 @@
       "queryRoots": [
         "queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -7390,7 +7390,7 @@
       "queryRoots": [
         "queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -7404,7 +7404,7 @@
       "queryRoots": [
         "posix_sed_ere/queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -8745,7 +8745,7 @@
       "queryRoots": [
         "queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -8759,7 +8759,7 @@
       "queryRoots": [
         "sed_ere/queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -8809,7 +8809,7 @@
       "queryRoots": [
         "queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
@@ -10760,7 +10760,7 @@
         "queries/vimdoc",
         "runtime/queries"
       ],
-      "hasWasm": false,
+      "hasWasm": true,
       "hasReleaseArtifacts": true
     },
     {
