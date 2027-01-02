@@ -7,7 +7,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/briot/tree-sitter-ada@git-b1d2035"
@@ -31,7 +32,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/dlvandenberg/tree-sitter-angular@git-38a8014"
@@ -43,7 +45,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/aheber/tree-sitter-sfapex@git-06b8d2d"
@@ -56,7 +59,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-arduino@git-61f0cd4"
@@ -79,7 +83,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/virchau13/tree-sitter-astro@git-213f6e6"
@@ -99,7 +104,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "language": "awk",
     "queryKinds": [
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/Beaglefoot/tree-sitter-awk@git-34bbdc7"
@@ -112,7 +118,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter/tree-sitter-bash@git-a06c2e4"
@@ -174,7 +181,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-bitbake@git-c5db6f3"
@@ -186,7 +194,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "indents",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/EmranMR/tree-sitter-blade@git-b5291d1"
@@ -222,7 +231,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "indents",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/ajdelcimmuto/tree-sitter-brightscript@git-0c534d5"
@@ -235,7 +245,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-c@git-878f846"
@@ -247,7 +258,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "indents",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/c3lang/tree-sitter-c3@git-v13.0.1"
@@ -259,10 +271,11 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter/tree-sitter-c-sharp@git-v0.25.1"
+      "github.com/tree-sitter/tree-sitter-c-sharp@git-v0.25.2"
     ]
   },
   {
@@ -346,10 +359,11 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "indents",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
-      "github.com/uyha/tree-sitter-cmake@git-v0.7.7"
+      "github.com/uyha/tree-sitter-cmake@git-v0.7.8"
     ]
   },
   {
@@ -416,7 +430,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter/tree-sitter-cpp@git-70095df"
@@ -459,7 +474,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-cuda@git-v0.21.2"
@@ -485,7 +501,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/gdamore/tree-sitter-d@git-v0.9.1"
@@ -498,7 +515,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/UserNobody14/tree-sitter-dart@git-0038280"
@@ -522,7 +540,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/joelspadin/tree-sitter-devicetree@git-e78bf56"
@@ -533,7 +552,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "queryKinds": [
       "folds",
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/waves/tree-sitter-dhall@git-6201325"
@@ -567,7 +587,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/treeman/tree-sitter-djot@git-759a618"
@@ -577,7 +598,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "language": "dockerfile",
     "queryKinds": [
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/camdencheek/tree-sitter-dockerfile@git-971acdd"
@@ -600,7 +622,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "queryKinds": [
       "highlights",
       "indents",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-doxygen@git-2673dad"
@@ -612,7 +635,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-xml@git-e1c7ecc"
@@ -622,7 +646,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "language": "earthfile",
     "queryKinds": [
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/glehmann/tree-sitter-earthfile@git-64ab242"
@@ -645,7 +670,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ]
   },
   {
@@ -686,7 +712,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/elixir-lang/tree-sitter-elixir@git-8361af6"
@@ -697,7 +724,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "queryKinds": [
       "folds",
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/elm-tooling/tree-sitter-elm@git-e1e8fea"
@@ -743,7 +771,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/simonvic/tree-sitter-enforce@git-v0.4.1"
@@ -754,7 +783,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "queryKinds": [
       "folds",
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/WhatsApp/tree-sitter-erlang@git-0.23.0"
@@ -787,7 +817,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "language": "faust",
     "queryKinds": [
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/khiner/tree-sitter-faust@git-v2.0.1"
@@ -836,7 +867,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/ram02z/tree-sitter-fish@git-b7f1d68"
@@ -852,7 +884,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/FoamScience/tree-sitter-foam@git-f72e493"
+      "github.com/FoamScience/tree-sitter-foam@git-a7e18f5"
     ]
   },
   {
@@ -874,7 +906,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "indents",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/stadelmanma/tree-sitter-fortran@git-d05165a"
@@ -894,7 +927,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "language": "fsharp",
     "queryKinds": [
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/ionide/tree-sitter-fsharp@git-2e040fe"
@@ -916,7 +950,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/gap-system/tree-sitter-gap@git-96fe2e4"
@@ -927,7 +962,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "queryKinds": [
       "folds",
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/gap-system/tree-sitter-gaptst@git-69086d7"
@@ -940,7 +976,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/PrestonKnopp/tree-sitter-gdscript@git-9686853"
@@ -950,7 +987,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "language": "gdshader",
     "queryKinds": [
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/airblast-dev/tree-sitter-gdshader@git-6826863"
@@ -1028,7 +1066,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/ember-tooling/tree-sitter-glimmer@git-c67a736"
@@ -1041,7 +1080,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/ember-tooling/tree-sitter-glimmer-javascript@git-d9cf7a2"
@@ -1053,7 +1093,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "indents",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/ember-tooling/tree-sitter-glimmer-typescript@git-v0.3.1"
@@ -1066,7 +1107,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-glsl@git-efcc73b"
@@ -1090,7 +1132,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "queryKinds": [
       "folds",
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/dpezto/tree-sitter-gnuplot@git-v5.0.0"
@@ -1103,7 +1146,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/stefanvanburen/tree-sitter-go@git-v0.25.2"
@@ -1158,7 +1202,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/ngalaiko/tree-sitter-go-template@git-06b2fd2"
@@ -1192,14 +1237,15 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/joowani/tree-sitter-graphql@git-53ca05c"
+      "github.com/joowani/tree-sitter-graphql@git-5d14079"
     ]
   },
   {
     "language": "gren",
     "queryKinds": [
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/gren-lang/tree-sitter-gren@git-cecd8ce"
@@ -1212,7 +1258,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/murtaza64/tree-sitter-groovy@git-2a6ddd5"
@@ -1243,7 +1290,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "language": "hack",
     "queryKinds": [
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/slackhq/tree-sitter-hack@git-1a7ded9"
@@ -1256,7 +1304,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-hare@git-7425b8c"
@@ -1268,7 +1317,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-haskell@git-93a66d7"
@@ -1291,7 +1341,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "indents",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-hcl@git-ab500d3"
@@ -1304,7 +1355,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/phoenixframework/tree-sitter-heex@git-5842537"
@@ -1316,7 +1368,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/ngalaiko/tree-sitter-go-template@git-06b2fd2"
@@ -1342,7 +1395,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-hlsl@git-5df514d"
@@ -1378,7 +1432,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-html@git-7112154"
@@ -1389,7 +1444,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "queryKinds": [
       "highlights",
       "indents",
-      "injections"
+      "injections",
+      "match"
     ]
   },
   {
@@ -1398,7 +1454,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "indents",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/interdependence/tree-sitter-htmldjango@git-a103188"
@@ -1444,7 +1501,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "queryKinds": [
       "highlights",
       "indents",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/cathaysia/tree-sitter-idl@git-bba2a7b"
@@ -1456,7 +1514,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/kayhide/tree-sitter-idris@git-v0.1.0"
@@ -1493,7 +1552,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-ispc@git-2beea75"
@@ -1518,7 +1578,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter/tree-sitter-java@git-e10607b"
@@ -1542,7 +1603,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter/tree-sitter-javascript@git-58404d8"
@@ -1552,7 +1614,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "language": "jinja",
     "queryKinds": [
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/cathaysia/tree-sitter-jinja@git-v0.13.1"
@@ -1583,7 +1646,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "queryKinds": [
       "highlights",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/flurie/tree-sitter-jq@git-c204e36"
@@ -1627,7 +1691,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/sourcegraph/tree-sitter-jsonnet@git-ddd075f"
@@ -1639,7 +1704,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "indents",
-      "injections"
+      "injections",
+      "match"
     ]
   },
   {
@@ -1649,7 +1715,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-julia@git-8417f73"
@@ -1673,7 +1740,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "queryKinds": [
       "folds",
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/kcl-lang/tree-sitter-kcl@git-v0.2.0"
@@ -1686,7 +1754,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-kconfig@git-4776588"
@@ -1721,7 +1790,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/kos-lang/tree-sitter-kos@git-a733862"
@@ -1745,7 +1815,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/koto-lang/tree-sitter-koto@git-e8d41cb"
@@ -1778,7 +1849,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "queryKinds": [
       "folds",
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/latex-lsp/tree-sitter-latex@git-1d82222"
@@ -1790,7 +1862,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-lean@git-abde1ba"
@@ -1802,7 +1875,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "indents",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/cbarrete/tree-sitter-ledger@git-d5f3973"
@@ -1836,7 +1910,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "language": "liquid",
     "queryKinds": [
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/hankthetank27/tree-sitter-liquid@git-e45dbac"
@@ -1849,7 +1924,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/savonet/tree-sitter-liquidsoap@git-v1.2.5"
@@ -1872,7 +1948,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-lua@git-2eb7203"
@@ -1903,7 +1980,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-luau@git-8c7009d"
@@ -1915,7 +1993,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/grahambates/tree-sitter-m68k@git-ab9f2ad"
@@ -1926,7 +2005,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "queryKinds": [
       "folds",
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-make@git-b96175c"
@@ -1938,7 +2018,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "indents",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-markdown@git-a17750c"
@@ -1961,7 +2042,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/acristoffers/tree-sitter-matlab@git-057bdcc"
@@ -1983,7 +2065,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "indents",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/monaqa/tree-sitter-mermaid@git-90ae195"
@@ -1995,7 +2078,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "indents",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-meson@git-6142ade"
@@ -2009,7 +2093,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "locals"
     ],
     "testedParserRefs": [
-      "github.com/artagnon/tree-sitter-mlir@git-1f9d500"
+      "github.com/artagnon/tree-sitter-mlir@git-f789007"
     ]
   },
   {
@@ -2038,7 +2122,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "queryKinds": [
       "highlights",
       "indents",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/nickel-lang/tree-sitter-nickel@git-993603d"
@@ -2050,7 +2135,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/alaviss/tree-sitter-nim@git-ac72ba3"
@@ -2085,10 +2171,11 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
-      "github.com/nix-community/tree-sitter-nix@git-a122db1"
+      "github.com/nix-community/tree-sitter-nix@git-962f63a"
     ]
   },
   {
@@ -2098,7 +2185,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-nqc@git-6b55b07"
@@ -2123,7 +2211,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-objc@git-fbf8cb2"
@@ -2146,7 +2235,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter/tree-sitter-ocaml@git-v0.26.0"
@@ -2159,7 +2249,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter/tree-sitter-ocaml@git-v0.26.0"
@@ -2182,7 +2273,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-odin@git-5137c09"
@@ -2195,7 +2287,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/Isopod/tree-sitter-pascal@git-v0.10.3"
@@ -2215,7 +2308,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "queryKinds": [
       "folds",
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-pem@git-e4687f1"
@@ -2239,7 +2333,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter/tree-sitter-php@git-v0.26.0"
@@ -2252,7 +2347,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter/tree-sitter-php@git-v0.26.0"
@@ -2282,7 +2378,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "queryKinds": [
       "folds",
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/apple/tree-sitter-pkl@git-v0.22.0"
@@ -2302,7 +2399,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
   {
     "language": "pod",
     "queryKinds": [
-      "highlights"
+      "highlights",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-perl/tree-sitter-pod@git-554dfca"
@@ -2327,7 +2425,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-pony@git-222ee20"
@@ -2446,7 +2545,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "queryKinds": [
       "highlights",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/postsolar/tree-sitter-purescript@git-f541f95"
@@ -2469,7 +2569,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter/tree-sitter-python@git-v0.25.0"
@@ -2482,7 +2583,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter/tree-sitter-ql@git-d9d6c85"
@@ -2503,7 +2605,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "queryKinds": [
       "folds",
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/yuja/tree-sitter-qmljs@git-0.3.1"
@@ -2573,10 +2676,11 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "queryKinds": [
       "folds",
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
-      "github.com/tris203/tree-sitter-razor@git-d4664e4"
+      "github.com/tris203/tree-sitter-razor@git-397be7c"
     ]
   },
   {
@@ -2585,7 +2689,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "indents",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/joker1007/tree-sitter-rbs@git-v0.2.3"
@@ -2610,7 +2715,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "indents",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-readline@git-baea3ae"
@@ -2652,7 +2758,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/rescript-lang/tree-sitter-rescript@git-d23cd68"
@@ -2685,7 +2792,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "indents",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/Hubro/tree-sitter-robot@git-85c0bf6"
@@ -2744,7 +2852,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter/tree-sitter-ruby@git-ad907a6"
@@ -2754,7 +2863,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "language": "runescript",
     "queryKinds": [
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/LostCityRS/tree-sitter-runescript@git-cf85bbd"
@@ -2780,7 +2890,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter/tree-sitter-scala@git-v0.26.1"
@@ -2835,7 +2946,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-slang@git-84ebbd1"
@@ -2874,7 +2986,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-smali@git-3ed14a3"
@@ -2897,7 +3010,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/osthomas/tree-sitter-snakemake@git-6801043"
@@ -2910,7 +3024,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/minijackson/tree-sitter-snl@git-846e2d6"
@@ -2930,7 +3045,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
   {
     "language": "soql",
     "queryKinds": [
-      "highlights"
+      "highlights",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/aheber/tree-sitter-sfapex@git-06b8d2d"
@@ -2950,7 +3066,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "queryKinds": [
       "highlights",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/nilshelmig/tree-sitter-sourcepawn@git-2ef2d38"
@@ -2987,7 +3104,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "indents",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/DerekStride/tree-sitter-sql@git-3330a4b"
@@ -3000,7 +3118,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-squirrel@git-694541d"
@@ -3026,7 +3145,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-starlark@git-33d5e67"
@@ -3071,7 +3191,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "language": "superhtml",
     "queryKinds": [
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/kristoff-it/superhtml@git-v0.7.1"
@@ -3083,7 +3204,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "indents",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/connorlay/tree-sitter-surface@git-f4586b3"
@@ -3096,7 +3218,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-svelte@git-0dd632e"
@@ -3122,10 +3245,11 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
-      "github.com/alex-pinkus/tree-sitter-swift@git-cfa3278"
+      "github.com/alex-pinkus/tree-sitter-swift@git-3f7b242"
     ]
   },
   {
@@ -3145,7 +3269,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/ok-ryoko/tree-sitter-systemtap@git-f2b378a"
@@ -3156,7 +3281,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "queryKinds": [
       "folds",
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/gmlarumbe/tree-sitter-systemverilog@git-b9b112a"
@@ -3220,7 +3346,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/euclidianAce/tree-sitter-teal@git-ac6b42f"
@@ -3231,7 +3358,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "queryKinds": [
       "folds",
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/vrischmann/tree-sitter-templ@git-14b3c84"
@@ -3241,7 +3369,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "language": "tera",
     "queryKinds": [
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/uncenter/tree-sitter-tera@git-v0.1.3"
@@ -3253,7 +3382,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "indents",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-hcl@git-ab500d3"
@@ -3302,7 +3432,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/ambroisie/tree-sitter-tiger@git-4a77b2d"
@@ -3314,7 +3445,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tlaplus-community/tree-sitter-tlaplus@git-add4081"
@@ -3368,7 +3500,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter/tree-sitter-typescript@git-75b3874"
@@ -3404,7 +3537,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter/tree-sitter-typescript@git-75b3874"
@@ -3474,7 +3608,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "queryKinds": [
       "folds",
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/kylegoetz/tree-sitter-unison@git-b083754"
@@ -3524,7 +3659,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "queryKinds": [
       "folds",
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/vala-lang/tree-sitter-vala@git-dff1b1c"
@@ -3534,7 +3670,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "language": "vento",
     "queryKinds": [
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/ventojs/tree-sitter-vento@git-edd6596"
@@ -3546,7 +3683,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "indents",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/jpt13653903/tree-sitter-vhdl@git-v2.1.1"
@@ -3559,7 +3697,7 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "injections"
     ],
     "testedParserRefs": [
-      "github.com/charmbracelet/tree-sitter-vhs@git-0c6fae9"
+      "github.com/charmbracelet/tree-sitter-vhs@git-758956e"
     ]
   },
   {
@@ -3568,10 +3706,11 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
-      "github.com/tree-sitter-grammars/tree-sitter-vim@git-b2c1be0"
+      "github.com/tree-sitter-grammars/tree-sitter-vim@git-c1c86d9"
     ]
   },
   {
@@ -3579,10 +3718,11 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "queryKinds": [
       "folds",
       "highlights",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
-      "github.com/neovim/tree-sitter-vimdoc@git-b2d85c1"
+      "github.com/neovim/tree-sitter-vimdoc@git-5fa4341"
     ]
   },
   {
@@ -3604,7 +3744,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "indents",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-vue@git-35c8ebd"
@@ -3616,7 +3757,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "indents",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/szebniok/tree-sitter-wgsl@git-40259f3"
@@ -3627,7 +3769,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
     "queryKinds": [
       "folds",
       "highlights",
-      "indents"
+      "indents",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-wgsl-bevy@git-8bd1075"
@@ -3662,7 +3805,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "indents",
-      "injections"
+      "injections",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/BlockLune/tree-sitter-wxml@git-1cc1761"
@@ -3686,7 +3830,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "highlights",
       "indents",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/tree-sitter-grammars/tree-sitter-xml@git-e1c7ecc"
@@ -3698,7 +3843,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/ValdezFOmar/tree-sitter-xresources@git-v1.0.0"
@@ -3783,7 +3929,8 @@ export const NVIM_TREESITTER_LANGUAGE_DETAILS: QueryPackLanguage[] = [
       "folds",
       "highlights",
       "injections",
-      "locals"
+      "locals",
+      "match"
     ],
     "testedParserRefs": [
       "github.com/georgeharker/tree-sitter-zsh@git-v0.64.3"

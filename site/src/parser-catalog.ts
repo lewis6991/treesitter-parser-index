@@ -586,58 +586,26 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-34bbdc7"
   },
   {
-    "id": "parser-konomanoasa-awk-awk",
-    "name": "Awk",
-    "language": "awk",
-    "package": "github.com/konomanoasa/tree-sitter-awk",
-    "version": "git-5f569c6",
-    "sourceCommit": "5f569c656fc2219262cbb13e897f0ef96fa02e13",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.21.2",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-awk.wasm"
       }
     ],
-    "bundledQueryKinds": [
-      "highlights"
-    ],
     "bundledQueries": {
       "highlights": [
         "queries/highlights.scm"
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.21.2."
-  },
-  {
-    "id": "parser-konomanoasa-bash-bash",
-    "name": "Bash",
-    "language": "bash",
-    "package": "github.com/konomanoasa/tree-sitter-bash",
-    "version": "git-721cec8",
-    "sourceCommit": "721cec852205e74fabbbc39dd1effc7bfd29367a",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.17.2",
-    "abi": 15,
-    "owners": [
-      "konomanoasa"
+    "bundledQueryKinds": [
+      "highlights"
     ],
     "capabilities": {
       "buildFromSource": true,
@@ -645,19 +613,31 @@ export const PARSER_RELEASES: ParserRelease[] = [
       "sourceArchive": true,
       "wasm": true
     },
+    "id": "parser-konomanoasa-awk-awk",
+    "language": "awk",
+    "lastUpdated": "2027-01-01",
+    "name": "Awk",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-awk",
+    "sourceCommit": "5f569c656fc2219262cbb13e897f0ef96fa02e13",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.21.2.",
+    "upstreamSemver": "0.21.2",
+    "version": "git-5f569c6"
+  },
+  {
+    "abi": 15,
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-bash.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -665,7 +645,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.17.2."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-konomanoasa-bash-bash",
+    "language": "bash",
+    "lastUpdated": "2027-01-01",
+    "name": "Bash",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-bash",
+    "sourceCommit": "721cec852205e74fabbbc39dd1effc7bfd29367a",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.17.2.",
+    "upstreamSemver": "0.17.2",
+    "version": "git-721cec8"
   },
   {
     "abi": 15,
@@ -1235,12 +1235,37 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-0c534d5"
   },
   {
+    "id": "parser-konomanoasa-c-c",
+    "name": "C",
+    "language": "c",
+    "package": "github.com/konomanoasa/tree-sitter-c",
+    "version": "git-0f6148e",
+    "sourceCommit": "0f6148e2d75cbab74d63711e69e5179b15feb267",
+    "lastUpdated": "2027-01-02",
+    "upstreamSemver": "0.12.0",
     "abi": 15,
+    "owners": [
+      "konomanoasa"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
     "artifacts": [
       {
-        "format": "tar.gz",
-        "kind": "source-archive"
+        "kind": "source-archive",
+        "format": "tar.gz"
+      },
+      {
+        "kind": "release-asset",
+        "format": "wasm",
+        "name": "tree-sitter-c.wasm"
       }
+    ],
+    "bundledQueryKinds": [
+      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -1248,27 +1273,7 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "bundledQueryKinds": [
-      "highlights"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": false
-    },
-    "id": "parser-konomanoasa-c-c",
-    "language": "c",
-    "lastUpdated": "2026-12-29",
-    "name": "C",
-    "owners": [
-      "konomanoasa"
-    ],
-    "package": "github.com/konomanoasa/tree-sitter-c",
-    "sourceCommit": "b52243b2a25199ccc621a448d39aebda07e0aef5",
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.11.0.",
-    "upstreamSemver": "0.11.0",
-    "version": "git-b52243b"
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.12.0."
   },
   {
     "abi": 15,
@@ -1645,9 +1650,9 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "name": "Carve",
     "language": "carve",
     "package": "github.com/markup-carve/tree-sitter-carve",
-    "version": "git-838e101",
-    "sourceCommit": "838e101991f97c0ac9a2fd1918fe40fae2bb07c5",
-    "lastUpdated": "2027-01-01",
+    "version": "git-b034090",
+    "sourceCommit": "b034090ec062d29db1e47855f6b984960687b88f",
+    "lastUpdated": "2027-01-02",
     "upstreamSemver": "0.2.3",
     "abi": 14,
     "owners": [
@@ -2225,37 +2230,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-3b5a6db"
   },
   {
-    "id": "parser-konomanoasa-cmake-cmake",
-    "name": "Cmake",
-    "language": "cmake",
-    "package": "github.com/konomanoasa/tree-sitter-cmake",
-    "version": "git-a8acb44",
-    "sourceCommit": "a8acb445f53f4a938c44a81072c2156dd84e8e5b",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.7.2",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-cmake.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -2263,35 +2248,35 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.7.2."
-  },
-  {
-    "id": "parser-uyha-cmake-cmake",
-    "name": "Cmake",
-    "language": "cmake",
-    "package": "github.com/uyha/tree-sitter-cmake",
-    "version": "git-9581ae9",
-    "sourceCommit": "9581ae9e2a9424e037937c1cbc2b8c7141073815",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.7.8",
-    "abi": 14,
-    "owners": [
-      "uyha"
+    "bundledQueryKinds": [
+      "highlights"
     ],
     "capabilities": {
       "buildFromSource": true,
       "customScanner": true,
       "sourceArchive": true,
-      "wasm": false
+      "wasm": true
     },
+    "id": "parser-konomanoasa-cmake-cmake",
+    "language": "cmake",
+    "lastUpdated": "2027-01-01",
+    "name": "Cmake",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-cmake",
+    "sourceCommit": "a8acb445f53f4a938c44a81072c2156dd84e8e5b",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.7.2.",
+    "upstreamSemver": "0.7.2",
+    "version": "git-a8acb44"
+  },
+  {
+    "abi": 14,
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -2301,7 +2286,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "bundledQueryEditors": [
       "neovim"
     ],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.7.8."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": false
+    },
+    "id": "parser-uyha-cmake-cmake",
+    "language": "cmake",
+    "lastUpdated": "2027-01-01",
+    "name": "Cmake",
+    "owners": [
+      "uyha"
+    ],
+    "package": "github.com/uyha/tree-sitter-cmake",
+    "sourceCommit": "9581ae9e2a9424e037937c1cbc2b8c7141073815",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.7.8.",
+    "upstreamSemver": "0.7.8",
+    "version": "git-9581ae9"
   },
   {
     "abi": 15,
@@ -2570,37 +2575,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-4646547"
   },
   {
-    "id": "parser-corpus",
-    "name": "Corpus",
-    "language": "corpus",
-    "package": "github.com/konomanoasa/tree-sitter-corpus",
-    "version": "git-e764fde",
-    "sourceCommit": "e764fde5a88a8fb74d3466f2ea0ab11dfd4a045e",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.6.0",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-corpus.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -2608,7 +2593,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.6.0."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-corpus",
+    "language": "corpus",
+    "lastUpdated": "2027-01-01",
+    "name": "Corpus",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-corpus",
+    "sourceCommit": "e764fde5a88a8fb74d3466f2ea0ab11dfd4a045e",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.6.0.",
+    "upstreamSemver": "0.6.0",
+    "version": "git-e764fde"
   },
   {
     "abi": 13,
@@ -2689,10 +2694,10 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "name": "Cpp",
     "language": "cpp",
     "package": "github.com/konomanoasa/tree-sitter-cpp",
-    "version": "git-7e60833",
-    "sourceCommit": "7e6083390cf287b0d6596ec8565df0ca18a745ca",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.4.0",
+    "version": "git-1c462a4",
+    "sourceCommit": "1c462a4de31fe38e6ef8ab3c03178b789a69675e",
+    "lastUpdated": "2027-01-02",
+    "upstreamSemver": "0.5.0",
     "abi": 15,
     "owners": [
       "konomanoasa"
@@ -2723,7 +2728,7 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.4.0."
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.5.0."
   },
   {
     "abi": 15,
@@ -2835,42 +2840,22 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-51ad141"
   },
   {
-    "id": "parser-konomanoasa-css-css",
-    "name": "Css",
-    "language": "css",
-    "package": "github.com/konomanoasa/tree-sitter-css",
-    "version": "git-df3e3e3",
-    "sourceCommit": "df3e3e3e08de677488d8fc30702da8d54a50031f",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.8.1",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-css.wasm"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-inline-css.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -2878,7 +2863,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.8.1."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-konomanoasa-css-css",
+    "language": "css",
+    "lastUpdated": "2027-01-01",
+    "name": "Css",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-css",
+    "sourceCommit": "df3e3e3e08de677488d8fc30702da8d54a50031f",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.8.1.",
+    "upstreamSemver": "0.8.1",
+    "version": "git-df3e3e3"
   },
   {
     "abi": 15,
@@ -3406,37 +3411,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-02a645f"
   },
   {
-    "id": "parser-dash",
-    "name": "Dash",
-    "language": "dash",
-    "package": "github.com/konomanoasa/tree-sitter-dash",
-    "version": "git-32bf0da",
-    "sourceCommit": "32bf0da338218a1e3f05dc1805fa7fbb3b93cfbf",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.12.1",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-dash.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -3444,7 +3429,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.12.1."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-dash",
+    "language": "dash",
+    "lastUpdated": "2027-01-01",
+    "name": "Dash",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-dash",
+    "sourceCommit": "32bf0da338218a1e3f05dc1805fa7fbb3b93cfbf",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.12.1.",
+    "upstreamSemver": "0.12.1",
+    "version": "git-32bf0da"
   },
   {
     "abi": 14,
@@ -4141,37 +4146,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-fcbed28"
   },
   {
-    "id": "parser-konomanoasa-editorconfig-editorconfig",
-    "name": "Editorconfig",
-    "language": "editorconfig",
-    "package": "github.com/konomanoasa/tree-sitter-editorconfig",
-    "version": "git-674c99a",
-    "sourceCommit": "674c99a73d17c276b1fc1919d2e31bf871f03de8",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.13.1",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-editorconfig.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -4179,7 +4164,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.13.1."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-konomanoasa-editorconfig-editorconfig",
+    "language": "editorconfig",
+    "lastUpdated": "2027-01-01",
+    "name": "Editorconfig",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-editorconfig",
+    "sourceCommit": "674c99a73d17c276b1fc1919d2e31bf871f03de8",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.13.1.",
+    "upstreamSemver": "0.13.1",
+    "version": "git-674c99a"
   },
   {
     "abi": 14,
@@ -4344,37 +4349,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-0cbf090"
   },
   {
-    "id": "parser-konomanoasa-elisp-elisp",
-    "name": "Elisp",
-    "language": "elisp",
-    "package": "github.com/konomanoasa/tree-sitter-elisp",
-    "version": "git-b340329",
-    "sourceCommit": "b340329df7ea3763e5e886cc89cd7a114c4fadc9",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.7.1",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-elisp.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -4382,7 +4367,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.7.1."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-konomanoasa-elisp-elisp",
+    "language": "elisp",
+    "lastUpdated": "2027-01-01",
+    "name": "Elisp",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-elisp",
+    "sourceCommit": "b340329df7ea3763e5e886cc89cd7a114c4fadc9",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.7.1.",
+    "upstreamSemver": "0.7.1",
+    "version": "git-b340329"
   },
   {
     "abi": 14,
@@ -5094,12 +5099,33 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-75b3874"
   },
   {
+    "id": "parser-foam",
+    "name": "Foam",
+    "language": "foam",
+    "package": "github.com/FoamScience/tree-sitter-foam",
+    "version": "git-a7e18f5",
+    "sourceCommit": "a7e18f5b6edd1e54f19941e8a7d03d503192dbf5",
+    "lastUpdated": "2027-01-01",
+    "upstreamSemver": "0.5.1",
     "abi": 15,
+    "owners": [
+      "FoamScience"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": false
+    },
     "artifacts": [
       {
-        "format": "tar.gz",
-        "kind": "source-archive"
+        "kind": "source-archive",
+        "format": "tar.gz"
       }
+    ],
+    "bundledQueryKinds": [
+      "highlights",
+      "injections"
     ],
     "bundledQueries": {
       "highlights": [
@@ -5110,28 +5136,7 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "bundledQueryKinds": [
-      "highlights",
-      "injections"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": false
-    },
-    "id": "parser-foam",
-    "language": "foam",
-    "lastUpdated": "2026-08-30",
-    "name": "Foam",
-    "owners": [
-      "FoamScience"
-    ],
-    "package": "github.com/FoamScience/tree-sitter-foam",
-    "sourceCommit": "f72e493dadcca6a334c113b4cbaf864460541de4",
-    "summary": "Real parser repo snapshot. highlights, injections queries. Latest release tag 0.4.4.",
-    "upstreamSemver": "0.4.4",
-    "version": "git-f72e493"
+    "summary": "Real parser repo snapshot. highlights, injections queries. Latest release tag 0.5.1."
   },
   {
     "abi": 15,
@@ -5675,42 +5680,22 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-43873ee"
   },
   {
-    "id": "parser-ghexpr",
-    "name": "Ghexpr",
-    "language": "ghexpr",
-    "package": "github.com/konomanoasa/tree-sitter-ghexpr",
-    "version": "git-63ba91c",
-    "sourceCommit": "63ba91c17fff4987bd6a77cea23ebefe9d845199",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.3.1",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-ghexpr-windows.wasm"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-ghexpr.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -5718,20 +5703,8 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.3.1."
-  },
-  {
-    "id": "parser-ghexpr-windows",
-    "name": "Ghexpr Windows",
-    "language": "ghexpr_windows",
-    "package": "github.com/konomanoasa/tree-sitter-ghexpr",
-    "version": "git-63ba91c",
-    "sourceCommit": "63ba91c17fff4987bd6a77cea23ebefe9d845199",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.3.1",
-    "abi": 15,
-    "owners": [
-      "konomanoasa"
+    "bundledQueryKinds": [
+      "highlights"
     ],
     "capabilities": {
       "buildFromSource": true,
@@ -5739,24 +5712,36 @@ export const PARSER_RELEASES: ParserRelease[] = [
       "sourceArchive": true,
       "wasm": true
     },
+    "id": "parser-ghexpr",
+    "language": "ghexpr",
+    "lastUpdated": "2027-01-01",
+    "name": "Ghexpr",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-ghexpr",
+    "sourceCommit": "63ba91c17fff4987bd6a77cea23ebefe9d845199",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.3.1.",
+    "upstreamSemver": "0.3.1",
+    "version": "git-63ba91c"
+  },
+  {
+    "abi": 15,
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-ghexpr-windows.wasm"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-ghexpr.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -5764,7 +5749,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.3.1. Grammar path ghexpr_windows."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-ghexpr-windows",
+    "language": "ghexpr_windows",
+    "lastUpdated": "2027-01-01",
+    "name": "Ghexpr Windows",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-ghexpr",
+    "sourceCommit": "63ba91c17fff4987bd6a77cea23ebefe9d845199",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.3.1. Grammar path ghexpr_windows.",
+    "upstreamSemver": "0.3.1",
+    "version": "git-63ba91c"
   },
   {
     "abi": 15,
@@ -5868,37 +5873,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-32686d6"
   },
   {
-    "id": "parser-konomanoasa-gitattributes-gitattributes",
-    "name": "Gitattributes",
-    "language": "gitattributes",
-    "package": "github.com/konomanoasa/tree-sitter-gitattributes",
-    "version": "git-9f9c68e",
-    "sourceCommit": "9f9c68edf576cb2debd9a3d000a4f95eabcaac41",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.12.1",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-gitattributes.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -5906,7 +5891,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.12.1."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-konomanoasa-gitattributes-gitattributes",
+    "language": "gitattributes",
+    "lastUpdated": "2027-01-01",
+    "name": "Gitattributes",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-gitattributes",
+    "sourceCommit": "9f9c68edf576cb2debd9a3d000a4f95eabcaac41",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.12.1.",
+    "upstreamSemver": "0.12.1",
+    "version": "git-9f9c68e"
   },
   {
     "abi": 13,
@@ -6005,58 +6010,26 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-55a265c"
   },
   {
-    "id": "parser-gitconfig",
-    "name": "Gitconfig",
-    "language": "gitconfig",
-    "package": "github.com/konomanoasa/tree-sitter-gitconfig",
-    "version": "git-8c3ed31",
-    "sourceCommit": "8c3ed3156fd2bd82f972ce470436e1e250038f7b",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.10.3",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-gitconfig.wasm"
       }
     ],
-    "bundledQueryKinds": [
-      "highlights"
-    ],
     "bundledQueries": {
       "highlights": [
         "queries/highlights.scm"
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.10.3."
-  },
-  {
-    "id": "parser-konomanoasa-gitignore-gitignore",
-    "name": "Gitignore",
-    "language": "gitignore",
-    "package": "github.com/konomanoasa/tree-sitter-gitignore",
-    "version": "git-a444cda",
-    "sourceCommit": "a444cdaf4e0ca9e33e35a78405180e7b3870b397",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.11.1",
-    "abi": 15,
-    "owners": [
-      "konomanoasa"
+    "bundledQueryKinds": [
+      "highlights"
     ],
     "capabilities": {
       "buildFromSource": true,
@@ -6064,19 +6037,31 @@ export const PARSER_RELEASES: ParserRelease[] = [
       "sourceArchive": true,
       "wasm": true
     },
+    "id": "parser-gitconfig",
+    "language": "gitconfig",
+    "lastUpdated": "2027-01-01",
+    "name": "Gitconfig",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-gitconfig",
+    "sourceCommit": "8c3ed3156fd2bd82f972ce470436e1e250038f7b",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.10.3.",
+    "upstreamSemver": "0.10.3",
+    "version": "git-8c3ed31"
+  },
+  {
+    "abi": 15,
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-gitignore.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -6084,7 +6069,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.11.1."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-konomanoasa-gitignore-gitignore",
+    "language": "gitignore",
+    "lastUpdated": "2027-01-01",
+    "name": "Gitignore",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-gitignore",
+    "sourceCommit": "a444cdaf4e0ca9e33e35a78405180e7b3870b397",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.11.1.",
+    "upstreamSemver": "0.11.1",
+    "version": "git-a444cda"
   },
   {
     "abi": 13,
@@ -6464,37 +6469,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-6822dfb"
   },
   {
-    "id": "parser-konomanoasa-go-go",
-    "name": "Go",
-    "language": "go",
-    "package": "github.com/konomanoasa/tree-sitter-go",
-    "version": "git-8428415",
-    "sourceCommit": "8428415699b376a201696858b80c7437b50c6166",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.5.4",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-go.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -6502,7 +6487,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.5.4."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-konomanoasa-go-go",
+    "language": "go",
+    "lastUpdated": "2027-01-01",
+    "name": "Go",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-go",
+    "sourceCommit": "8428415699b376a201696858b80c7437b50c6166",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.5.4.",
+    "upstreamSemver": "0.5.4",
+    "version": "git-8428415"
   },
   {
     "abi": 15,
@@ -6755,37 +6760,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-2e88687"
   },
   {
-    "id": "parser-konomanoasa-gomod-gomod",
-    "name": "Gomod",
-    "language": "gomod",
-    "package": "github.com/konomanoasa/tree-sitter-gomod",
-    "version": "git-7a21508",
-    "sourceCommit": "7a21508c9f161232c10a339c32d50405375c24dc",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.7.0",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-gomod.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -6793,7 +6778,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.7.0."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-konomanoasa-gomod-gomod",
+    "language": "gomod",
+    "lastUpdated": "2027-01-01",
+    "name": "Gomod",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-gomod",
+    "sourceCommit": "7a21508c9f161232c10a339c32d50405375c24dc",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.7.0.",
+    "upstreamSemver": "0.7.0",
+    "version": "git-7a21508"
   },
   {
     "abi": 14,
@@ -6826,37 +6831,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-97801af"
   },
   {
-    "id": "parser-konomanoasa-gosum-gosum",
-    "name": "Gosum",
-    "language": "gosum",
-    "package": "github.com/konomanoasa/tree-sitter-gosum",
-    "version": "git-fa503d6",
-    "sourceCommit": "fa503d69d691585e937e64e61b1e6a619d6b1242",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.4.4",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-gosum.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -6864,7 +6849,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.4.4."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-konomanoasa-gosum-gosum",
+    "language": "gosum",
+    "lastUpdated": "2027-01-01",
+    "name": "Gosum",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-gosum",
+    "sourceCommit": "fa503d69d691585e937e64e61b1e6a619d6b1242",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.4.4.",
+    "upstreamSemver": "0.4.4",
+    "version": "git-fa503d6"
   },
   {
     "abi": 15,
@@ -6963,37 +6968,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-aa71f63"
   },
   {
-    "id": "parser-konomanoasa-gowork-gowork",
-    "name": "Gowork",
-    "language": "gowork",
-    "package": "github.com/konomanoasa/tree-sitter-gowork",
-    "version": "git-4e63de4",
-    "sourceCommit": "4e63de4b7f5fbb4f87d186802cac47a2546ef9f9",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.7.0",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-gowork.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -7001,7 +6986,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.7.0."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-konomanoasa-gowork-gowork",
+    "language": "gowork",
+    "lastUpdated": "2027-01-01",
+    "name": "Gowork",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-gowork",
+    "sourceCommit": "4e63de4b7f5fbb4f87d186802cac47a2546ef9f9",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.7.0.",
+    "upstreamSemver": "0.7.0",
+    "version": "git-4e63de4"
   },
   {
     "abi": 13,
@@ -7130,34 +7135,34 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-5e66e96"
   },
   {
+    "id": "parser-joowani-graphql-graphql",
+    "name": "Graphql",
+    "language": "graphql",
+    "package": "github.com/joowani/tree-sitter-graphql",
+    "version": "git-5d14079",
+    "sourceCommit": "5d140793243a8f4a22e05b099cf597b6d5187fcd",
+    "lastUpdated": "2026-12-31",
+    "upstreamSemver": null,
     "abi": 15,
-    "artifacts": [
-      {
-        "format": "tar.gz",
-        "kind": "source-archive"
-      }
+    "owners": [
+      "joowani"
     ],
-    "bundledQueries": {},
-    "bundledQueryEditors": [],
-    "bundledQueryKinds": [],
     "capabilities": {
       "buildFromSource": true,
       "customScanner": false,
       "sourceArchive": true,
       "wasm": false
     },
-    "id": "parser-joowani-graphql-graphql",
-    "language": "graphql",
-    "lastUpdated": "2026-12-24",
-    "name": "Graphql",
-    "owners": [
-      "joowani"
+    "artifacts": [
+      {
+        "kind": "source-archive",
+        "format": "tar.gz"
+      }
     ],
-    "package": "github.com/joowani/tree-sitter-graphql",
-    "sourceCommit": "53ca05c707af1d1d01185452378006881815a203",
-    "summary": "Pinned in nvim-treesitter. No bundled query files detected.",
-    "upstreamSemver": null,
-    "version": "git-53ca05c"
+    "bundledQueryKinds": [],
+    "bundledQueries": {},
+    "bundledQueryEditors": [],
+    "summary": "Pinned in nvim-treesitter. No bundled query files detected."
   },
   {
     "abi": 14,
@@ -7327,37 +7332,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-801457a"
   },
   {
-    "id": "parser-gyp",
-    "name": "Gyp",
-    "language": "gyp",
-    "package": "github.com/konomanoasa/tree-sitter-gyp",
-    "version": "git-62cc13b",
-    "sourceCommit": "62cc13b5c2800fb8b650bc7b02f8f00017a58c40",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.7.1",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-gyp.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -7365,7 +7350,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.7.1."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-gyp",
+    "language": "gyp",
+    "lastUpdated": "2027-01-01",
+    "name": "Gyp",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-gyp",
+    "sourceCommit": "62cc13b5c2800fb8b650bc7b02f8f00017a58c40",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.7.1.",
+    "upstreamSemver": "0.7.1",
+    "version": "git-62cc13b"
   },
   {
     "abi": 13,
@@ -7974,37 +7979,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-301b937"
   },
   {
-    "id": "parser-konomanoasa-html-html",
-    "name": "Html",
-    "language": "html",
-    "package": "github.com/konomanoasa/tree-sitter-html",
-    "version": "git-68cd3b8",
-    "sourceCommit": "68cd3b816ba507e391f5251d0881484f1ebb0a4b",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.7.2",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-html.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -8012,7 +7997,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.7.2."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-konomanoasa-html-html",
+    "language": "html",
+    "lastUpdated": "2027-01-01",
+    "name": "Html",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-html",
+    "sourceCommit": "68cd3b816ba507e391f5251d0881484f1ebb0a4b",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.7.2.",
+    "upstreamSemver": "0.7.2",
+    "version": "git-68cd3b8"
   },
   {
     "abi": 15,
@@ -8451,42 +8456,22 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-c982d0d"
   },
   {
-    "id": "parser-inline-css",
-    "name": "Inline Css",
-    "language": "inline_css",
-    "package": "github.com/konomanoasa/tree-sitter-css",
-    "version": "git-df3e3e3",
-    "sourceCommit": "df3e3e3e08de677488d8fc30702da8d54a50031f",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.8.1",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-css.wasm"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-inline-css.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -8494,7 +8479,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.8.1. Grammar path inline_css."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-inline-css",
+    "language": "inline_css",
+    "lastUpdated": "2027-01-01",
+    "name": "Inline Css",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-css",
+    "sourceCommit": "df3e3e3e08de677488d8fc30702da8d54a50031f",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.8.1. Grammar path inline_css.",
+    "upstreamSemver": "0.8.1",
+    "version": "git-df3e3e3"
   },
   {
     "abi": 15,
@@ -9065,37 +9070,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-658d18d"
   },
   {
-    "id": "parser-konomanoasa-json-json",
-    "name": "Json",
-    "language": "json",
-    "package": "github.com/konomanoasa/tree-sitter-json",
-    "version": "git-29fce6c",
-    "sourceCommit": "29fce6ca529ec2b524d447809ec2d833f62f3938",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.8.3",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-json.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -9103,7 +9088,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.8.3."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-konomanoasa-json-json",
+    "language": "json",
+    "lastUpdated": "2027-01-01",
+    "name": "Json",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-json",
+    "sourceCommit": "29fce6ca529ec2b524d447809ec2d833f62f3938",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.8.3.",
+    "upstreamSemver": "0.8.3",
+    "version": "git-29fce6c"
   },
   {
     "abi": 14,
@@ -9237,12 +9242,34 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-ddd075f"
   },
   {
+    "id": "parser-tree-sitter-grammars-julia-julia",
+    "name": "Julia",
+    "language": "julia",
+    "package": "github.com/tree-sitter-grammars/tree-sitter-julia",
+    "version": "git-57e92af",
+    "sourceCommit": "57e92af54eb2f94426d305fe746f49aa42c4b433",
+    "lastUpdated": "2027-01-02",
+    "upstreamSemver": "0.23.1",
     "abi": null,
+    "owners": [
+      "tree-sitter-grammars"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": false
+    },
     "artifacts": [
       {
-        "format": "tar.gz",
-        "kind": "source-archive"
+        "kind": "source-archive",
+        "format": "tar.gz"
       }
+    ],
+    "bundledQueryKinds": [
+      "highlights",
+      "injections",
+      "locals"
     ],
     "bundledQueries": {
       "highlights": [
@@ -9256,29 +9283,7 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "bundledQueryKinds": [
-      "highlights",
-      "injections",
-      "locals"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": false
-    },
-    "id": "parser-tree-sitter-grammars-julia-julia",
-    "language": "julia",
-    "lastUpdated": "2026-12-30",
-    "name": "Julia",
-    "owners": [
-      "tree-sitter-grammars"
-    ],
-    "package": "github.com/tree-sitter-grammars/tree-sitter-julia",
-    "sourceCommit": "8417f730c0604d6ddf6e7fb90fb76d1c54453a37",
-    "summary": "Real parser repo snapshot. highlights, injections, locals queries. Latest release tag 0.23.1. Maintained in tree-sitter-grammars.",
-    "upstreamSemver": "0.23.1",
-    "version": "git-8417f73"
+    "summary": "Real parser repo snapshot. highlights, injections, locals queries. Latest release tag 0.23.1. Maintained in tree-sitter-grammars."
   },
   {
     "abi": 15,
@@ -10497,37 +10502,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-db7372e"
   },
   {
-    "id": "parser-konomanoasa-lua-lua",
-    "name": "Lua",
-    "language": "lua",
-    "package": "github.com/konomanoasa/tree-sitter-lua",
-    "version": "git-1ae0225",
-    "sourceCommit": "1ae022576bd595659302f6fc64ccbb0d9352cf75",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.10.1",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-lua.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -10535,7 +10520,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.10.1."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-konomanoasa-lua-lua",
+    "language": "lua",
+    "lastUpdated": "2027-01-01",
+    "name": "Lua",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-lua",
+    "sourceCommit": "1ae022576bd595659302f6fc64ccbb0d9352cf75",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.10.1.",
+    "upstreamSemver": "0.10.1",
+    "version": "git-1ae0225"
   },
   {
     "abi": 15,
@@ -10931,37 +10936,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-8d2905d"
   },
   {
-    "id": "parser-mailmap",
-    "name": "Mailmap",
-    "language": "mailmap",
-    "package": "github.com/konomanoasa/tree-sitter-mailmap",
-    "version": "git-6438c6d",
-    "sourceCommit": "6438c6d66bce25c83a7a9e836125e9212b220c07",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.8.3",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-mailmap.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -10969,7 +10954,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.8.3."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-mailmap",
+    "language": "mailmap",
+    "lastUpdated": "2027-01-01",
+    "name": "Mailmap",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-mailmap",
+    "sourceCommit": "6438c6d66bce25c83a7a9e836125e9212b220c07",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.8.3.",
+    "upstreamSemver": "0.8.3",
+    "version": "git-6438c6d"
   },
   {
     "abi": 13,
@@ -11006,10 +11011,10 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "name": "Make",
     "language": "make",
     "package": "github.com/konomanoasa/tree-sitter-make",
-    "version": "git-8454cd4",
-    "sourceCommit": "8454cd4fcb29945957b7d4a352f7299111a2ddfb",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.4.4",
+    "version": "git-3f034f1",
+    "sourceCommit": "3f034f1e2f726f6691a70b64fdf499d4b421fb4e",
+    "lastUpdated": "2027-01-02",
+    "upstreamSemver": "0.5.0",
     "abi": 15,
     "owners": [
       "konomanoasa"
@@ -11040,7 +11045,7 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.4.4."
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.5.0."
   },
   {
     "abi": 15,
@@ -11108,37 +11113,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-e4211fe"
   },
   {
-    "id": "parser-konomanoasa-markdown-markdown",
-    "name": "Markdown",
-    "language": "markdown",
-    "package": "github.com/konomanoasa/tree-sitter-markdown",
-    "version": "git-d86aeb8",
-    "sourceCommit": "d86aeb8a127ee5f53f7f33736ffc1b5cbbd5c4e0",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.5.3",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-markdown.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -11146,7 +11131,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.5.3."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-konomanoasa-markdown-markdown",
+    "language": "markdown",
+    "lastUpdated": "2027-01-01",
+    "name": "Markdown",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-markdown",
+    "sourceCommit": "d86aeb8a127ee5f53f7f33736ffc1b5cbbd5c4e0",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.5.3.",
+    "upstreamSemver": "0.5.3",
+    "version": "git-d86aeb8"
   },
   {
     "abi": 15,
@@ -11249,37 +11254,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-a17750c"
   },
   {
-    "id": "parser-mathjax",
-    "name": "Mathjax",
-    "language": "mathjax",
-    "package": "github.com/konomanoasa/tree-sitter-mathjax",
-    "version": "git-026a8fc",
-    "sourceCommit": "026a8fcffdedf8a8e24dfe38e5d503e0dcfac92b",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.4.0",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-mathjax.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -11287,7 +11272,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.4.0."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-mathjax",
+    "language": "mathjax",
+    "lastUpdated": "2027-01-01",
+    "name": "Mathjax",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-mathjax",
+    "sourceCommit": "026a8fcffdedf8a8e24dfe38e5d503e0dcfac92b",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.4.0.",
+    "upstreamSemver": "0.4.0",
+    "version": "git-026a8fc"
   },
   {
     "abi": 15,
@@ -11542,8 +11547,8 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "name": "Mlir",
     "language": "mlir",
     "package": "github.com/artagnon/tree-sitter-mlir",
-    "version": "git-341ab86",
-    "sourceCommit": "341ab8674a9d576a38e0bcd2e947e344ab8cf10e",
+    "version": "git-f789007",
+    "sourceCommit": "f7890078a923a3693cfca3cc31bec11bf2672a09",
     "lastUpdated": "2027-01-01",
     "upstreamSemver": "0.0.1",
     "abi": 15,
@@ -11950,25 +11955,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-0a95cfd"
   },
   {
+    "id": "parser-nix-community-nix-nix",
+    "name": "Nix",
+    "language": "nix",
+    "package": "github.com/nix-community/tree-sitter-nix",
+    "version": "git-962f63a",
+    "sourceCommit": "962f63aa00c60182c666d2c5375b9950c740bc45",
+    "lastUpdated": "2027-01-01",
+    "upstreamSemver": "0.3.0",
     "abi": 15,
-    "artifacts": [
-      {
-        "format": "tar.gz",
-        "kind": "source-archive"
-      }
-    ],
-    "bundledQueries": {
-      "highlights": [
-        "queries/highlights.scm"
-      ],
-      "tags": [
-        "queries/tags.scm"
-      ]
-    },
-    "bundledQueryEditors": [],
-    "bundledQueryKinds": [
-      "highlights",
-      "tags"
+    "owners": [
+      "nix-community"
     ],
     "capabilities": {
       "buildFromSource": true,
@@ -11976,18 +11973,26 @@ export const PARSER_RELEASES: ParserRelease[] = [
       "sourceArchive": true,
       "wasm": false
     },
-    "id": "parser-nix-community-nix-nix",
-    "language": "nix",
-    "lastUpdated": "2026-12-18",
-    "name": "Nix",
-    "owners": [
-      "nix-community"
+    "artifacts": [
+      {
+        "kind": "source-archive",
+        "format": "tar.gz"
+      }
     ],
-    "package": "github.com/nix-community/tree-sitter-nix",
-    "sourceCommit": "a122db16a4d7886c838f5ecc2183d38e35fdb921",
-    "summary": "Real parser repo snapshot. highlights, tags queries. Latest release tag 0.3.0.",
-    "upstreamSemver": "0.3.0",
-    "version": "git-a122db1"
+    "bundledQueryKinds": [
+      "highlights",
+      "tags"
+    ],
+    "bundledQueries": {
+      "tags": [
+        "queries/tags.scm"
+      ],
+      "highlights": [
+        "queries/highlights.scm"
+      ]
+    },
+    "bundledQueryEditors": [],
+    "summary": "Real parser repo snapshot. highlights, tags queries. Latest release tag 0.3.0."
   },
   {
     "abi": 15,
@@ -12096,37 +12101,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-89cc4db"
   },
   {
-    "id": "parser-npmrc",
-    "name": "Npmrc",
-    "language": "npmrc",
-    "package": "github.com/konomanoasa/tree-sitter-npmrc",
-    "version": "git-99c90fd",
-    "sourceCommit": "99c90fd27e3d05925b1c5585a88c7b487370d729",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.5.3",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-npmrc.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -12134,7 +12119,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.5.3."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-npmrc",
+    "language": "npmrc",
+    "lastUpdated": "2027-01-01",
+    "name": "Npmrc",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-npmrc",
+    "sourceCommit": "99c90fd27e3d05925b1c5585a88c7b487370d729",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.5.3.",
+    "upstreamSemver": "0.5.3",
+    "version": "git-99c90fd"
   },
   {
     "abi": 15,
@@ -12825,37 +12830,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-2023939"
   },
   {
-    "id": "parser-pbxproj",
-    "name": "Pbxproj",
-    "language": "pbxproj",
-    "package": "github.com/konomanoasa/tree-sitter-pbxproj",
-    "version": "git-700637d",
-    "sourceCommit": "700637d578b5e56443ebb73cbf33e71874162576",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.6.2",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-pbxproj.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -12863,7 +12848,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.6.2."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-pbxproj",
+    "language": "pbxproj",
+    "lastUpdated": "2027-01-01",
+    "name": "Pbxproj",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-pbxproj",
+    "sourceCommit": "700637d578b5e56443ebb73cbf33e71874162576",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.6.2.",
+    "upstreamSemver": "0.6.2",
+    "version": "git-700637d"
   },
   {
     "abi": 14,
@@ -13300,37 +13305,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-afece58"
   },
   {
-    "id": "parser-pkgconf",
-    "name": "Pkgconf",
-    "language": "pkgconf",
-    "package": "github.com/konomanoasa/tree-sitter-pkgconf",
-    "version": "git-c360470",
-    "sourceCommit": "c360470c7e54c5a81097c297a1ba6c856fadda1b",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.3.5",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-pkgconf.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -13338,7 +13323,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.3.5."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-pkgconf",
+    "language": "pkgconf",
+    "lastUpdated": "2027-01-01",
+    "name": "Pkgconf",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-pkgconf",
+    "sourceCommit": "c360470c7e54c5a81097c297a1ba6c856fadda1b",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.3.5.",
+    "upstreamSemver": "0.3.5",
+    "version": "git-c360470"
   },
   {
     "abi": 15,
@@ -13713,37 +13718,63 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-ef66b15"
   },
   {
-    "id": "parser-posix-awk",
-    "name": "Posix Awk",
-    "language": "posix_awk",
-    "package": "github.com/konomanoasa/tree-sitter-posix-awk",
-    "version": "git-2743155",
-    "sourceCommit": "27431554249a431b4b0a32f7b56ec7df09ac34c6",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.28.1",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-posix-awk.wasm"
       }
     ],
+    "bundledQueries": {
+      "highlights": [
+        "queries/highlights.scm"
+      ]
+    },
+    "bundledQueryEditors": [],
     "bundledQueryKinds": [
       "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-posix-awk",
+    "language": "posix_awk",
+    "lastUpdated": "2027-01-01",
+    "name": "Posix Awk",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-posix-awk",
+    "sourceCommit": "27431554249a431b4b0a32f7b56ec7df09ac34c6",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.28.1.",
+    "upstreamSemver": "0.28.1",
+    "version": "git-2743155"
+  },
+  {
+    "abi": 15,
+    "artifacts": [
+      {
+        "format": "tar.gz",
+        "kind": "source-archive"
+      },
+      {
+        "format": "wasm",
+        "kind": "release-asset",
+        "name": "tree-sitter-posix-sed-ere.wasm"
+      },
+      {
+        "format": "wasm",
+        "kind": "release-asset",
+        "name": "tree-sitter-posix-sed.wasm"
+      }
     ],
     "bundledQueries": {
       "highlights": [
@@ -13751,91 +13782,45 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.28.1."
-  },
-  {
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
     "id": "parser-posix-sed",
-    "name": "Posix Sed",
     "language": "posix_sed",
-    "package": "github.com/konomanoasa/tree-sitter-posix-sed",
-    "version": "git-1033a64",
-    "sourceCommit": "1033a647546db5149a08c6a83b05fc0b6d786891",
     "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.12.2",
-    "abi": 15,
+    "name": "Posix Sed",
     "owners": [
       "konomanoasa"
     ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
-    "artifacts": [
-      {
-        "kind": "source-archive",
-        "format": "tar.gz"
-      },
-      {
-        "kind": "release-asset",
-        "format": "wasm",
-        "name": "tree-sitter-posix-sed-ere.wasm"
-      },
-      {
-        "kind": "release-asset",
-        "format": "wasm",
-        "name": "tree-sitter-posix-sed.wasm"
-      }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
-    ],
-    "bundledQueries": {
-      "highlights": [
-        "queries/highlights.scm"
-      ]
-    },
-    "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.12.2."
+    "package": "github.com/konomanoasa/tree-sitter-posix-sed",
+    "sourceCommit": "1033a647546db5149a08c6a83b05fc0b6d786891",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.12.2.",
+    "upstreamSemver": "0.12.2",
+    "version": "git-1033a64"
   },
   {
-    "id": "parser-posix-sed-ere",
-    "name": "Posix Sed Ere",
-    "language": "posix_sed_ere",
-    "package": "github.com/konomanoasa/tree-sitter-posix-sed",
-    "version": "git-1033a64",
-    "sourceCommit": "1033a647546db5149a08c6a83b05fc0b6d786891",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.12.2",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-posix-sed-ere.wasm"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-posix-sed.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -13843,7 +13828,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.12.2. Grammar path posix_sed_ere."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-posix-sed-ere",
+    "language": "posix_sed_ere",
+    "lastUpdated": "2027-01-01",
+    "name": "Posix Sed Ere",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-posix-sed",
+    "sourceCommit": "1033a647546db5149a08c6a83b05fc0b6d786891",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.12.2. Grammar path posix_sed_ere.",
+    "upstreamSemver": "0.12.2",
+    "version": "git-1033a64"
   },
   {
     "abi": 15,
@@ -14450,37 +14455,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-928d5a8"
   },
   {
-    "id": "parser-konomanoasa-python-python",
-    "name": "Python",
-    "language": "python",
-    "package": "github.com/konomanoasa/tree-sitter-python",
-    "version": "git-0319e94",
-    "sourceCommit": "0319e940e68aa6f0b30fba2397a874789a1b9b92",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.10.4",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-python.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -14488,7 +14473,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.10.4."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-konomanoasa-python-python",
+    "language": "python",
+    "lastUpdated": "2027-01-01",
+    "name": "Python",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-python",
+    "sourceCommit": "0319e940e68aa6f0b30fba2397a874789a1b9b92",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.10.4.",
+    "upstreamSemver": "0.10.4",
+    "version": "git-0319e94"
   },
   {
     "abi": 15,
@@ -14706,37 +14711,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-de96ed6"
   },
   {
-    "id": "parser-konomanoasa-query-query",
-    "name": "Query",
-    "language": "query",
-    "package": "github.com/konomanoasa/tree-sitter-query",
-    "version": "git-e34f528",
-    "sourceCommit": "e34f5282e75482282e79665dbc69fd3649c08e16",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.11.4",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-query.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -14744,7 +14729,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.11.4."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-konomanoasa-query-query",
+    "language": "query",
+    "lastUpdated": "2027-01-01",
+    "name": "Query",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-query",
+    "sourceCommit": "e34f5282e75482282e79665dbc69fd3649c08e16",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.11.4.",
+    "upstreamSemver": "0.11.4",
+    "version": "git-e34f528"
   },
   {
     "abi": 15,
@@ -14995,21 +15000,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-e735c68"
   },
   {
+    "id": "parser-razor",
+    "name": "Razor",
+    "language": "razor",
+    "package": "github.com/tris203/tree-sitter-razor",
+    "version": "git-397be7c",
+    "sourceCommit": "397be7c2f607a7c739f71a9caaa899c1bbc03a82",
+    "lastUpdated": "2027-01-01",
+    "upstreamSemver": "0.1.1",
     "abi": 15,
-    "artifacts": [
-      {
-        "format": "tar.gz",
-        "kind": "source-archive"
-      }
-    ],
-    "bundledQueries": {
-      "highlights": [
-        "queries/highlights.scm"
-      ]
-    },
-    "bundledQueryEditors": [],
-    "bundledQueryKinds": [
-      "highlights"
+    "owners": [
+      "tris203"
     ],
     "capabilities": {
       "buildFromSource": true,
@@ -15017,18 +15018,22 @@ export const PARSER_RELEASES: ParserRelease[] = [
       "sourceArchive": true,
       "wasm": false
     },
-    "id": "parser-razor",
-    "language": "razor",
-    "lastUpdated": "2026-07-28",
-    "name": "Razor",
-    "owners": [
-      "tris203"
+    "artifacts": [
+      {
+        "kind": "source-archive",
+        "format": "tar.gz"
+      }
     ],
-    "package": "github.com/tris203/tree-sitter-razor",
-    "sourceCommit": "d4664e409caaea12f73c9525484e3cf88b1cf718",
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.1.1.",
-    "upstreamSemver": "0.1.1",
-    "version": "git-d4664e4"
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "bundledQueries": {
+      "highlights": [
+        "queries/highlights.scm"
+      ]
+    },
+    "bundledQueryEditors": [],
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.1.1."
   },
   {
     "abi": 15,
@@ -15773,37 +15778,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-cf85bbd"
   },
   {
-    "id": "parser-konomanoasa-rust-rust",
-    "name": "Rust",
-    "language": "rust",
-    "package": "github.com/konomanoasa/tree-sitter-rust",
-    "version": "git-1142fdd",
-    "sourceCommit": "1142fdd230a3db09d5f99dfe58450b76d8efaa7b",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.10.4",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-rust.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -15811,7 +15796,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.10.4."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-konomanoasa-rust-rust",
+    "language": "rust",
+    "lastUpdated": "2027-01-01",
+    "name": "Rust",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-rust",
+    "sourceCommit": "1142fdd230a3db09d5f99dfe58450b76d8efaa7b",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.10.4.",
+    "upstreamSemver": "0.10.4",
+    "version": "git-1142fdd"
   },
   {
     "abi": 15,
@@ -15937,39 +15942,39 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-7d8120b"
   },
   {
+    "id": "parser-sas",
+    "name": "TreeSitterSas",
+    "language": "sas",
+    "package": "github.com/ix-infrastructure/tree-sitter-sas",
+    "version": "git-5b86f96",
+    "sourceCommit": "5b86f9630df040bb3e4890f94d54dda58abd9e33",
+    "lastUpdated": "2027-01-01",
+    "upstreamSemver": "0.4.2",
     "abi": 14,
-    "artifacts": [
-      {
-        "format": "tar.gz",
-        "kind": "source-archive"
-      },
-      {
-        "format": "wasm",
-        "kind": "release-asset",
-        "name": "tree-sitter-sas.wasm"
-      }
+    "owners": [
+      "ix-infrastructure"
     ],
-    "bundledQueries": {},
-    "bundledQueryEditors": [],
-    "bundledQueryKinds": [],
     "capabilities": {
       "buildFromSource": true,
       "customScanner": true,
       "sourceArchive": true,
       "wasm": true
     },
-    "id": "parser-sas",
-    "language": "sas",
-    "lastUpdated": "2026-11-17",
-    "name": "TreeSitterSas",
-    "owners": [
-      "ix-infrastructure"
+    "artifacts": [
+      {
+        "kind": "source-archive",
+        "format": "tar.gz"
+      },
+      {
+        "kind": "release-asset",
+        "format": "wasm",
+        "name": "tree-sitter-sas.wasm"
+      }
     ],
-    "package": "github.com/ix-infrastructure/tree-sitter-sas",
-    "sourceCommit": "657dde82c9a81d3f4fdd792be3b5042d600e0322",
-    "summary": "Real parser repo snapshot. No bundled query files detected. Latest release tag 0.4.2.",
-    "upstreamSemver": "0.4.2",
-    "version": "git-657dde8"
+    "bundledQueryKinds": [],
+    "bundledQueries": {},
+    "bundledQueryEditors": [],
+    "summary": "Real parser repo snapshot. No bundled query files detected. Latest release tag 0.4.2."
   },
   {
     "abi": 15,
@@ -16219,42 +16224,22 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-c8d8caa"
   },
   {
-    "id": "parser-sed",
-    "name": "Sed",
-    "language": "sed",
-    "package": "github.com/konomanoasa/tree-sitter-sed",
-    "version": "git-c4dd909",
-    "sourceCommit": "c4dd9090a87ecb1e8cf6982fab33a7cf59120991",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.32.3",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-sed-ere.wasm"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-sed.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -16262,20 +16247,8 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.32.3."
-  },
-  {
-    "id": "parser-sed-ere",
-    "name": "Sed Ere",
-    "language": "sed_ere",
-    "package": "github.com/konomanoasa/tree-sitter-sed",
-    "version": "git-c4dd909",
-    "sourceCommit": "c4dd9090a87ecb1e8cf6982fab33a7cf59120991",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.32.3",
-    "abi": 15,
-    "owners": [
-      "konomanoasa"
+    "bundledQueryKinds": [
+      "highlights"
     ],
     "capabilities": {
       "buildFromSource": true,
@@ -16283,24 +16256,36 @@ export const PARSER_RELEASES: ParserRelease[] = [
       "sourceArchive": true,
       "wasm": true
     },
+    "id": "parser-sed",
+    "language": "sed",
+    "lastUpdated": "2027-01-01",
+    "name": "Sed",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-sed",
+    "sourceCommit": "c4dd9090a87ecb1e8cf6982fab33a7cf59120991",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.32.3.",
+    "upstreamSemver": "0.32.3",
+    "version": "git-c4dd909"
+  },
+  {
+    "abi": 15,
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-sed-ere.wasm"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-sed.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -16308,7 +16293,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.32.3. Grammar path sed_ere."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-sed-ere",
+    "language": "sed_ere",
+    "lastUpdated": "2027-01-01",
+    "name": "Sed Ere",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-sed",
+    "sourceCommit": "c4dd9090a87ecb1e8cf6982fab33a7cf59120991",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.32.3. Grammar path sed_ere.",
+    "upstreamSemver": "0.32.3",
+    "version": "git-c4dd909"
   },
   {
     "abi": 15,
@@ -16377,37 +16382,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-b7e0fb7"
   },
   {
-    "id": "parser-sh",
-    "name": "Sh",
-    "language": "sh",
-    "package": "github.com/konomanoasa/tree-sitter-sh",
-    "version": "git-e9f8699",
-    "sourceCommit": "e9f869999401fc509c2f9cb55f9f6918489f4fce",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.34.3",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-sh.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -16415,7 +16400,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.34.3."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-sh",
+    "language": "sh",
+    "lastUpdated": "2027-01-01",
+    "name": "Sh",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-sh",
+    "sourceCommit": "e9f869999401fc509c2f9cb55f9f6918489f4fce",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.34.3.",
+    "upstreamSemver": "0.34.3",
+    "version": "git-e9f8699"
   },
   {
     "abi": null,
@@ -17068,32 +17073,12 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-0f66ff5"
   },
   {
-    "id": "parser-sql",
-    "name": "SQL",
-    "language": "sql",
-    "package": "github.com/DerekStride/tree-sitter-sql",
-    "version": "git-fc7cb66",
-    "sourceCommit": "fc7cb66c8e656c79275927596f3f116c8d537521",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.3.13",
     "abi": null,
-    "owners": [
-      "DerekStride"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": false
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -17101,7 +17086,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.3.13."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": false
+    },
+    "id": "parser-sql",
+    "language": "sql",
+    "lastUpdated": "2027-01-01",
+    "name": "SQL",
+    "owners": [
+      "DerekStride"
+    ],
+    "package": "github.com/DerekStride/tree-sitter-sql",
+    "sourceCommit": "fc7cb66c8e656c79275927596f3f116c8d537521",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.3.13.",
+    "upstreamSemver": "0.3.13",
+    "version": "git-fc7cb66"
   },
   {
     "abi": 15,
@@ -17150,21 +17155,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-694541d"
   },
   {
+    "id": "parser-ssh-client-config",
+    "name": "SshClientConfig",
+    "language": "ssh-client-config",
+    "package": "github.com/metio/tree-sitter-ssh-client-config",
+    "version": "git-6a501f3",
+    "sourceCommit": "6a501f3d904d8aff0baaa1c326e6e65458f57425",
+    "lastUpdated": "2027-01-02",
+    "upstreamSemver": "2026.12.31",
     "abi": 14,
-    "artifacts": [
-      {
-        "format": "tar.gz",
-        "kind": "source-archive"
-      }
-    ],
-    "bundledQueries": {
-      "highlights": [
-        "queries/highlights.scm"
-      ]
-    },
-    "bundledQueryEditors": [],
-    "bundledQueryKinds": [
-      "highlights"
+    "owners": [
+      "metio"
     ],
     "capabilities": {
       "buildFromSource": true,
@@ -17172,18 +17173,22 @@ export const PARSER_RELEASES: ParserRelease[] = [
       "sourceArchive": true,
       "wasm": false
     },
-    "id": "parser-ssh-client-config",
-    "language": "ssh-client-config",
-    "lastUpdated": "2026-12-28",
-    "name": "SshClientConfig",
-    "owners": [
-      "metio"
+    "artifacts": [
+      {
+        "kind": "source-archive",
+        "format": "tar.gz"
+      }
     ],
-    "package": "github.com/metio/tree-sitter-ssh-client-config",
-    "sourceCommit": "689ad026e322c6e413226765cc17c75baa3ca284",
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 2026.12.31.",
-    "upstreamSemver": "2026.12.31",
-    "version": "git-689ad02"
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "bundledQueries": {
+      "highlights": [
+        "queries/highlights.scm"
+      ]
+    },
+    "bundledQueryEditors": [],
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 2026.12.31."
   },
   {
     "abi": 15,
@@ -17692,39 +17697,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-9b7845c"
   },
   {
-    "id": "parser-alex-pinkus-swift-swift",
-    "name": "Swift",
-    "language": "swift",
-    "package": "github.com/alex-pinkus/tree-sitter-swift",
-    "version": "git-3f7b242",
-    "sourceCommit": "3f7b242a167e9cbcd9fb26e5b6e01a2caaad9e8b",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.7.8",
     "abi": null,
-    "owners": [
-      "alex-pinkus"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-swift.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights",
-      "injections",
-      "locals"
     ],
     "bundledQueries": {
       "highlights": [
@@ -17738,20 +17721,10 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights, injections, locals queries. Latest release tag 0.7.8."
-  },
-  {
-    "id": "parser-konomanoasa-swift-swift",
-    "name": "Swift",
-    "language": "swift",
-    "package": "github.com/konomanoasa/tree-sitter-swift",
-    "version": "git-e48186e",
-    "sourceCommit": "e48186ea4674a69c4239e5a91e7b8187f4de8049",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.6.3",
-    "abi": 15,
-    "owners": [
-      "konomanoasa"
+    "bundledQueryKinds": [
+      "highlights",
+      "injections",
+      "locals"
     ],
     "capabilities": {
       "buildFromSource": true,
@@ -17759,19 +17732,31 @@ export const PARSER_RELEASES: ParserRelease[] = [
       "sourceArchive": true,
       "wasm": true
     },
+    "id": "parser-alex-pinkus-swift-swift",
+    "language": "swift",
+    "lastUpdated": "2027-01-01",
+    "name": "Swift",
+    "owners": [
+      "alex-pinkus"
+    ],
+    "package": "github.com/alex-pinkus/tree-sitter-swift",
+    "sourceCommit": "3f7b242a167e9cbcd9fb26e5b6e01a2caaad9e8b",
+    "summary": "Real parser repo snapshot. highlights, injections, locals queries. Latest release tag 0.7.8.",
+    "upstreamSemver": "0.7.8",
+    "version": "git-3f7b242"
+  },
+  {
+    "abi": 15,
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-swift.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -17779,7 +17764,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.6.3."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-konomanoasa-swift-swift",
+    "language": "swift",
+    "lastUpdated": "2027-01-01",
+    "name": "Swift",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-swift",
+    "sourceCommit": "e48186ea4674a69c4239e5a91e7b8187f4de8049",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.6.3.",
+    "upstreamSemver": "0.6.3",
+    "version": "git-e48186e"
   },
   {
     "abi": 13,
@@ -18590,37 +18595,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-e90dbb8"
   },
   {
-    "id": "parser-konomanoasa-toml-toml",
-    "name": "Toml",
-    "language": "toml",
-    "package": "github.com/konomanoasa/tree-sitter-toml",
-    "version": "git-9c801d7",
-    "sourceCommit": "9c801d725f7e2ff966cac3023ffac96c38c66f91",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.15.2",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-toml.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -18628,7 +18613,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.15.2."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-konomanoasa-toml-toml",
+    "language": "toml",
+    "lastUpdated": "2027-01-01",
+    "name": "Toml",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-toml",
+    "sourceCommit": "9c801d725f7e2ff966cac3023ffac96c38c66f91",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.15.2.",
+    "upstreamSemver": "0.15.2",
+    "version": "git-9c801d7"
   },
   {
     "abi": 15,
@@ -19012,37 +19017,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-2208d2a"
   },
   {
-    "id": "parser-konomanoasa-typescript-typescript",
-    "name": "Typescript",
-    "language": "typescript",
-    "package": "github.com/konomanoasa/tree-sitter-typescript",
-    "version": "git-e921e4d",
-    "sourceCommit": "e921e4d2f4b87a192968ef18db2f5d80f06106d7",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.6.4",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-typescript.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -19050,7 +19035,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.6.4."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-konomanoasa-typescript-typescript",
+    "language": "typescript",
+    "lastUpdated": "2027-01-01",
+    "name": "Typescript",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-typescript",
+    "sourceCommit": "e921e4d2f4b87a192968ef18db2f5d80f06106d7",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.6.4.",
+    "upstreamSemver": "0.6.4",
+    "version": "git-e921e4d"
   },
   {
     "abi": 14,
@@ -19885,39 +19890,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-9534865"
   },
   {
-    "id": "parser-vim",
-    "name": "Vim",
-    "language": "vim",
-    "package": "github.com/tree-sitter-grammars/tree-sitter-vim",
-    "version": "git-c1c86d9",
-    "sourceCommit": "c1c86d9eac016c5ae269b2b67fe122a923d66dda",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "1.0.0",
     "abi": 15,
-    "owners": [
-      "tree-sitter-grammars"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-vim.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights",
-      "injections",
-      "locals"
     ],
     "bundledQueries": {
       "highlights": [
@@ -19931,20 +19914,10 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights, injections, locals queries. Latest release tag 1.0.0. Maintained in tree-sitter-grammars."
-  },
-  {
-    "id": "parser-vimdoc",
-    "name": "Vimdoc",
-    "language": "vimdoc",
-    "package": "github.com/neovim/tree-sitter-vimdoc",
-    "version": "git-5fa4341",
-    "sourceCommit": "5fa43410e77e8313e95b15606cc422031fa9f530",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "5.0.0",
-    "abi": 15,
-    "owners": [
-      "neovim"
+    "bundledQueryKinds": [
+      "highlights",
+      "injections",
+      "locals"
     ],
     "capabilities": {
       "buildFromSource": true,
@@ -19952,20 +19925,31 @@ export const PARSER_RELEASES: ParserRelease[] = [
       "sourceArchive": true,
       "wasm": true
     },
+    "id": "parser-vim",
+    "language": "vim",
+    "lastUpdated": "2027-01-01",
+    "name": "Vim",
+    "owners": [
+      "tree-sitter-grammars"
+    ],
+    "package": "github.com/tree-sitter-grammars/tree-sitter-vim",
+    "sourceCommit": "c1c86d9eac016c5ae269b2b67fe122a923d66dda",
+    "summary": "Real parser repo snapshot. highlights, injections, locals queries. Latest release tag 1.0.0. Maintained in tree-sitter-grammars.",
+    "upstreamSemver": "1.0.0",
+    "version": "git-c1c86d9"
+  },
+  {
+    "abi": 15,
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-vimdoc.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights",
-      "injections"
     ],
     "bundledQueries": {
       "highlights": [
@@ -19978,7 +19962,28 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "bundledQueryEditors": [
       "neovim"
     ],
-    "summary": "Real parser repo snapshot. highlights, injections queries. Latest release tag 5.0.0."
+    "bundledQueryKinds": [
+      "highlights",
+      "injections"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-vimdoc",
+    "language": "vimdoc",
+    "lastUpdated": "2027-01-01",
+    "name": "Vimdoc",
+    "owners": [
+      "neovim"
+    ],
+    "package": "github.com/neovim/tree-sitter-vimdoc",
+    "sourceCommit": "5fa43410e77e8313e95b15606cc422031fa9f530",
+    "summary": "Real parser repo snapshot. highlights, injections queries. Latest release tag 5.0.0.",
+    "upstreamSemver": "5.0.0",
+    "version": "git-5fa4341"
   },
   {
     "abi": 15,
@@ -20630,37 +20635,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-48a7c2b"
   },
   {
-    "id": "parser-konomanoasa-xml-xml",
-    "name": "Xml",
-    "language": "xml",
-    "package": "github.com/konomanoasa/tree-sitter-xml",
-    "version": "git-8be8b01",
-    "sourceCommit": "8be8b01097af391a3d58c0af5f9fe69738da92ae",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.6.3",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-xml.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -20668,7 +20653,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.6.3."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-konomanoasa-xml-xml",
+    "language": "xml",
+    "lastUpdated": "2027-01-01",
+    "name": "Xml",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-xml",
+    "sourceCommit": "8be8b01097af391a3d58c0af5f9fe69738da92ae",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.6.3.",
+    "upstreamSemver": "0.6.3",
+    "version": "git-8be8b01"
   },
   {
     "abi": 14,
@@ -20956,37 +20961,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-0e36bed"
   },
   {
-    "id": "parser-konomanoasa-yaml-yaml",
-    "name": "Yaml",
-    "language": "yaml",
-    "package": "github.com/konomanoasa/tree-sitter-yaml",
-    "version": "git-9df90e1",
-    "sourceCommit": "9df90e1645b8339a9b3765a9429550641e23ca23",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.14.3",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-yaml.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -20994,7 +20979,27 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.14.3."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-konomanoasa-yaml-yaml",
+    "language": "yaml",
+    "lastUpdated": "2027-01-01",
+    "name": "Yaml",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-yaml",
+    "sourceCommit": "9df90e1645b8339a9b3765a9429550641e23ca23",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.14.3.",
+    "upstreamSemver": "0.14.3",
+    "version": "git-9df90e1"
   },
   {
     "abi": 15,
@@ -21312,37 +21317,17 @@ export const PARSER_RELEASES: ParserRelease[] = [
     "version": "git-77eee01"
   },
   {
-    "id": "parser-konomanoasa-zsh-zsh",
-    "name": "Zsh",
-    "language": "zsh",
-    "package": "github.com/konomanoasa/tree-sitter-zsh",
-    "version": "git-18f6cfc",
-    "sourceCommit": "18f6cfc2e4cb9c0a99ffee31db5539fe4535c182",
-    "lastUpdated": "2027-01-01",
-    "upstreamSemver": "0.14.3",
     "abi": 15,
-    "owners": [
-      "konomanoasa"
-    ],
-    "capabilities": {
-      "buildFromSource": true,
-      "customScanner": true,
-      "sourceArchive": true,
-      "wasm": true
-    },
     "artifacts": [
       {
-        "kind": "source-archive",
-        "format": "tar.gz"
+        "format": "tar.gz",
+        "kind": "source-archive"
       },
       {
-        "kind": "release-asset",
         "format": "wasm",
+        "kind": "release-asset",
         "name": "tree-sitter-zsh.wasm"
       }
-    ],
-    "bundledQueryKinds": [
-      "highlights"
     ],
     "bundledQueries": {
       "highlights": [
@@ -21350,6 +21335,26 @@ export const PARSER_RELEASES: ParserRelease[] = [
       ]
     },
     "bundledQueryEditors": [],
-    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.14.3."
+    "bundledQueryKinds": [
+      "highlights"
+    ],
+    "capabilities": {
+      "buildFromSource": true,
+      "customScanner": true,
+      "sourceArchive": true,
+      "wasm": true
+    },
+    "id": "parser-konomanoasa-zsh-zsh",
+    "language": "zsh",
+    "lastUpdated": "2027-01-01",
+    "name": "Zsh",
+    "owners": [
+      "konomanoasa"
+    ],
+    "package": "github.com/konomanoasa/tree-sitter-zsh",
+    "sourceCommit": "18f6cfc2e4cb9c0a99ffee31db5539fe4535c182",
+    "summary": "Real parser repo snapshot. highlights queries. Latest release tag 0.14.3.",
+    "upstreamSemver": "0.14.3",
+    "version": "git-18f6cfc"
   }
 ];

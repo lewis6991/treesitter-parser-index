@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01",
+  "generatedAt": "2027-01-02",
   "kind": "prototype-index",
   "counts": {
     "parsers": 599,
@@ -8,7 +8,7 @@
     "languages": 559,
     "editors": 5,
     "owners": 357,
-    "queryKinds": 18
+    "queryKinds": 19
   },
   "files": {
     "parsers": "parsers.json",
